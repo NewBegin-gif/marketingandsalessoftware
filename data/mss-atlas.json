@@ -3790,7 +3790,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Basic · per month for up to 100 products or variants, or $490 a year…",
    "pricing_status": "public",
-   "price_note": "(re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October 2026, unchanged) Four tiers on the Shopify listing, priced by how many products or variants you track, each with a 14-day free trial. Basic $49 a month or $490 a year, a 17% saving: up to 100 products or variants, Google Shopping competitor monitoring, AI automatch for unlimited competitors, dynamic pricing, unlimited competitor URL tracking, reports, pricing history and chat support. Professional $179 a month or $1,790 a year: up to 1,000, adding variant tracking, sales analysis, live feed export, pricing strategy monitoring, an AI assistant and premium chat support. Premium $249 a month or $2,490 a year: up to 2,000, adding Shopify Markets support per market, Google Analytics integration and API access. Business $399 a month or $3,990 a year: up to 5,000, adding a custom labels feed for Google Merchant Center, MAP monitoring, a customised AI matching algorithm, pricing consultation, advanced analytics and A+ support. The vendor's own pages used to disagree with the listing above Premium -- on 21 August 2026 intelis.ai/pricing showed Business at $499 with a $4,990 annual rate and Enterprise at $849, while the homepage said $749. That is now resolved: on 8 September 2026 the pricing page and the homepage both show Business at $399 ($3,990 a year) and Enterprise at $749 ($7,490 a year) for up to 10,000 SKUs, matching the listing. The vendor's own pages count SKUs where the listing counts products or variants. All charges are billed in USD and recur every 30 days. Developer Intelis; the app launched 6 July 2021 and carries a 4.9 rating from 97 reviews on 1 October 2026 (101 on 8 September).",
+   "price_note": "(re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October and 28 November 2026, unchanged) Four tiers on the Shopify listing, priced by how many products or variants you track, each with a 14-day free trial. Basic $49 a month or $490 a year, a 17% saving: up to 100 products or variants, Google Shopping competitor monitoring, AI automatch for unlimited competitors, dynamic pricing, unlimited competitor URL tracking, reports, pricing history and chat support. Professional $179 a month or $1,790 a year: up to 1,000, adding variant tracking, sales analysis, live feed export, pricing strategy monitoring, an AI assistant and premium chat support. Premium $249 a month or $2,490 a year: up to 2,000, adding Shopify Markets support per market, Google Analytics integration and API access. Business $399 a month or $3,990 a year: up to 5,000, adding a custom labels feed for Google Merchant Center, MAP monitoring, a customised AI matching algorithm, pricing consultation, advanced analytics and A+ support. The vendor's own pages used to disagree with the listing above Premium -- on 21 August 2026 intelis.ai/pricing showed Business at $499 with a $4,990 annual rate and Enterprise at $849, while the homepage said $749. That is now resolved: on 8 September 2026 the pricing page and the homepage both show Business at $399 ($3,990 a year) and Enterprise at $749 ($7,490 a year) for up to 10,000 SKUs, matching the listing. The vendor's own pages count SKUs where the listing counts products or variants. All charges are billed in USD and recur every 30 days. Developer Intelis; the app launched 6 July 2021 and carries a 4.9 rating from 97 reviews on 1 October 2026 (101 on 8 September). On 28 November 2026 the listing was titled 'AI Dynamic Pricing by Intelis' and showed 4.9 from 70 reviews; the page does not say why the count fell.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -3798,11 +3798,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/ecoprice-analytics",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-11-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-01",
+   "price_verified_at": "2026-11-28",
    "first_observed_at": null
   },
   {
@@ -5680,7 +5680,7 @@
    "entry_price": "$20",
    "entry_price_terms": "per month ($15 billed yearly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day. Individual $20/mo or $15/mo billed annually ($180 a year) for up to 300,000 words a month and 100 image scans a month. Professional $65/mo or $45/mo annually ($540 a year) for up to 1,500,000 words a month, 500 image scans and $200 of API usage included. Team $20 per seat/mo or $15 annually, from 2 seats, 300,000 words per seat. Educational Institution and Enterprise are both quote-only; the Enterprise card offers progressive discounting beyond the developer tier. The Developer API is prepaid pay-as-you-go: llms.txt says funds from $5 to $2,000, while the page's own top-up buttons start at $25 ($25/$50/$100/$250/$500/$1,000, with auto-refill). Realtime checks on Pangram 4 cost $0.05 per 100 words where Pangram 3 charged $0.05 per 1,000, and bulk document scans are 20% cheaper than realtime. A 7-day free trial is offered on Individual and on Team, but not on Professional, whose button read 'Start with Professional' on 6 September and reads 'Upgrade to Professional', with '$65 billed now', on 1 October 2026.",
+   "price_note": "(re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day. Individual $20/mo or $15/mo billed annually ($180 a year) for up to 300,000 words a month and 100 image scans a month. Professional $65/mo or $45/mo annually ($540 a year) for up to 1,500,000 words a month, 500 image scans and $200 of API usage included. Team $20 per seat/mo or $15 annually, from 2 seats, 300,000 words per seat. Educational Institution and Enterprise are both quote-only; the Enterprise card offers progressive discounting beyond the developer tier. The Developer API is prepaid pay-as-you-go: llms.txt says funds from $5 to $2,000, while the page's own top-up buttons start at $25 ($25/$50/$100/$250/$500/$1,000, with auto-refill). Realtime checks on Pangram 4 cost $0.05 per 100 words where Pangram 3 charged $0.05 per 1,000, and bulk document scans are 20% cheaper than realtime. A 7-day free trial is offered on Individual and on Team, but not on Professional, whose button read 'Start with Professional' on 6 September and reads 'Upgrade to Professional', with '$65 billed now', on 1 October 2026. On 28 November 2026 the four plan amounts were unchanged ($20 with $60 saved a year, $65 with $240 saved), but the served pricing page described the allowances differently from llms.txt: Individual now scans 'up to 300,000 words, 600 images, or 50 min of video per month' and includes $10 of API credits a month ('not included for trials'); Professional has '5x more text, image, or video scans' and $200 of API credits. llms.txt still says 100 and 500 image scans a month and mentions no video or Individual API credit. The served page now shows only Individual and Professional; the Free, Team and Enterprise figures above come from llms.txt. API rates on the page: text (Pangram 4.1) $0.05 per 100 words, Image 1.0 $0.25 per image, Image Flash 1.0 $0.05 per image, video $0.05 per second, bulk text 20% off.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5688,27 +5688,27 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-28"
     },
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
-     "evidence_excerpt": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day…",
+     "evidence": "(re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowances) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
+     "evidence_excerpt": "(re-verified 6 September and 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which then agreed on every figure; re-read 28 November 2026, when they no longer agree on the allowance…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-28"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day (20 credits of 100 words, rounded up per check: ten checks of 150 words in our test of 1 October 2026) and 3 image scans a day.",
-     "evidence_excerpt": "(re-verified 6 September and again 30 September 2026 on pangram.com/pricing and pangram.com/llms.txt, which agree with each other on every figure) Free: $0, no payment method, up to 2,000 words a day…",
+     "evidence": "Pair it with human judgment and the credit meter with your actual volume: the free tier's 2,000 words a day are 20 credits rounded up per check, which in our test meant ten checks of 150 words rather than twenty.",
+     "evidence_excerpt": "Pair it with human judgment and the credit meter with your actual volume: the free tier's 2,000 words a day are 20 credits rounded up per check, which in our test meant ten checks of 150 words rather…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-30",
+   "price_verified_at": "2026-11-28",
    "first_observed_at": null
   },
   {
@@ -6253,27 +6253,27 @@
    "entry_price": "$39",
    "entry_price_terms": "per month, or from $24.99/mo billed yearly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off. Premium's discount is printed as two separate lines: up to 33% off new products and up to 20% off all products. Enterprise is custom. The break-even is arithmetic rather than opinion: at roughly $8.77 of fulfilment cost on a typical item -- the figure the page's own profit calculator uses -- Premium pays for itself somewhere between 14 items a month at the 33% ceiling and 23 at the 20% floor, and below that the free plan is genuinely the cheaper choice.",
+   "price_note": "(re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off and, since November 2026, as $299 a year. On 28 November 2026 Premium's discount read 'up to 20% off most products in the Printify Catalog', plus up to 33% on select newly launched Catalog products and up to 33% on neck labels; before that the page printed the two lines as up to 33% off new products and up to 20% off all products. Premium also raises store connections from five to ten, includes 25 AI mockup attempts a day and Printify Connect, where Printify Support handles eligible order issues for you. Enterprise is custom. The break-even is arithmetic rather than opinion, and the page now states it itself: at the full 20% rate Premium pays for itself at about $195 of monthly product costs on monthly billing and about $125 on yearly billing. At the $8.77 fulfilment cost the page's own profit calculator uses, that is about 23 items a month, or 15 on yearly billing; only products carrying the 33% line bring it down towards 14 and 9.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off.",
-     "evidence_excerpt": "(re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed ye…",
+     "evidence": "(re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off and, since November 2026, as $299 a year.",
+     "evidence_excerpt": "(re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month bil…",
      "source_url": "https://printify.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-11-28"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off.",
-     "evidence_excerpt": "(re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed ye…",
+     "evidence": "(re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off and, since November 2026, as $299 a year.",
+     "evidence_excerpt": "(re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month bil…",
      "source_url": "https://printify.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-11-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-01",
+   "price_verified_at": "2026-11-28",
    "first_observed_at": "2026-09-07"
   },
   {

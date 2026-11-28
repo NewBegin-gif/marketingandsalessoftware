@@ -730,7 +730,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/intelis-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Intelis: Basic $49 a month or $490 a year, a 17% saving. The ladder counts variants, not products, and that is where stores get caught.
-- Price: (re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October 2026, unchanged) Four tiers on the Shopify listing, priced by how many products or variants you track, each with a 14-day free trial. Basic $49 a month or $490 a year, a 17% saving: up to 100 products or variants, Google Shopping competitor monitoring, AI…
+- Price: (re-verified 8 September 2026 on apps.shopify.com/ecoprice-analytics, intelis.ai/pricing and the Intelis homepage; listing and pricing page re-read 1 October and 28 November 2026, unchanged) Four tiers on the Shopify listing, priced by how many products or variants you track, each with a 14-day free trial. Basic $49 a month or $490 a year, a 17% saving: up to 100 products or variants, Google Shopping competitor…
 
 ## involve.me
 - Review: https://marketingandsalessoftware.com/involve-me-review.html
@@ -1186,7 +1186,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/printify-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The account opened in an AI wizard that had already made five designs, all selected 'to publish'. Leaving it warns that you lose this 'reserved collection'.
 - Verdict: Printify: A free plan at $0 a month, you pay only the product base cost plus shipping per order, and Premium from $39 a month.
-- Price: (re-verified 2026-09-07 and again 2026-10-01) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off. Premium's discount is printed as two separate lines: up to 33% off new products and up to 20% off all products.
+- Price: (re-verified 2026-09-07, 2026-10-01 and 2026-11-28) A free plan at $0 a month -- you pay only the product base cost plus shipping per order -- and Premium from $39 a month, or from $24.99 a month billed yearly, which the page states as 36% off and, since November 2026, as $299 a year. On 28 November 2026 Premium's discount read 'up to 20% off most products in the Printify Catalog', plus up to 33% on select newly…
 
 ## PrintSage
 - Review: https://marketingandsalessoftware.com/printsage-review.html
