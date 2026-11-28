@@ -646,7 +646,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/gempages-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: GemPages, Free plan: 1 published page (limit seen in our test). The pricing page also mentions paying commission as you grow.
-- Price: (read 2026-11-19 on gempages.net/pricing and in the app, USD) Free plan: 1 published page (limit seen in our test). Build: $29/mo, or $23/mo billed yearly at $276/yr (save $72).
+- Price: (read 2026-11-28 on gempages.net/pricing; in-app prices 2026-11-19, USD) Free plan: 1 published page (limit seen in our test). Build: $29/mo.
 
 ## GeoStock
 - Review: https://marketingandsalessoftware.com/geostock-review.html
