@@ -1065,7 +1065,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## OutSends
 - Review: https://marketingandsalessoftware.com/outsends-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: OutSends: When we tested on 18 November 2026, a new account started on a Free plan inside the app that the pricing page does not show.
+- Verdict: OutSends: When we tested on 28 November 2026, our account was on a Free plan inside the app that the pricing page does not show.
 - Price: (re-verified 2026-11-26 on outsends.com/pricing, /pricing.md and /llms.txt: monthly prices and limits unchanged; the yearly totals are now readable) (read 2026-10-17 in a browser on outsends.com/pricing, monthly view; the cards show a $ sign without naming the currency, and the page says prices exclude VAT) Four fixed plans, each with unlimited campaigns, sequences and templates and no daily sending caps. Starter…
 
 ## P2COS
@@ -1725,7 +1725,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## UserTrail
 - Review: https://marketingandsalessoftware.com/usertrail-review.html
 - Hands-on: tested by us on 2026-10-09
-- Verdict: UserTrail: Basic is $39 a month billed yearly or $47 billed monthly. The session allowance is shared across all websites on a plan.
+- Verdict: UserTrail, Free is $0 forever: 500 sessions a month, 1 website, sessions up to 5 minutes and 1 month of data retention.
 - Price: (read 2026-10-07 on usertrail.io/pricing in a browser render, USD, with both the yearly and the monthly toggle) Four plans, priced by monthly sessions. Free is $0 forever: 500 sessions a month, 1 website, sessions up to 5 minutes and 1 month of data retention.
 
 ## Vendoo
