@@ -1877,6 +1877,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/outgrow-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/outgrow.svg\" width=\"340\" height=\"115\" alt=\"Outgrow hands-on test by Marketing &amp; Sales Software, 30 Oct 2026: Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "outsends",
+  "name": "OutSends",
+  "review_url": "https://marketingandsalessoftware.com/outsends-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/outsends.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#outsends",
+  "tested_on": "2026-11-28",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "OutSends hands-on test by Marketing & Sales Software, 28 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/outsends-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/outsends.svg\" width=\"340\" height=\"115\" alt=\"OutSends hands-on test by Marketing &amp; Sales Software, 28 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "pagefly",
   "name": "PageFly",
   "review_url": "https://marketingandsalessoftware.com/pagefly-review.html",

@@ -5561,7 +5561,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Starter · billed monthly, excluding VAT",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-26 on outsends.com/pricing, /pricing.md and /llms.txt: monthly prices and limits unchanged; the yearly totals are now readable) (read 2026-10-17 in a browser on outsends.com/pricing, monthly view; the cards show a $ sign without naming the currency, and the page says prices exclude VAT) Four fixed plans, each with unlimited campaigns, sequences and templates and no daily sending caps. Starter is $19 a month for 20,000 emails a month and 10,000 active contacts, 1 seat, 15 AI credits a day and 3 warm-up accounts. Pro is $49 for 100,000 emails and 50,000 contacts, 1 seat, 50 AI credits a day and 10 warm-up accounts. Growth is $99 for 200,000 emails and 100,000 contacts, 1 seat, 100 credits and 20 warm-up accounts. Team / Agency is $199 for 350,000 emails, 200,000 contacts, 10 team seats, 200 credits and 50 warm-up accounts. Starter keeps logs for 30 days, the others for 60. Above that, Custom starts at $300 a month for 300K to 2M+ emails at $1.00 per 1,000 emails. Annual billing is advertised as two months free, saving up to $398 a year; on 26 November 2026 the pricing page in markdown listed the yearly totals as $190 for Starter ($15.83 a month), $490 for Pro ($40.83), $990 for Growth ($82.50) and $1,990 for Team / Agency ($165.83). Monthly plans start with a 14-day free trial. When we tested on 18 November 2026, a new account started on a Free plan inside the app that the pricing page does not show. It let us import contacts and save a template, but creating a follow-up sequence was blocked: 'Sequence limit reached. You have 0 sequences. Upgrade your plan to create more.' The Free plan also requires an unsubscribe footer. The terms say paid fees are non-refundable unless the law requires otherwise, and a cancellation takes effect at the end of the billing period.",
+   "price_note": "(re-verified 2026-11-26 on outsends.com/pricing, /pricing.md and /llms.txt: monthly prices and limits unchanged; the yearly totals are now readable) (read 2026-10-17 in a browser on outsends.com/pricing, monthly view; the cards show a $ sign without naming the currency, and the page says prices exclude VAT) Four fixed plans, each with unlimited campaigns, sequences and templates and no daily sending caps. Starter is $19 a month for 20,000 emails a month and 10,000 active contacts, 1 seat, 15 AI credits a day and 3 warm-up accounts. Pro is $49 for 100,000 emails and 50,000 contacts, 1 seat, 50 AI credits a day and 10 warm-up accounts. Growth is $99 for 200,000 emails and 100,000 contacts, 1 seat, 100 credits and 20 warm-up accounts. Team / Agency is $199 for 350,000 emails, 200,000 contacts, 10 team seats, 200 credits and 50 warm-up accounts. Starter keeps logs for 30 days, the others for 60. Above that, Custom starts at $300 a month for 300K to 2M+ emails at $1.00 per 1,000 emails. Annual billing is advertised as two months free, saving up to $398 a year; on 26 November 2026 the pricing page in markdown listed the yearly totals as $190 for Starter ($15.83 a month), $490 for Pro ($40.83), $990 for Growth ($82.50) and $1,990 for Team / Agency ($165.83). Monthly plans start with a 14-day free trial. When we tested on 28 November 2026, our account was on a Free plan inside the app that the pricing page does not show, and creating a follow-up sequence was blocked: 'Sequence limit reached. You have 0 sequences. Upgrade your plan to create more.' Inside the app we also saw a one-time 'LTD Offer', marked as limited, from $79 (Starter LTD) to $499 (Team Agency LTD); the pricing page does not show it. The terms say paid fees are non-refundable unless the law requires otherwise, and a cancellation takes effect at the end of the billing period.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -5581,7 +5581,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "When we tested on 18 November 2026, a new account started on a Free plan inside the app that the pricing page does not show.",
+     "evidence": "When we tested on 28 November 2026, our account was on a Free plan inside the app that the pricing page does not show, and creating a follow-up sequence was blocked: 'Sequence limit reached.",
      "evidence_excerpt": null,
      "source_url": "https://outsends.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -8982,11 +8982,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-03"
+     "verified_at": "2026-11-25"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-03",
+   "price_verified_at": "2026-11-25",
    "first_observed_at": "2026-11-25"
   },
   {
