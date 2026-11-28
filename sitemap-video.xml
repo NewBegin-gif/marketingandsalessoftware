@@ -1,42 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://marketingandsalessoftware.com/24-7pressrelease-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/jF54IbRVRcU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>24-7PressRelease Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Every release is paid separately, from $29 to $479, and the pricing page describes each plan in a single line; the comparison page linked from it returned &#x27;Page Not Found&#x27; when we read it. The $29 Simple Post is not distribution at all, only a post on their own site, and only the $479 plan names PR Newswire. A wire release puts your text in front of outlets; it does not guarantee coverage. We have not sent a release through 24-7PressRelease ourselves.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/jF54IbRVRcU</video:player_loc>
-    <video:publication_date>2026-10-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/ai-autocomplete-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/L3RgiHEMBJU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>AI Autocomplete Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Usage charges sit on top of the monthly fee and the listing does not define a prediction. The app launched on 2 September 2026, so there is little track record. Three of 11 reviews are one-star.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/L3RgiHEMBJU</video:player_loc>
-    <video:publication_date>2026-11-27T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/aisdr-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/WhMd7ltOm3c/hqdefault.jpg</video:thumbnail_loc>
       <video:title>AISDR Review (2026) — honest pricing &amp; who should skip it</video:title>
       <video:description>Judge it on cost per meeting, not the sticker. Pay as you go at $1.50 per person contacted removes the old entry barrier, but the bill grows with every person you contact, so a weak list costs you money as well as sender reputation. Autonomous AI outreach is only as good as your targeting, list quality and messaging guardrails; point it at a bad list and you&#x27;ll automate bad outreach. For teams with a solid ICP and offer it can book meetings at a real cost per meeting; for those still figuring out messaging, it&#x27;s premature. Ami, the GTM agent AiSDR shipped in September 2026, is now the front door on every route: you hand it your website, it comes back with a target list and a campaign, and it keeps adjusting the ones that stall, with your ICP, exclusions and past lessons carried over between campaigns. The scale numbers on the launch page (17,150 campaigns learned from, 19,501 meetings behind them, a rolling 30-day pipeline counter) are AiSDR&#x27;s own and unaudited, so read them as marketing rather than evidence. And Ami changes none of the deliverability arithmetic: a first campaign in minutes is the launch, not the result.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/WhMd7ltOm3c</video:player_loc>
-    <video:publication_date>2026-07-18T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/aisq-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/xSSJC2Fhm7E/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>AISQ Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>AISQ (the Squirrly family) evolves its pricing and product names often: the honest advice is to buy only what&#x27;s currently priced in front of you, in small credit batches first, and judge output on YOUR niche keywords before committing to bundles. Marketing automation that promises to cut workload 90% still needs your strategy and editing; credits generate drafts, not customers.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/xSSJC2Fhm7E</video:player_loc>
     <video:publication_date>2026-07-18T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
@@ -48,16 +18,6 @@
       <video:description>Pricing climbs with contact count and the add-ons (CRM, SMS, extra seats) stack up fast: the sticker Starter price is not what a serious automation setup actually costs. Powerful, but budget for the tier (Plus and up) you&#x27;ll really use.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/XERDWUtBJwI</video:player_loc>
     <video:publication_date>2026-07-16T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/adcreative-ai-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/u2xpNhKdNr4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>AdCreative.ai Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The meter counts downloads, not campaigns: iterate seriously on ad variations and a 20-credit Starter month evaporates in an afternoon, which is exactly what iteration-heavy ad work does. And the honest fundamental: AI creatives give you volume and speed, but the offer and the hook still decide performance: a mediocre offer with 500 AI banners is 500 mediocre banners. Size the credit tier to your real testing cadence.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/u2xpNhKdNr4</video:player_loc>
-    <video:publication_date>2026-07-17T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -85,26 +45,6 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/aira-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/rOrX4x8sHxg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Aira Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Young product, sharp focus: European B2B prospecting on a 65-million-company database with meeting notes flowing into records automatically. The honest checks: independent review coverage is still thin, so run your own two-week test against a concrete metric (meetings booked, admin hours saved) rather than trusting early-adopter buzz. And note that the money-back guarantee exists precisely so you can do that without risk.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/rOrX4x8sHxg</video:player_loc>
-    <video:publication_date>2026-07-18T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/alidrop-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/mUgl7KlX7fw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Alidrop Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Alidrop&#x27;s pitch includes faster-shipping (including US/EU) suppliers, but the core dropshipping economics still apply: you pay the subscription plus wholesale product cost, and margins live or die on product selection and ad efficiency, not the tool. The low Starter product cap nudges serious stores up to Pro quickly, and as with any dropshipping automation, the platform reduces but doesn&#x27;t remove supplier-quality and shipping-time risk. Sample before you scale.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/mUgl7KlX7fw</video:player_loc>
-    <video:publication_date>2026-07-20T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/all-in-one-seo-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/JuYWzrsXA8c/hqdefault.jpg</video:thumbnail_loc>
@@ -115,16 +55,6 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/alli-ai-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/4_0hCmKKoDI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Alli AI Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The entry is $299 a month paid monthly, agency-grade automation priced accordingly, and every tier meters on FOUR axes at once (sites, seats, keywords, pages). Growth on any axis costs extra, though at least the rates are published: from $39 per extra site, $24.99 per 100 extra keywords and $14.99 per 250 extra pages on monthly Business. And the category caveat an honest review owes you: bulk automated on-page edits are powerful, but changes at scale deserve human review: unchecked automated SEO is how sites break. One more thing the pricing page does not answer, and it matters at $299 a month: their own FAQ says your site, CMS and code stay untouched, so where changes are delivered through that snippet they last exactly as long as the subscription does. Price this as renting an improvement, not buying one, and ask them directly what happens to applied changes after you cancel before you commit a year.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/4_0hCmKKoDI</video:player_loc>
-    <video:publication_date>2026-07-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/alttext-ai-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/TKiLukfs7Kg/hqdefault.jpg</video:thumbnail_loc>
@@ -132,16 +62,6 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
       <video:description>The headline ‘5¢ per image’ only holds for a plain JPG in one language. AVIF, HEIC, SVG and TIFF bill double, precisely the formats a performance-tuned image pipeline outputs, and every extra language adds another credit per image, so by the published rules one AVIF product shot in five languages is six credits, not one. Those advanced formats are also locked out of the 25-credit free trial, so the one thing you cannot measure before paying is your own burn rate. In our test on 20 October 2026 the free upload form refused an AVIF with &#x27;Please choose a JPG, PNG, or WebP image.&#x27; before charging a credit, and plain JPG and PNG images cost 1 credit each. With English and Dutch both selected we got only a Dutch text for 1 credit, so check what a multi-language run returns before you budget for one. Credits are spent on generation rather than on acceptance: regenerate a line you didn’t like and you pay again, and AltText.ai states plainly that used credits are not normally refundable. The category caveat an honest review owes you: models describe what is visibly in a photo well, but alt text is a judgement call. Whether an image is decorative or informative, and what your brand actually calls the thing in it, is context the model doesn’t have. Bulk generation is a far better starting point than the empty alt attributes on most sites, but treat the output as a draft to spot-check. ‘ADA compliance’ here means the field gets filled, not a legal guarantee that what’s in it is right.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/TKiLukfs7Kg</video:player_loc>
     <video:publication_date>2026-07-22T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/amplemarket-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/cxEBrNSjMiQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Amplemarket Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>It&#x27;s premium and built for teams that will use the whole stack. The independent picture is strong overall: around 4.6/5 across ~600 G2 reviews, with repeated praise for unusually human-sounding AI messages, ease of use and hands-on support. But data accuracy and email deliverability are the most-cited complaints, and they cluster on European contacts: North American data holds up better than EMEA/APAC. Amplemarket points to its own benchmarks showing competitive accuracy, so weigh both sides and test their data against your own target region in a trial before you commit. Under ~10 reps you&#x27;ll also pay for features you never touch. The new bit: it now works inside ChatGPT and Claude. Since June that integration can triage the inbox and update or remove leads rather than just search, so reps can run more of the workflow without leaving the chat. Since July that stretches further. From the same chat a rep can research an account, pull enriched profiles and enrol every contact into one sequence with copy written per person and per step. A GTM Skills Library exposes the rest of the platform the same way. Amplemarket says setup takes under two minutes: that is their figure, not one we timed.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/cxEBrNSjMiQ</video:player_loc>
-    <video:publication_date>2026-07-19T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -172,16 +92,6 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
       <video:description>The pricing has moved twice in three months. In August and September 2026 the listing went from free straight to $450 or $500 a month; in October recovery became ReCapture at the larger of $100 or 10% of what it recovered; on 17 November 2026 the listing showed Free, Pro at $99 and Enterprise at $219, both priced on your store&#x27;s GMV, with cart recovery inside Enterprise and anonymous visitor identification (Capture) as an add on from $450 a month. The GMV scale is steep: Enterprise is $219 below $250K of annual GMV and $549 from $1M, so read the tier against your own sales before the trial ends. It is still an add on rather than a replacement: the pitch is explicitly that it recovers carts “Klaviyo misses” and syncs identity signals back into Klaviyo, so you pay for this on top of an email platform you already pay for.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/zafQPJEcq1s</video:player_loc>
     <video:publication_date>2026-09-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/aura-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/RhfOqxME4fU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Aura Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The tier is decided by how much you sell, not by what you need. That is unusually honest as a model, a seller doing $10K a month is not subsidising one doing $900K, but it means your bill moves when your business does, in the same month, without you choosing to upgrade. Pass $15K and Starter stops being the plan you are on. Work out which band you land in the way the page measures it: their table says monthly sales are calculated on a trailing two months, so it is a sustained climb rather than a single spike that moves you up. Two smaller things: the marketplace count is a real cap (two on Starter, so Amazon plus one), and the AI listing allowance is per listing rather than per repricing action, so a large catalogue eats it faster than a busy one.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/RhfOqxME4fU</video:player_loc>
-    <video:publication_date>2026-09-08T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -235,30 +145,6 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/bidx-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ZO1bxsbyC7E/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>BidX Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The number that decides your bill is the one number the page does not print. Every Amazon PPC and DSP tier ends with “+ % of connected ad spend per month”, and that percentage appears nowhere, not on the tier cards, not in the footnotes, not in the FAQ. So €495 is a floor, not a price, and nobody spending real money on Amazon ads can work out their monthly cost from this page. Ask for the percentage in writing, and ask whether it is charged on all connected spend or only on what BidX manages, before you get as far as a contract.
-
-The second thing to price is the commitment. The page states plans run on an annual commitment paid monthly, and the FAQ confirms it: the commitment is annual, and the only shorter path on offer is a paid three-month proof of concept. There is no free trial. That makes the cheapest visible door €5,940 a year net of VAT before a cent of the percentage: a very different proposition from the €495 the eye lands on.
-
-Two smaller inconsistencies worth noticing, because they tell you how carefully the price list is maintained. On a page priced in euros, the one add-on with a hard number is quoted in dollars ($250 per extra 500 keywords), so ask which currency you are actually billed in. And BidX Essential, the $195/month product they route smaller sellers to, lives on a completely separate landing page carrying a 2024 copyright line and a different phone number. It is not listed among the tiers on the pricing page itself, so confirm it still exists at that price before you plan around it.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ZO1bxsbyC7E</video:player_loc>
-    <video:publication_date>2026-09-10T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/birch-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/COLMJ2S-ei0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Birch Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The honest catch is that pricing tracks your ad spend, so a scaling advertiser&#x27;s bill rises with their budget: Pro alone ladders from $99 to $1,799 a month between a $10,000 and a $500,000 ceiling, and past $500,000 only Enterprise is left. Check the annual arithmetic yourself: the toggle advertises ‘-20%’, but the page charges eleven months: $540 for Essential and $1,090 for Pro at the entry tier, about 8% off. It&#x27;s also a power tool: rule-based automation across Meta, Google, TikTok and Snapchat rewards advertisers who know what to automate, and can amplify mistakes if your rules are wrong. For hands-on performance marketers, it&#x27;s a serious time-saver.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/COLMJ2S-ei0</video:player_loc>
-    <video:publication_date>2026-08-14T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/bitscale-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/lUBMni8OCmg/hqdefault.jpg</video:thumbnail_loc>
@@ -291,16 +177,6 @@ One free-tier number is worth holding against the other. The plan table gives Fr
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/bold-subscriptions-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/n9jxYGGqJqo/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Bold Subscriptions Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Bold Subscriptions never stops charging a percentage. Every plan adds a transaction fee of 0.9% to 2% on top of the monthly price, so the bill grows with your subscription revenue: at $30,000 a month it is about $350 even on the best plan. The higher plans buy nothing but that lower fee, and all three list the same standard support. The recent reviews we read are uneven: praise for chat support sits beside a merchant double-charged for nearly three years after a version merge (June 2026), a store down for 48 hours after an app update with no refund offered (February 2026), and a week without an answer to support emails (May 2026). The data access is wide, including viewing sensitive customer data and editing orders. We have not run the app ourselves; this dossier is read from the listing and its reviews.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/n9jxYGGqJqo</video:player_loc>
-    <video:publication_date>2026-10-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/bold-upsell-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/n-446uREIO8/hqdefault.jpg</video:thumbnail_loc>
@@ -308,16 +184,6 @@ One free-tier number is worth holding against the other. The plan table gives Fr
       <video:description>Bold Upsell is priced by your Shopify plan, so a store on Shopify Advanced pays $74.99 a month for exactly the feature list a Basic store gets for $4.99, and checkout offers need Shopify Plus at $399.99 a month. The 7-day trial is short for judging an upsell app. The reviews are mostly warm, but 50 of 594 are one- or two-star, and the recent ones are specific: add-to-cart and checkout rates down 70% after offers went live (January 2026), the app failing at its one job with support silent for days or weeks (edited October 2026), and the app stopping without notice (November 2025). The data access is wide, including viewing sensitive customer data and editing orders and discounts. We have not run the app ourselves; this dossier is read from the listing and its reviews.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/n-446uREIO8</video:player_loc>
     <video:publication_date>2026-10-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/bookyourdata-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zn3tPoaxRlg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Bookyourdata Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The model is honest (no subscription, credits keep, bad data refunded) so the real scrutiny belongs on usage. Bought lists are only as good as your targeting and your sending infrastructure, and cold-emailing purchased contacts has legal boundaries that vary by country, GDPR territory especially. The data being accurate doesn&#x27;t make the campaign compliant; that part is yours.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/zn3tPoaxRlg</video:player_loc>
-    <video:publication_date>2026-07-26T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -379,16 +245,6 @@ The reviews are uniformly positive but say little that can be checked. Most prai
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/campaigner-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/QmnELHdsAfs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Campaigner Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Two paragraphs of fine print worth reading. Automation workflows and conversion tracking only arrive on Advanced (from $35 a month at 1,000 contacts) (Essentials is a sending tool with an API, not a marketing-automation platform) and the trial auto-converts to paid if you do not actively cancel, which tells you something about the retention strategy. Contact-based pricing also means dormant subscribers bill like active ones; prune first.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/QmnELHdsAfs</video:player_loc>
-    <video:publication_date>2026-07-16T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/capsule-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/OxZeWrsG_Ys/hqdefault.jpg</video:thumbnail_loc>
@@ -429,20 +285,6 @@ The reviews are uniformly positive but say little that can be checked. Most prai
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/claap-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Uhe9k-K8Ojs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Claap Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The four tiers sell two different products, and only one of them is self-serve. Pro at €24 is the recorder and note-taker. Everything Claap actually markets itself on: CRM auto-complete, AI coaching, deal insights, asking Claap AI a question across all your meetings: starts at Business, €48 per license a month on annual billing, and Business has no self-serve button: it says Book a demo. The pricing FAQ closes the other door too: a trial of Pro or Business is opened by their sales team. So the features you came for cannot be bought or tested without a sales conversation.
-
-Your recordings also expire. Storage runs 3 months on Basic, 2 years on Pro and 3 years on Business; only Enterprise is unlimited. If the call archive is meant to be your evidence trail, that is a deletion date on your own data, and it is in the comparison table rather than in the plan cards.
-
-Two smaller things worth reading twice, and one correction we owe you. The AI credits (500 per license on Pro, 1,000 on Business, pooled across the workspace) do not meter the summaries: the tooltip is explicit that summaries, chapters and the AI companion use no credits, and a credit is spent on a Claap AI chat, an AI email follow-up, the coaching tab or a generated insight. What is missing is the rate: no price for an extra credit appears anywhere on the page, so a heavy month of coaching and insights cannot be costed before you commit. And the free tier&#x27;s 300 minutes is a total, not a monthly allowance: it is a sample, not a plan you can sit on.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Uhe9k-K8Ojs</video:player_loc>
-    <video:publication_date>2026-09-09T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/clay-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ASw2VK0kHCQ/hqdefault.jpg</video:thumbnail_loc>
@@ -470,16 +312,6 @@ Two smaller things worth reading twice, and one correction we owe you. The AI cr
       <video:description>Read the free plan&#x27;s number twice, because the word doing the work is &#x27;lifetime&#x27;: it is 500 codes in total, not 500 a month. One influencer drop or one email segment can spend the whole allowance in an afternoon, and after that the only way on is $14.99 a month, so the free tier is a sample, not a plan. What the app does is also narrower than the word &#x27;discounts&#x27; suggests. It takes a discount you have already created and multiplies it into unique codes you export as a CSV. It does not create the discount rule, does not send the codes to anyone, and does not report which ones were redeemed, so it sits between your discount settings and your email or SMS tool and needs both of those to be worth anything. The one critical review on the listing shows what that costs in practice: when a merchant&#x27;s parent discount broke after an unrelated change to their stack, every code generated from it went inactive and they learned about it from customers rather than from the app. The developer&#x27;s answer is the right one to remember (the rules and logic belong to the parent discount, not to Code Bulk) but it means nothing in this app will tell you that a batch has stopped working. The rating also rests on 41 reviews, read 16 September 2026, which is a thin record next to the app&#x27;s peers.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/NLi0VbwuvnM</video:player_loc>
     <video:publication_date>2026-09-27T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/cognism-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/GjtO74m0ePg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Cognism Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>No price, no credit allowance, and a five-seat minimum on both named plans. That combination means the smallest deal is five seats of something you cannot price, so budget conversations start with a sales call rather than a number. The credit model is the part to nail down: one credit reveals one contact, so your real cost per usable lead is the credit price divided by your connect rate, and neither figure is published. Before the call, work out how many contacts a month you actually reveal: that is the only number that lets you judge the quote you get. And it is worth asking whether unused credits roll over, because nothing on the page says.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/GjtO74m0ePg</video:player_loc>
-    <video:publication_date>2026-08-07T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -513,26 +345,6 @@ Two smaller things worth reading twice, and one correction we owe you. The AI cr
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/crazy-egg-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/tFRtUQXcYSk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Crazy Egg Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The entry plan is thin on recordings: 50 a month against Hotjar&#x27;s far more generous free tier. And A/B testing is not in it at all: that starts on Plus at $99, which jumps straight to 150,000 pageviews. Heatmaps need manual per-page setup and annual-only billing locks you in. Like all these tools it&#x27;s diagnostic: it shows what&#x27;s broken, it doesn&#x27;t fix it. Worth knowing before you treat a result as banked: Crazy Egg states it can run A/B tests “after implementing just a small code snippet directly on the website”, which means a winning variant is served by that snippet rather than written into your pages. Stop paying and the original page is what visitors get. Move the winner into your own templates once a test settles.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/tFRtUQXcYSk</video:player_loc>
-    <video:publication_date>2026-08-10T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/diginius-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/NVadTeRv7Bo/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Diginius Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Marketing dashboards that bundle many tools live or die on data depth per module. Diginius bundles PPC, SEO, lead intelligence and reporting affordably, but specialists (a dedicated SEO suite, a dedicated PPC optimizer) go deeper in their lanes. So buy it as consolidation for a lean team, not as a replacement for expert-grade tooling in your primary channel. Verify the integrations you depend on (especially Microsoft Ads, its historical strength) in the trial.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/NVadTeRv7Bo</video:player_loc>
-    <video:publication_date>2026-07-23T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/doba-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/pkMFbv-HlZA/hqdefault.jpg</video:thumbnail_loc>
@@ -540,60 +352,6 @@ Two smaller things worth reading twice, and one correction we owe you. The AI cr
       <video:description>The subscription only buys access: product costs, shipping, handling and transaction charges come on top of every order. Limited is too small to run a store on (20 inventory places, no monthly downloads), and Doba&#x27;s refund terms contradict each other, from a 72-hour full refund in the help centre to &#x27;all fees are non-refundable&#x27; in the terms.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/pkMFbv-HlZA</video:player_loc>
     <video:publication_date>2026-10-24T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/dondy-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/vFXqTS8UvAE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Dondy Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The free plan is a chat button. It is a decent chat button, and conversations through it are unlimited. But none of the marketing this app is named for is in it. Automated cart recovery, campaigns and the official API begin at $79.99 a month, and the $6.99 tier in between only lets you send those same messages by hand (500 a month, on the plan screen in the app on 17 November 2026).
-
-You will also get two bills. Dondy charges the subscription; Meta charges per conversation on the WhatsApp Business API. Dondy can only tell you the rate starts at $0.0158 or $0.0126, because the real figure depends on the country you are messaging and the type of conversation. A thousand one click messages a month are included on Power Automation and Elite; past that, your monthly total is not knowable from this listing, and a campaign to a large segment is exactly the kind of thing that produces a surprise. Model it against your own list size and destination countries before you send one.
-
-The rest is Meta&#x27;s rulebook, not Dondy&#x27;s. Opt-in, message templates and sender quality are governed on WhatsApp&#x27;s side, so approval and reach are not things this app can promise you whatever you pay it. The review record is strong: 834 reviews on 17 November 2026, 92% at the top rating, and the 21 one star reports have not grown while 60 reviews were added since August, and a misfired broadcast on this channel is still a block rather than an unsubscribe.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/vFXqTS8UvAE</video:player_loc>
-    <video:publication_date>2026-09-19T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/drip-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/cMO8Z_W8oeo/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Drip Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The word “unlimited” quietly expires. At the prices most small shops pay, the send allowance really is uncapped. But the switch has an exact address: unlimited holds to 30,000 people, and from 30,001 the bullet becomes a hard number: 390,000 sends there, 600,000 at 50,000 people, twelve per contact per month. Drip never flags the switch. If you run a daily-deal or high-frequency list, do the arithmetic before you migrate: twelve sends per contact is generous for a monthly newsletter and tight for anything that mails several times a week. The second thing to price in is the move itself. The card looks the same at every level, but two lines on it are not: free migration and personalized onboarding only appear from 15,001 people ($249). Below that you move your list and rebuild your automations yourself. Chat support, which used to start at $99, is on every rung since the page change we read on 1 November 2026.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/cMO8Z_W8oeo</video:player_loc>
-    <video:publication_date>2026-09-11T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/dripify-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/q5p_gkUVgPI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Dripify Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Understand what you are buying before the price matters: LinkedIn prohibits this entire product category. Its User Agreement bans using &#x27;bots or other unauthorized automated methods&#x27; to &#x27;send or redirect messages&#x27;, and its prohibited-software page says members using such tools &#x27;risk having their accounts restricted or shut down&#x27;. There is no carve-out for cloud tools or low volumes, and Dripify is not an outlier here: every competitor sits on the same side of that line. Dripify&#x27;s own documentation is candid about the consequence, warning that LinkedIn &#x27;may issue warnings, temporary restrictions, or even permanent bans&#x27;, and it publishes a recovery procedure for exactly that scenario. Two things follow. First, the advertised ceiling is not a working speed: the app allows up to 75 connection requests a day, while Dripify&#x27;s own setup guide tells beginners to run 10 to 15, and brand-new accounts 2 to 5, building up 10 to 20 percent a week. Anyone buying on the headline number is buying capacity they are told not to use. Second, Activity Control sits on the $79 Advanced tier. It is the feature Dripify names as its best protection, and it adjusts your pace automatically. The pricing page read on 13 November 2026 lists built-in LinkedIn protection on Pro and advanced LinkedIn protection on Advanced; we have not re-checked whether Activity Control itself still sits only on Advanced, so ask before you rely on automatic pacing on Pro. And when a vendor writes that a feature &#x27;makes sure your LinkedIn account won&#x27;t get flagged&#x27;, read that as a claim about a third party&#x27;s enforcement decisions that no vendor can actually guarantee.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/q5p_gkUVgPI</video:player_loc>
-    <video:publication_date>2026-07-24T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/dripshipper-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/upHAgh2JxdI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Dripshipper Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Read the ladder before you climb it. Starter already carries unlimited orders, unlimited products and automatic fulfilment: the whole product, in other words. Professional at $99 adds live monthly training, priority support and a success manager; Elite at $197 adds monthly one-on-one coaching on top. You are buying people, not capability: nothing above Starter makes the coffee ship faster or cost less per bag. The annual rate is the move worth noticing in the other direction, since $240 a year against $30 a month is a third off the same tier. Beyond that the model is narrow by design: one product category, roasted and shipped from their own US facilities in 3-5 business days, with no route to source elsewhere or negotiate the per-order cost.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/upHAgh2JxdI</video:player_loc>
-    <video:publication_date>2026-09-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/dropgenius-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Ehpuile3-pg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>DropGenius Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>We have to be blunt here: the dominant theme in DropGenius’s public buyer reviews is unauthorised charges continuing after cancellation with no route to a refund, and some reviewers report never reaching a dashboard to cancel at all, with support emails bouncing back undeliverable. An AI-generated store in 30 seconds is also just a starting template: the product selection, marketing and margins remain entirely your problem. When we tried to sign up on 18 November 2026, the &#x27;FREE store&#x27; turned out to need a card for a $1 trial that renews at $99 a month on the preselected plan, with a $19 add-on already ticked. If you proceed: untick what you do not want, pick your plan yourself, pay attention to cancellation mechanics from day one, screenshot everything, and treat the Renewal Radar as mandatory equipment.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Ehpuile3-pg</video:player_loc>
-    <video:publication_date>2026-07-25T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -797,26 +555,6 @@ The rest of the criticism is about fit with a theme or a store setup. A French m
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/expandi-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/CzB90lDCwdg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Expandi Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>There is no free tier and no cheap entry: Expandi starts at $99 a month per seat, and the friendlier $79 assumes annual commitment. It&#x27;s also LinkedIn automation, which sits in a grey zone against LinkedIn&#x27;s own terms: powerful for outreach, but a platform-risk you own.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/CzB90lDCwdg</video:player_loc>
-    <video:publication_date>2026-07-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/expertsender-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/4ntg3ERsPyQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>ExpertSender Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The $450/mo floor and the 30k-monthly-visits target make this an established-store tool, not a starter one: below that traffic the platform can&#x27;t pay for itself, and there is no self-serve plan to test it cheaply first.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/4ntg3ERsPyQ</video:player_loc>
-    <video:publication_date>2026-07-26T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/fbtrack-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/YYJ_spAUs_8/hqdefault.jpg</video:thumbnail_loc>
@@ -847,26 +585,6 @@ One practical hazard came out of the outage and has not gone away. While the app
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/feedbackgate-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Az7JrhKr1Vc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>FeedbackGate Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The headline feature is a rating gate that sends happy customers to Google and unhappy ones to a private form, and Google&#x27;s Business Profile policy forbids exactly that: merchants may not selectively solicit positive reviews (read 14 October 2026). Used as designed, it can cost you the reviews it collected. The site contradicts itself on whether the trial needs a credit card, overage rates are not published, and the terms point to a refund policy we could not find and do not name the company behind the service. Usage claims and the competitor comparison table are the vendor&#x27;s own. We have not used FeedbackGate ourselves.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Az7JrhKr1Vc</video:player_loc>
-    <video:publication_date>2026-11-06T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/feedvisor-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zJ87eW-V0vg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Feedvisor Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The honest structure: Feedvisor publishes no price, so the quote you are given is the only figure that counts: amounts circulating online come from third parties, not from Feedvisor. What it is famous for (the algorithmic Buy-Box strategy that holds prices UP, ad management, analysts) sits on the higher tiers of its own plan comparison: this is enterprise software for serious catalogs. If your Amazon revenue can’t absorb an enterprise quote as a small percentage, simpler repricers are the rational choice.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/zJ87eW-V0vg</video:player_loc>
-    <video:publication_date>2026-10-03T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/feedyio-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/TSmdvJlPx2U/hqdefault.jpg</video:thumbnail_loc>
@@ -874,16 +592,6 @@ One practical hazard came out of the outage and has not gone away. While the app
       <video:description>Two gates decide your bill and neither is about how much value the feeds create. The first is catalogue size: the ladder counts products and variants, and it runs further than the Shopify listing suggests: the listing stops at Pro ($29.99, 6,000 products) and says additional plans are available, while the vendor&#x27;s own pricing page publishes five more tiers up to $119.99 for 65,000 products. The second is freshness: the free tier updates products once a day and hourly updates start at $9.99, which matters when stock moves faster than a day. Multi-market and multi-language feeds only appear at $19.99. The app is also younger and smaller than the shelf leaders: launched 16 May 2022 by happyapps.cz in Prague, with 115 reviews against thousands for the established Google Shopping feed apps. And the standout integrations: Heureka, Zboží.cz, Árukereső, Glami, Favi, Kaufland: are Central and Eastern European channels; that is the app&#x27;s real edge, but it is not an edge if you only sell through Google and Meta.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/TSmdvJlPx2U</video:player_loc>
     <video:publication_date>2026-09-29T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/flocksy-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/fwvJlFtg_B4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Flocksy Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>&#x27;Unlimited&#x27; means unlimited queue, not unlimited throughput: work happens at your plan&#x27;s daily capacity, so a big launch week still needs planning, and turnaround expectations are where subscription-design relationships sour. The economics are simple and honest: against even one freelance designer&#x27;s day rate, the math works IF you feed it steady volume; if your design needs are sporadic, a flat monthly fee is paying for silence: unused hours do bank, but only for 30 days.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/fwvJlFtg_B4</video:player_loc>
-    <video:publication_date>2026-07-24T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -967,24 +675,6 @@ One practical hazard came out of the outage and has not gone away. While the app
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/gushwork-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Z_8j-ZkSBsg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Gushwork Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>One published number, and it is the floor. $900 a month is where Gushwork starts and the pricing page never says where it stops: the FAQ puts the final figure down to page volume, growth speed and paid support, confirmed on a call. The honest reading of that page is therefore not “this costs $900” but “this costs at least $900, and you find out the rest on the phone.” That is a planning problem for exactly the small business it targets, and it is avoidable: the two nearest AI-SEO products we carry both publish their whole ladder, BabyLoveGrowth at €99 and €399 a month and Alli AI at $299 and $599, so you can size those against a budget before you speak to anyone.
-
-The second thing is that you are buying a service more than a seat. There is no free plan, no trial and no self-serve sign-up; the only route in is Book a Demo, onboarding is put at “less than 30 days”, and Gushwork does the research, writing, publishing and optimisation. That is the appeal if you have no marketer. It is also a dependency, and the pages it publishes live on your site.
-
-Third, and to their credit they say this themselves, it is slow. The FAQ puts first qualified leads at “month 3 to 4” and adds, “We won’t promise leads in week one.” At $900 a month that is roughly $2,700 to $3,600 spent before the thing you bought is expected to show up. Budget for the wait rather than the first invoice.
-
-And check the fit before the price, because Gushwork’s own qualifier is stricter than its marketing. Its sign-up form says the platform “works best for sales led B2B businesses” (quote requests, consultation calls, service inquiries) and tells anyone whose customers can buy or sign up directly on the site that they are “not the right fit (yet)”.
-
-Last, read the contract rather than the pricing page. The page says “Cancel anytime” and “No contracts”; the master terms in force since 31 July 2026 set a twelve-month initial term that renews automatically and a six-month lock-in during which you cannot cancel f</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Z_8j-ZkSBsg</video:player_loc>
-    <video:publication_date>2026-10-06T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/hello-bar-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/rqga40AygXc/hqdefault.jpg</video:thumbnail_loc>
@@ -1023,16 +713,6 @@ One more thing worth knowing before you start on Free. The free tier is usable (
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/iconosquare-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/06HGqIyKOnI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Iconosquare Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Its depth is strongest on Instagram and the core networks; if your priority platform sits outside its best-supported set, coverage thins. Analytics is where it shines: scheduling and community features exist but aren&#x27;t always as deep as dedicated publishers. And the per-seat, per-profile tiering means agencies managing many brands climb toward the Custom plan quicker than the headline Starter price suggests: Starter and Launch carry one seat and five profiles at most, Scale three seats and up to 20 profiles at €219 billed yearly, and only Custom goes beyond that.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/06HGqIyKOnI</video:player_loc>
-    <video:publication_date>2026-08-06T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/inboxally-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/EzX9s7TQwps/hqdefault.jpg</video:thumbnail_loc>
@@ -1053,24 +733,6 @@ One more thing worth knowing before you start on Free. The free tier is usable (
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/influencer-hero-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/3mgyLZfZFkM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Influencer Hero Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The three-month minimum is the real commitment, and there is no free trial to soften it. Every plan carries it, so the smallest honest entry price is not $519 but three months: $1,557 on the quarterly rate, $1,947 if you pay monthly. An influencer programme takes longer than four weeks to show you anything, so the vendor is not being unreasonable; it just means the decision is a quarter of spending rather than a month of trying.
-
-Read which column you are quoted. The public pricing page leads with the quarterly rate, so $519 is what gets repeated, but billed monthly the same plan is $649, a quarter more. Pro is $839 or $1,049, Business $1,992 or $2,490. The 20% and 30% savings are genuine and check out exactly against the monthly rate; the trap is only that the advertised number already has the discount in it.
-
-What the ladder actually meters is worth understanding, because it is better than it looks. A reach-out counts once, at the moment you first contact a new influencer. Every follow-up, reply and ongoing conversation with that same creator after that is unlimited and never draws the quota down again, so the meter counts new relationships opened, not messages sent. Standard&#x27;s 1,000 a month is therefore 1,000 new creators, which is a great many, and nurturing the ones who answer costs nothing.
-
-Hitting the cap gives you two routes and the vendor recommends one of them against its own short-term interest: buy a top-up, or move up a tier. Their own documentation says brands who top up once tend to keep doing it, so repeated top-ups erode the saving from staying low. No top-up rate is published anywhere, which is the one number still missing from an otherwise unusually open account.
-
-Payouts are capped per plan, and the cap is what pushes paying brands up the ladder: 20 a month on Standard, 200 on Pro, 500 on Business and unlimited only on Enterprise. The Business card briefly said unlimited after a site revamp; the vendor corrected it, and on 24 September 2026 the </video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/3mgyLZfZFkM</video:player_loc>
-    <video:publication_date>2026-10-04T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/instapage-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/3qGfOPgf0WE/hqdefault.jpg</video:thumbnail_loc>
@@ -1081,36 +743,12 @@ Payouts are capped per plan, and the cap is what pushes paying brands up the lad
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/intelis-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/JKtlqqLW0p4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Intelis Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The ladder counts variants, not products, and that is where stores get caught. A catalogue of forty garments in five sizes and three colours is six hundred variants, so a shop most people would call small lands on the $179 tier rather than the $49 one. Count your variants, not your line items, before you read the price.
-
-The vendor&#x27;s own numbers above Premium used to contradict each other, and that is worth knowing mainly because it has been fixed. On 21 August 2026 the Shopify listing said Business was $399 while intelis.ai/pricing said $499 with a $4,990 annual rate, and the homepage and the pricing page gave Enterprise as $749 and $849. Re-read on 8 September 2026, all three pages agree: Business $399 ($3,990 a year), Enterprise $749 ($7,490) for up to 10,000 SKUs. If you are working from a comparison written earlier this year, check its figures against the listing.
-
-And automatic repricing is not a switch you leave alone. The matching is AI-driven across Google Shopping and competitor sites, and a mismatched listing quietly reprices the wrong product, while an unbounded rule set on a busy category is how a store races itself to the bottom. Set floor prices before you turn dynamic pricing on, and audit what the automatch decided in the first fortnight.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/JKtlqqLW0p4</video:player_loc>
-    <video:publication_date>2026-09-18T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/kartra-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/WmMPBJBWEuY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Kartra Review (2026) — honest pricing &amp; who should skip it</video:title>
       <video:description>If your core need is polished course delivery, Kajabi&#x27;s creator features are stronger; Kartra wins on breadth, not course depth.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/WmMPBJBWEuY</video:player_loc>
-    <video:publication_date>2026-07-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/keap-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/s0S3i7fd9QY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Keap Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Cost is the big one (56% of reviewers flag it), the interface feels dated, and there&#x27;s a real 2–4 week learning curve on the automation builder. Billing and cancellation complaints are common: their own terms carry a $299 early termination fee on an annual contract and require ten days&#x27; phone notice, and email design is thinner than dedicated email tools.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/s0S3i7fd9QY</video:player_loc>
     <video:publication_date>2026-07-15T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
@@ -1223,26 +861,6 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/later-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/8Hxjbso6gqk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Later Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The Starter caps are where the price really lives: 30 posts per profile and 3 months of analytics run out fast for an active brand, pushing real users toward Growth, so compare at the tier you&#x27;ll actually need, not the entry price. Later&#x27;s visual-first planning (born from Instagram) is still its strength; if your world is link-in-bio commerce and grids, that focus earns its seat.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/8Hxjbso6gqk</video:player_loc>
-    <video:publication_date>2026-07-12T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/leadfeeder-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/mXfTjD2Sp60/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Leadfeeder Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The words doing the work are &#x27;starting at&#x27;. What actually sets your price is how many companies you identify a month, and the tier table sits behind a &#x27;How is the price calculated?&#x27; link rather than on the plan cards, which still read &#x27;Tiered&#x27;. Opened, it shows that €79 buys up to 50 identified companies a month on Discover; 51-100 is €109, 101-200 €139, 201-400 €179, 401-500 €249 and 501-1,000 €309, all billed annually (pricing page, read 12 October 2026). Month to month costs 43% more on the same tier (€113 against €79, €441 against €309), and Scale is annual-only, so the tier most growing teams land on cannot be tried for a month.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/mXfTjD2Sp60</video:player_loc>
-    <video:publication_date>2026-07-12T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/leadpages-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/8pQcCdyMKOI/hqdefault.jpg</video:thumbnail_loc>
@@ -1260,16 +878,6 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
       <video:description>The detail most people miss is Starter&#x27;s $5-per-paid-enrollment fee: at any real sales volume it quietly makes Starter more expensive than the flat Pro Trainer plan, so the &quot;cheap&quot; tier often isn&#x27;t. Starter also runs on a single admin seat and 24/5 email support against 24/7 above it, and the branded mobile app is a separate add-on whose price the pricing page no longer states. Price it against your expected enrollment volume, not the sticker.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/7vXk8Gh2Ivc</video:player_loc>
     <video:publication_date>2026-08-06T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/lettrlabs-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/VDgksyBfeyg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>LettrLabs Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Direct mail only pays off with a tight list and a real offer: it&#x27;s a leverage channel, not a cheap thing to test blindly.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/VDgksyBfeyg</video:player_loc>
-    <video:publication_date>2026-08-27T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1313,16 +921,6 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/manychat-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/F0tmV1fn2B4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>ManyChat Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Without the paid AI add-on, flows are button-and-script based: type something unexpected and the bot falls back. Natural-language handling sits behind that add-on, $29/month on top of Pro only; ManyChat&#x27;s AI page (read 11 November 2026) describes intent recognition and an AI Step that holds a goal-driven conversation, which we have not tested ourselves. Billing scales with contacts (a viral Reel can spike your bill), and support is email-only and slow.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/F0tmV1fn2B4</video:player_loc>
-    <video:publication_date>2026-07-12T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/meeri-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/9EB1Bwhkzrc/hqdefault.jpg</video:thumbnail_loc>
@@ -1336,16 +934,6 @@ Then there is the channel itself, which is the real decision. Web push needs a b
 One more limit worth reading before you install: the listing names English as the only language, and Shopify Admin as the only integration. There is no Klaviyo, no email platform, no SMS tool on that line, so this sits besi</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/9EB1Bwhkzrc</video:player_loc>
     <video:publication_date>2026-09-20T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/mktg-ai-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/e8hgKe5ve1s/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Mktg.ai Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The price is still not readable. The pricing page now exists, but it loads its content in the browser and the served page carries no figure, which is an odd look for a tool that sells spend transparency. The homepage business case has changed too: the $5M illustration we quoted earlier is gone, replaced by three client results ($26.7K of spend behind very low scoring TikTok ads at a CPG brand, $0.48 against $1.34 per click at a financial services brand, 30 of 33 franchises at a real estate brand) and a savings calculator the site itself calls an estimate. Those are the vendor&#x27;s own numbers; ask for references at your spend level.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/e8hgKe5ve1s</video:player_loc>
-    <video:publication_date>2026-08-31T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1366,16 +954,6 @@ One more limit worth reading before you install: the listing names English as th
       <video:description>The free plan carries a watermark and stops at 10 videos. Lead capture is capped at 20 a month on the $14 plan, so a store that gets real traffic moves to $45 quickly. Plan names differ between the vendor site and the Shopify listing. We have not installed the app, so the lead sync and speed claims are the vendor&#x27;s own.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/kQsHPfZSsn4</video:player_loc>
     <video:publication_date>2026-11-27T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/mystrika-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/e-5NhS_JiC4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Mystrika Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Pricing is by prospect slots, so a large list pushes you up a plan quickly: 500 on Free, 2,500 on Growth. The site claims high inbox placement and reply-rate gains in its own copy; we have not tested these. The FAQ states a soft limit of 299 sending addresses and 100 warmup emails per address per day. Cold email carries legal duties that vary by country.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/e-5NhS_JiC4</video:player_loc>
-    <video:publication_date>2026-11-22T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1403,16 +981,6 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/nicejob-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/aCa9lQAelyE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>NiceJob Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Reporting and customization are fairly basic, and the Sites website add-on carries a $199 setup fee on top of its $99 a month. It automates review collection well, but if you want deep analytics or granular control over timing and wording, it can feel restrictive. And the honest fundamental: automation only amplifies the service you actually deliver. It keeps the review stream fresh and steady (which matters: stale reviews lose trust fast, and AI search increasingly recommends businesses on review signals), but it cannot manufacture a reputation you haven&#x27;t earned.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/aCa9lQAelyE</video:player_loc>
-    <video:publication_date>2026-08-08T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/notify-me-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/oMTt8O0LMEs/hqdefault.jpg</video:thumbnail_loc>
@@ -1423,26 +991,6 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/omneky-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/PQK4rgUl0KU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Omneky Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Lite is one brand, one seat and 200 credits, and the video formats most teams want (commercials, avatars, clone video) start on Standard at $99 a month. Credit costs per format are published, but the fee Omneky adds when you launch on its own Meta, Google or OpenAI Ads account is not on the homepage. We have not used Omneky ourselves.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/PQK4rgUl0KU</video:player_loc>
-    <video:publication_date>2026-10-16T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/omniseo-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Y6wevVDVDgc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Omniseo Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Two honest cautions. AI search visibility (GEO) is a young, fast-moving category. Tracking how you appear in ChatGPT and other AI answers is useful signal, but the metrics are far less standardized than classic SEO, and you&#x27;re paying to monitor a moving target you only partly influence. And the step from Essentials to Professional is a big jump, mainly for prompts, lookups, seats and exports. Treat it as an early-mover intelligence tool, not a guaranteed ranking lever. Two smaller cautions from the pricing page itself, read on 20 October 2026. The trial covers two engines for seven days, so it cannot show you what the ten-engine paid plans report. And support is email-only on both self-serve plans; chat and phone start at Enterprise. The crawler analysis the site promotes works from server logs and crawl events, and the pricing table does not say which plan includes it.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Y6wevVDVDgc</video:player_loc>
-    <video:publication_date>2026-07-20T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/oneflow-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/LTSkMNCWusY/hqdefault.jpg</video:thumbnail_loc>
@@ -1450,38 +998,6 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
       <video:description>The entry is €250 a month on annual billing (€3,000 a year committed before you&#x27;ve sent your first contract) and the rest of the ladder lives in a sales conversation. If you only need documents signed, dedicated e-sign tools start at roughly a tenth of that.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/LTSkMNCWusY</video:player_loc>
     <video:publication_date>2026-07-14T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/optinmonster-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/mVlpE7ooXxs/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>OptinMonster Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The first-year price is a discount: Basic renews at about twice the price and Growth at more than twice. Exit-intent is not on Basic or Plus. Monthly prices are not shown on the pricing page. We did not test it.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/mVlpE7ooXxs</video:player_loc>
-    <video:publication_date>2026-11-21T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/optizen-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/sB1_CWcBqkg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Optizen Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>We do not recommend Optizen right now. In our own test on 17 November 2026 the app installed but would not open: its screen in the Shopify admin loads from video.optizenai.com, which showed only a broken page icon, and that address now redirects to a page offering the domain optizenai.com for sale. We found the same redirect on 18 November 2026. Everything below describes the app as its listing presents it; none of it could be tried.
-
-AI video is the reason to install this, and it is the one thing the subscription does not cover. Starter&#x27;s $9.99 buys two generated clips a month and Pro&#x27;s $29.99 buys five; after that you pay $2 or $1.50 per clip. A store with fifty products that wants a video on each is buying credits, not a plan, and should price it that way before signing up. The free tier is a demo rather than a usable floor: one campaign, five conversions, no AI at all. And there is almost no merchant track record to read: the app launched on 30 October 2025 and, read 5 October 2026, carries exactly one App Store review, a five-star note from 11 November 2025 by a store that had used it for two days, so nearly a year in, you would in effect be the test.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/sB1_CWcBqkg</video:player_loc>
-    <video:publication_date>2026-09-24T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/outsends-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/d65I1njlGgc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>OutSends Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Paid fees are non-refundable, and every plan below the $199 Team / Agency plan has a single seat. The FAQ promises 100% primary inbox placement from its warm-up, which no sending tool controls. The cards do not name their currency, and annual totals were not shown to us.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/d65I1njlGgc</video:player_loc>
-    <video:publication_date>2026-11-08T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1522,30 +1038,6 @@ AI video is the reason to install this, and it is the one thing the subscription
       <video:description>The pricing page argues instead of quoting. Where the amount would be, it sets out what a data-science team would cost you: $600,000 and up for three or four specialists, and a claim that salaries are 60 to 80% of the lifecycle cost of building this yourself. That may well be true, but it is a comparison to hiring rather than a price, and it means you cannot put Pecan next to anything else until you have been through a sales call. The second thing to catch is the meter. Starter&#x27;s two prediction batches a month is a fortnightly cadence; any team that wants a weekly refresh is on Team from the first day, whatever its size, and that is a tier decision made by scheduling rather than by headcount.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/TscyLsj9VqY</video:player_loc>
     <video:publication_date>2026-09-23T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/pickeasy-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/S8Cw5dhrzBg/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Pickeasy Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The rate features depend on something Pickeasy does not sell. Charging your own delivery or shipping rates through the app needs Shopify&#x27;s Carrier Calculated Shipping API, and Shopify, not Logbase, decides whether your plan includes it. The vendor says so itself in a public reply from November 2025: the API is needed only for rates set inside Pickeasy, and the rest of the app works without it. That still covers a large part of the ladder, from rates by price and weight on Starter to multi-condition and day-of-week rates on Premium. Reviewers from January 2024, June 2025 and August 2025 say they set the app up before finding that their Shopify plan did not include the API, and one wrote that getting it would have meant at least $100 a month more to Shopify on top of the app&#x27;s own fee. Check your plan for carrier-calculated shipping before you build rates.
-
-The free plan counts your whole store. Its limit is 10 orders a month, and the vendor&#x27;s pricing page says that means total store orders, not orders that book a pickup or delivery slot. A live store that sells at all is on Starter within days, so treat $9.99 as the entry price and the free tier as a way to build the setup on a development store, where there is no limit. Even the free plan asked for a payment method in our own test on 17 November 2026: the app says it charges $9.99 a month past 10 orders, and Shopify&#x27;s approval screen set a spending limit of $9.99 per 30 days.
-
-Theme and checkout trouble is the recurring complaint. Below Enterprise, even on Shopify Plus, the date and slot picker lives on the cart page, not in checkout. In February 2026 a merchant wrote that the address field locked up past the cart and cost them a day of sales; the vendor replied that it had been resolved. A florist wrote in January 2026 that zip-code validation could be bypassed and that they reproduced it on the demo store, and a store with more than two years on the app wrote in July 2026 that Pickeasy breaks their checkout, while</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/S8Cw5dhrzBg</video:player_loc>
-    <video:publication_date>2026-10-08T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/pingtree-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/Ya7av1QEl-o/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Pingtree Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Two things about this price list will cost you money if you skim it. First, the $499 is a floor rather than a bill. Pingtree describes its model as usage-based and prints “overage billed after month close — no surprise mid-cycle fees” directly under the Self Service price. Leads, ping requests, clicks and database API calls past the included allowances are charged afterwards. You find out what the month cost when the month is over. No overage rate is published on the pricing page, which means the one number you most need in order to budget is the one you have to ask for. Second, the page was rebuilt between our July and August readings, and the tier structure went with it. On 27 July 2026 there were six tiers: Self Managed at Startup $499, Starter $1,250 and Growth $2,500, plus two quote-only managed tiers. On 27 August 2026 that was gone (one Self Service path from $199 a month, one Managed Services path from $2,500) and by 1 October 2026 the Self Service floor had moved to $499. Any quote, screenshot or comparison table you were handed before October describes a price list that no longer exists, so ask for the current one in writing. There is a third gap worth naming. Copilot, the prompt-driven AI agent, is what the entire homepage is built around. Yet the pricing page is written purely in infrastructure units: leads, requests, clicks, storage, API calls. It says nothing about AI usage limits, or which path gates which Copilot capability. Read the marketing and the pricing side by side and you cannot tell what $499 buys you of the feature you are being sold on. Pingtree&#x27;s own partner manager answered that question for us in writing on 28 July 2026, and agreed the pricing page says it nowhere. The answer is in the section below on what the paid path actually buys. Three things he confirmed belong here rather than in a footnote. The overage rate is still not published. The vendor says the figures are being pulled internally, and that he will not send a number he can</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/Ya7av1QEl-o</video:player_loc>
-    <video:publication_date>2026-08-31T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1599,16 +1091,6 @@ Theme and checkout trouble is the recurring complaint. Below Enterprise, even on
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/postonce-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/slQm5hsIDWY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>PostOnce Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>There is no free plan and no trial, and the terms make payments non-refundable: the EU 14-day withdrawal right lapses as soon as you use the service. The only way to look before paying is a demo with sample data, not your own accounts. Solo stops at 10 social accounts and 2 team members. Features vary per network with each API, and the FAQ itself says Instagram insights and first comments arrived recently, so this is a young product without a public track record we could weigh. The Lemon Squeezy affiliate listing still describes a 7-day trial that the vendor&#x27;s own pages do not offer. We have not used PostOnce ourselves.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/slQm5hsIDWY</video:player_loc>
-    <video:publication_date>2026-11-03T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/postscript-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/JYCBXU2Su2U/hqdefault.jpg</video:thumbnail_loc>
@@ -1619,20 +1101,6 @@ Theme and checkout trouble is the recurring complaint. Below Enterprise, even on
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/protectmyorder-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/pf_Igy3U3h0/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>ProtectMyOrder Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Start with what is no longer there. Read on 18 September, on 5 October and again in our own test session on 17 November 2026, the Shopify App Store listing for this app is gone: the page says it is not currently available and sends support questions to the vendor. The vendor&#x27;s site is still live and still selling, and its own footer still links to that dead page. The way in is now a form and a collaborator-access request rather than an install button, and the $20 monthly minimum, which only ever appeared on the App Store plan, no longer appears anywhere a buyer can read it.
-
-That removes the discrepancy this review was first built around and leaves a harder one. Everything you can now learn about what this costs sits on a page the vendor controls, and all three tiers take a share of your upsell revenue rather than a fee. On Standard the pitch is that you keep 80%, and whether that is profit is settled by your own loss rate: a missing parcel is your replacement, your postage and your conversation.
-
-The public record has thinned with the listing. Twelve reviews sat on it in August, most of them from 2024, and while it is down that record is not readable at all: the revenue figures merchants quote on the vendor&#x27;s own site are theirs and unaudited. Selling package protection also brushes against insurance rules in some jurisdictions. The vendor says its arrangement has been verified with US and UK insurance lawyers, which is their statement rather than a regulator&#x27;s; if you trade where that matters, ask your own adviser what you are allowed to sell before you turn it on.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/pf_Igy3U3h0</video:player_loc>
-    <video:publication_date>2026-09-19T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/pumper-bundles-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/lqv53m12_As/hqdefault.jpg</video:thumbnail_loc>
@@ -1640,20 +1108,6 @@ The public record has thinned with the listing. Twelve reviews sat on it in Augu
       <video:description>The paid tiers ship the same features, so what you are buying is a ceiling on the revenue the app is allowed to earn you. The bill therefore rises exactly when the app is working, and it rises in steps: pass $300 and you owe $9.99, pass $1,000 and you owe $29.99, pass $5,000 and you owe $49.99. Read that in both directions. It makes every upgrade past the first buy you nothing new, only permission to keep going. The free plan is smaller than the listing suggests: in our own test on 17 November 2026 it left out Buy X Get Y, Mix and Match, upsells and free shipping goals, and the app calls its $300 a lifetime limit. The one number the pricing table never defines is how that attributed extra revenue is measured, and it is the number the entire ladder rests on.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/lqv53m12_As</video:player_loc>
     <video:publication_date>2026-09-26T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/quartile-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ukTP19Ocni8/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Quartile Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Everything about the sales motion here is a conversation. The product is sold as a platform plus a dedicated account team, and there is no self-serve entry: the only route in is Request Demo. That carries a cost which never appears on the page: you cannot size this against your ad budget before you talk to someone, and you cannot put it next to a competitor on paper. It matters more than usual in this category, because the direct peers do publish. Our own dossiers have Teikametrics at $149 a month billed annually for up to $10K in monthly ad spend, plus 3% of spend above that (read 2026-08-01), and BidX at €495 a month for its self-service Amazon tier (read 2026-08-06). Against those two, Quartile is an unknown until you have a quote in hand.
-
-The introductory offer that used to soften this has been withdrawn. In August 2026 a referral link carried 40% off a new customer&#x27;s first three months; re-read on 11 September 2026, quartile.com/partners publishes no customer discount at all: it now rewards the person making the introduction, by an amount it declines to name. So there is no published discount left to negotiate against, and the quote is the only figure in the entire transaction.
-
-One more figure to handle carefully: the 41% average increase in ROAS on their homepage is Quartile&#x27;s own number, measured by Quartile on Quartile&#x27;s customers. Nobody independent has checked it and neither have we, so ask what the sample was and over what period before you let it weigh on the decision.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ukTP19Ocni8</video:player_loc>
-    <video:publication_date>2026-08-11T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1678,26 +1132,6 @@ Going over the cap does not bill you, it switches you back. The vendor&#x27;s FA
 The two pricing pages tell different stories. The Shopify listing stops at Basic 3, $39 a month for 25,000 sessions. The vendor&#x27;s pricing slider goes on to $59, $79, $129, $199 and $349 a month, and the product cap stays at 100,000 on every tier up to $199; the listing&#x27;s line that it scales to 1M+ products describes only the $349 unlimited tier. The customer logos (Levi&#x27;s, Skechers, alo) and the claims of 5,000+ stores and a doubled search conversion rate come from the vendor&#x27;s own site and are not sourced there. We installed it in a Shopify development store on 16 Nov 2026.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/eXszbUX1BrQ</video:player_loc>
     <video:publication_date>2026-10-07T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/redeemly-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/BZf3z_aAb8o/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Redeemly Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Every order your store takes counts towards the plan allowance, not just the orders that earn cashback. Above the allowance each order costs $0.20, or $0.10 on Scale, and on Free the admin locks once you pass 50 orders in 30 days. Campaigns need Growth at $79. The older FAQ says store credit cannot pay recurring subscriptions or be used in the Shop app or on POS.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/BZf3z_aAb8o</video:player_loc>
-    <video:publication_date>2026-10-23T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/reditus-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/qTSCALwQ624/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Reditus Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The advertised $99 is the annual-commitment rate: month-to-month is $149. The affiliate-marketplace listing, often the very reason teams pick Reditus, only comes with Scale Up: $4,788 per year, annual-only. And payout processing fees of 5% (card) or 2% (invoice) sit on top of every plan.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/qTSCALwQ624</video:player_loc>
-    <video:publication_date>2026-08-23T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1803,30 +1237,6 @@ Two documents disagree on how to leave. The pricing FAQ says you can cancel any 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/salesflow-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/V4RzSbUm7p4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Salesflow Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The per-seat rate falls with team size but the monthly bill does not follow it: 19 seats on Starter is $1,330 while 20 seats on Pro is $799, so a team that stops one seat short of a tier pays $531 a month more for less. The same cliff sits at 49-to-50 seats and again at 99-to-100. And the monthly quotas are the real ceiling: 400 invites and 800 Open InMails is a fixed budget, not a starting point.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/V4RzSbUm7p4</video:player_loc>
-    <video:publication_date>2026-09-10T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/scarcity-ai-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zuRlrYlY4NA/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Scarcity.AI Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>All three read real data, which is worth saying before anything else: the low stock counter shows inventory levels and the visitors counter reads unique visitors, live traffic and product views. Nothing here invents a number.
-
-But the visitors counter carries two settings that shape which true number a shopper sees. It can show the counter only after a set number of views, so a quiet product simply displays nothing rather than a small figure. And the time frame is yours to set, so &#x27;twelve people viewed this&#x27; can mean twelve in five minutes or twelve since yesterday, presented identically. Neither setting fabricates anything; together they let you present a true number that a reasonable shopper would read as something else.
-
-That distinction is where the legal line sits. The FTC treats false urgency and scarcity as deceptive practice under section 5 of the FTC Act, and the examples in its dark-patterns guidance are close to these mechanics: a low-stock claim when stock is plentiful, or a cart-activity figure well above the real one. The test is whether a reasonable consumer would be misled about a material fact. That test does not apply to the app; it applies to how you configure it, which means the compliance question lands on your desk rather than the developer&#x27;s.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/zuRlrYlY4NA</video:player_loc>
-    <video:publication_date>2026-09-21T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/scrolly-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/-1-SauAjrFo/hqdefault.jpg</video:thumbnail_loc>
@@ -1846,16 +1256,6 @@ What changed is which half you pay for. Re-read on 2 November 2026, the free pla
       <video:description>Data accuracy is the recurring complaint: independent tests put email deliverability around 74% (20–30% bounce) versus ZoomInfo&#x27;s ~2–3%, so real cost per usable contact climbs. The buying experience is the other weak spot: sales-led, auto-renew with 30–60 day written cancellation, and reports of charges after a &#x27;confirmed&#x27; cancellation.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/QYMT16yvO8w</video:player_loc>
     <video:publication_date>2026-10-12T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/seel-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/9PUSZXxoq5g/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Seel Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Two things to weigh, and neither is the price you pay, because you do not pay one. First, you cannot set the fee. Seel&#x27;s algorithm prices it, so if it lands too high for your niche and shoppers stop opting in, your only lever is switching the feature off entirely. Second, the charge appears on your checkout, not Seel&#x27;s: shopper-side complaints filed with the BBB describe the fee arriving in the cart with the opt-out easy to miss, and that lands on your brand. Test it as a customer before you enable it. Also check the platform list: Shopify, BigCommerce and Adobe Commerce only, with no WooCommerce, Wix or custom storefront support.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/9PUSZXxoq5g</video:player_loc>
-    <video:publication_date>2026-08-11T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -1891,26 +1291,6 @@ And treat the vendor&#x27;s headline claims as claims: the 20% AOV increase and 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/seller-investigators-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/4y9s3OuCsWc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Seller Investigators Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Contingency pricing is the honest kind, you pay only out of money that arrived, but 25% of a recovery is not the same as 25% of a profit, and there is one question that decides whether this is worth it for you. Amazon reimburses some categories automatically, and its policies on that have changed more than once. So ask, before you sign: which of these cases would Amazon have settled on its own within the claim window, and what exactly is the 25% charged on: the gross amount recovered, or what is left after Amazon&#x27;s own fees? A free audit that finds $20,000 sounds decisive until you learn how much of it was already on its way. Ask for the split, in writing, before the audit turns into an engagement.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/4y9s3OuCsWc</video:player_loc>
-    <video:publication_date>2026-09-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/seller-snap-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/T73Iiyfb-ZE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Seller Snap Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Read the caps before you read the prices, because the caps are what you are actually buying. Two of them deserve scrutiny. First, the revenue limits: $15,000 on Starter, $30,000 on Accelerator. Until September the pricing page printed them with no period attached; we asked, and Seller Snap confirmed to us in writing on 24 Jul 2026 that both caps are calculated per month, which is how the page has printed them since (&#x27;Up to $15K/mo revenue&#x27;). That is the reading that costs you money. $15,000 a month is roughly $500 a day, so a seller who already clears that sits above Starter before signing up, and $30,000 a month puts the ceiling of Accelerator within reach of a shop doing $1,000 a day. Measure your own monthly revenue against the tier first, because the page will not do it for you. Second, the SKU limit sits at 1,000 on both of the lower tiers, so catalog growth alone (not revenue, not users) can push you up a step. And the steps are steep: leaving Accelerator for Standard means $425/month annually or $500 monthly, roughly twice what you were paying, for capacity rather than for any feature you did not already have. The cheapest door is also not quite $100: Starter is annual-billing only, so the lowest month-to-month entry into the product is $250/month. Finally, the annual Accelerator rate rose from $175 to $212 a month between our September and October readings while the monthly rate stayed at $250, so confirm the figure on the page the day you sign rather than one from a screenshot. Worth checking first, though: Amazon already includes a rule-based repricer. Automate Pricing comes with the Professional selling plan and supports rules such as Competitive Featured Offer and Competitive Lowest Price with a seller-set price floor, so if your problem is simply matching the competitive price without going below cost, test that before paying for anything. And note what sets your tier: their FAQ says pricing follows the total number of SKUs in your Seller Central accoun</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/T73Iiyfb-ZE</video:player_loc>
-    <video:publication_date>2026-07-24T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/sellfy-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/hrZ4L70Xi8Y/hqdefault.jpg</video:thumbnail_loc>
@@ -1941,20 +1321,6 @@ And treat the vendor&#x27;s headline claims as claims: the 20% AOV increase and 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/shipdock-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/afNIWOR8XDY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Shipdock Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Read the carrier list against your own country before anything else. The listing slug is &#x27;packeta&#x27;, the developer is happyapps.cz, and cash-on-delivery tracking is a headline feature: all three point at Central and Eastern Europe, where Packeta and Zásilkovna are everyday carriers and COD is a normal way to pay. More than twenty carriers are supported, but a US or UK merchant should confirm theirs is among them before the five-day trial starts.
-
-The second thing is the trial length against the job. Five days on Lite and Basic is short for a shipping integration, because the test that matters is a real order going out with a real label to a real address. Install it on a day you are actually shipping, not on a quiet Sunday.
-
-Third, the listing and the app disagree on the plans. On 17 November 2026 the listing showed Lite, Basic and Shopify Plus, while the app, in our own test session on 17 November 2026, showed Lite and Full and no Plus plan, with a free starting state that could not create a provider or a label.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/afNIWOR8XDY</video:player_loc>
-    <video:publication_date>2026-09-21T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/shorby-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/pmXnWwttIaE/hqdefault.jpg</video:thumbnail_loc>
@@ -1962,26 +1328,6 @@ Third, the listing and the app disagree on the plans. On 17 November 2026 the li
       <video:description>In a category where the market leader has a generous free plan, Shorby charges from day one, so it has to earn the gap. Its case rests on two differentiated features: messenger deep-links, one tap into WhatsApp/Telegram chats, and retargeting pixels firing on every click. If you use neither, Linktree&#x27;s free tier wins; if messenger-first selling or ad retargeting is your funnel, the $15 pays for itself.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/pmXnWwttIaE</video:player_loc>
     <video:publication_date>2026-07-22T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/signitic-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ivUQWwWuQpo/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Signitic Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The homepage sells deployment &#x27;without going through IT&#x27;, and Signitic&#x27;s own help centre contradicts that on every path in. Connecting Google Workspace is possible only from the Super Admin profile, and if that admin ever changes you have to reconnect or call support. Microsoft 365 needs an Azure Active Directory administrator account. Rolling out the Outlook add-in, the fuller of the two Microsoft options, needs a Microsoft 365 Global Administrator plus the Exchange Administrator role carrying the ReadWriteMailbox permission, must not be installed by end users themselves, and can take up to 72 hours to appear in people&#x27;s Outlook. Marketing does keep the keys afterwards, which is the real promise; it does not get them without IT first. The add-in also needs a Microsoft 365 Outlook licence at version 16.0.14026.20000 or later, so Outlook 2013 to 2021 and Apple Mail fall back to the Signitic agent, which pushes plain signatures instead.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ivUQWwWuQpo</video:player_loc>
-    <video:publication_date>2026-09-30T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/similarweb-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/yCoBSgtFR98/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Similarweb Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Similarweb does publish a price: $125 a month for one seat on annual billing, or $199 if you pay monthly. What it does not publish is anything above one seat: the business and enterprise tab carries no figure at all and routes straight to a sales call, where the number depends on what they think you can pay. So the decision splits in two. One analyst can price this today and start a trial without speaking to anyone. A team walks into a negotiation, and should walk in with a ceiling already written down, plus the two line items priced apart from the seats: 37 months of data history is an add-on, and API access is quoted separately.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/yCoBSgtFR98</video:player_loc>
-    <video:publication_date>2026-08-06T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -2005,16 +1351,6 @@ Third, the listing and the app disagree on the plans. On 17 November 2026 the li
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/social-bar-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/2oSZvczWq30/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Social Bar Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>This is a styling subscription, and the listing&#x27;s own framing oversells it: social icons and share buttons build no trust on their own, and &#x27;boost sales with social proof&#x27; is a claim the app has no way to support. The free plan is free in a way that will not help you, since it is restricted to development and partner stores, so any live store is on $4.99 a month or $41.88 a year for something most themes already do in the footer. The 5.0 average deserves reading rather than trusting: two of the three reviews on the listing were written after 11 and 13 minutes of use and praise setup rather than results, while the one longer-running reviewer reports that icon placement is limited and the app is tricky to figure out at first. And more than 80 platform options mainly tempts you to advertise accounts you no longer maintain.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2oSZvczWq30</video:player_loc>
-    <video:publication_date>2026-10-02T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/softsync-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/9d4bHRCeCk8/hqdefault.jpg</video:thumbnail_loc>
@@ -2026,46 +1362,6 @@ On Pro the monthly allowances are 1,000 campaign emails and 1,000 AI chats per u
 Month-to-month billing costs about a third more than yearly: $39 against $29 on Pro, $79 against $59 on Business. There is no free plan, and the pricing page does not state a trial length; it says the checkout shows any trial terms. SoftSync&#x27;s own home page says it has no integrations directory and instead gives your AI agent a way in through the API and MCP access; if your stack depends on ready-made connectors, check the specific ones on the integrations page before you commit. We found no independent buyer reviews we could read, so the only voices on the site are the testimonials SoftSync chose, most of them from founders and investors rather than daily users.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/9d4bHRCeCk8</video:player_loc>
     <video:publication_date>2026-10-07T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/spiky-ai-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/4OWXaW-zQWQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Spiky.ai Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The number to check first is the meeting cap, not the price. Plus and Pro both stop at 30 meetings per user per month, so the step from $15 to $24 buys features, not capacity. A rep taking two calls a day passes 30 in three weeks, which pushes you to Premium at $40, nearly triple the entry price, for volume rather than capability. Price this from your team&#x27;s actual call count and you will land on the right tier; price it from the feature table and you will not.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/4OWXaW-zQWQ</video:player_loc>
-    <video:publication_date>2026-09-02T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/spocket-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/TkTFvLoKl_Y/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Spocket Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Spocket&#x27;s pitch is faster-shipping US and EU suppliers, and that&#x27;s real, but you still pay twice: the monthly subscription and the wholesale product cost, so margins depend on picking items with room to mark up. Catalog breadth is narrower than giant AliExpress-based tools (that&#x27;s the trade for vetting and shipping speed), and the low Starter product cap pushes serious stores up to Pro quickly. It reduces, not removes, the usual dropshipping risks.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/TkTFvLoKl_Y</video:player_loc>
-    <video:publication_date>2026-08-06T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/stackable-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/9ku0RE91sXQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Stackable Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The two halves of the pitch are priced five times apart. Discount stacking (order, collection and shipping discounts redeemed with a single code) is the $19.99 Growth plan, the one the listing labels &#x27;For Non-Plus&#x27;. The checkout upsells and linked discounts the app leads with sit in the $99.99 Unlimited tier only, so a merchant who came for the upsells is reading $1,199.88 a year rather than $239.88. There is no free plan to settle whether the stacking alone lifts an order, so the seven-day trial is the entire evaluation. One more thing to check before you commit: the Website link on the listing, www.stkbl.app, now redirects to the documentation for Discount Kit (a different, pricier Optizio app) and that documentation does not mention Stackable anywhere (checked 6 September 2026). For an app that launched on 13 October 2020 and has collected 54 App Store reviews since, ask support where the current documentation lives before the trial clock starts.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/9ku0RE91sXQ</video:player_loc>
-    <video:publication_date>2026-09-27T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/stamped-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/7hg6fGxlMNQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Stamped Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The ladder climbs at every order step. Reviews runs from $23 a month at 200 orders to $799 on Unlimited, Repeat from $299 at 5,000 orders to $1,999, and crossing 5,000 orders doubles Reviews from $99 to $199. Loyalty is no longer priced on the pricing page, though the app&#x27;s own plan screen sells it from $299 at 5,000 orders, while the FAQ still quotes $798 for multi-product access, so anyone buying more than one product depends on a sales quote. Stamped charges another $100 a month for each domain beyond the two included. Each additional store gets its first month free. Start with one product and price the step above the volume you actually expect.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/7hg6fGxlMNQ</video:player_loc>
-    <video:publication_date>2026-08-05T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -2105,36 +1401,6 @@ Finally, the data access. When we read it in August 2026 the listing stated the 
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/storylane-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/EDc5nvAwpuU/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Storylane Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The jump from Starter to Growth is $50 to $625 a month (twelve and a half times) and the free tier is capped at one live demo, so the moment you want a second demo published you are on the ladder. What is actually being sold at each step is visitor de-anonymisation: 250 a month on Starter, 2,500 on Growth, 10,000 on Premium. Price that against what you already pay a separate tool to do, because it is the meter that decides your tier, not the number of demos. Extra seats are charged on top at $40 to $100 each, which means a five-person sales team on Starter is not $50 a month, it is $210.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/EDc5nvAwpuU</video:player_loc>
-    <video:publication_date>2026-09-05T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/streak-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/NybMckV26yc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Streak Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The pitch, CRM living inside Gmail, is also the ceiling: everything happens in the inbox, which power users love and growing teams outgrow (reporting, permissions, cross-team process). And note the trajectory: the free tier is gone and per-seat prices sit at real-CRM levels now, so the &#x27;lightweight Gmail add-on&#x27; framing no longer matches the invoice. If the inbox is where your deals live, few tools feel this natural.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/NybMckV26yc</video:player_loc>
-    <video:publication_date>2026-07-27T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/success-co-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/U8vsVmhbtZQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Success.co Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The ladder rewards size rather than commitment: each band&#x27;s rate applies only to the seats inside it, so the 26th user costs a dollar less than the 25th, and the annual discount is worth about the same single dollar per user. So the number that decides your bill is headcount, not billing term, and at the small end, where most teams start, $12 a user is the least favourable rate on the whole page. The two capabilities a security team will ask for first, SSO and SCIM, are not in any plan: they are $250 a month each, which on a 20-person account doubles the bill.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/U8vsVmhbtZQ</video:player_loc>
-    <video:publication_date>2026-07-20T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/supaeasy-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/DeCPnOeSjPo/hqdefault.jpg</video:thumbnail_loc>
@@ -2142,16 +1408,6 @@ Finally, the data access. When we read it in August 2026 the listing stated the 
       <video:description>Two things the marketing glosses over. First, the &#x27;free&#x27; plan is development-stores only, so any live use is paid, and the AI generator that headlines the app is not in Premium ($49) but in Advanced ($99), plus AI credits bought separately ($25 per 50), so the AI promise realistically costs $99+ a month. Second, the rating is suspiciously spotless: 5.0 across 233 reviews, all five-star, on the App Store listing on 29 September 2026, and the praise dwells on fast human support (Andrea, Fabio) more than on the no-code AI running unattended, which hints the tool can need hand-holding.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/DeCPnOeSjPo</video:player_loc>
     <video:publication_date>2026-09-24T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/super-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/3ubzu9wWGtA/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Super Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>If you are on Shopify Plus, the price block on the listing is not the one you pay from: the three published tiers exclude Plus stores in their own text, and the tier that covers you is $24.99 in a help-centre article. Beyond that, this vendor moves prices without announcing it. On 24 August 2026 another Effective Apps title, TnC, carried a ladder we had verified the day before; twenty-four hours later every tier had gone up with no change to the feature lists. It happened here too: between 13 October and 2 November 2026 every tier on this listing was repriced downwards while the developer&#x27;s own price article kept the old figures. Treat any price for this developer that is older than the day you read it as a guess, this one included. The review base is broad and middling: 4.7 over 254 reviews on 12 September 2026, 227 of them five-star but seven at one star, on an app listed since 17 August 2020. The app reads customer device and activity data and can view and edit products, orders and the Online Store. And be honest about what it sells. Gift wrap lifts average order value at the margin, so the app has to clear $4.99 to $24.99 a month in extra gift revenue before it pays for itself, and the revenue reporting that would tell you whether it does is promised for Pro in the help article but no longer named on the listing card.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/3ubzu9wWGtA</video:player_loc>
-    <video:publication_date>2026-09-30T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -2270,22 +1526,6 @@ The Fixed plans are labelled a limited-time deal, and the page does not say when
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/tnc-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/iMaahdaCmLM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>TnC Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Start with the badge at the top of the listing, because it is the one thing on this page that misleads. “Free plan available” is displayed twice, and the free plan is Development Stores: for development and partner stores only, with payment activated on upgrade. A store that takes real orders has no free tier here, and in our own test session on 17 November 2026 the app did not offer even that plan on a Shopify development store: its first screen asked us to pick a paid plan to start the 7 day free trial. It is the same shape as this developer&#x27;s Blocky and TiXel listings, where the advertised free plan is also development stores rather than a working free tier, so read it as a house pattern rather than an oversight.
-
-Second, the App Store&#x27;s pricing table is incomplete. The vendor&#x27;s own help-centre article lists a Plus Plan at $19.99 a month, Shopify Plus only, and describes it as the plan that shows the checkbox in the actual checkout page. The App Store listing shows four plans and not that one. The same article answers its own hidden-fees question with “No. All pricing is transparent and listed above”, which is true of that article and not of the listing most buyers will read first. If you are on Plus and you want consent captured in checkout rather than in the cart, the price is four times the $4.99 headline.
-
-Third, the feature that makes the app defensible costs extra, and what it costs is not stable. Basic at $4.99 shows the checkbox; it does not record when anyone ticked it. Consent date logging starts on Advanced at $9.99. Across our readings the step from checkbox to audit trail has been $3, then $5, then $4, and is now $5 again (listing, read 17 November 2026), with identical feature lists every time and no note on the listing about any of the changes. For an app whose pitch is chargebacks and legal risk, an audit trail as a paid upgrade is worth knowing before you compare $4.99 against anything else.
-
-Fourth, be clear about what this can and cannot enforc</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/iMaahdaCmLM</video:player_loc>
-    <video:publication_date>2026-09-22T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/track123-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/1fOYW0dtJpM/hqdefault.jpg</video:thumbnail_loc>
@@ -2297,16 +1537,6 @@ Annual billing swaps the surprise bill for a silent stop. The pricing article sa
 The features most stores would pay for sit on the $49 tier. Estimated delivery dates, automatic translation of carrier scans, removal of the Track123 branding and the Klaviyo, Omnisend, Slack and Gorgias integrations are all Advanced; Growth at $9 adds custom email notifications, PayPal and Stripe tracking sync, data export and analytics. The critical reviews are about data quality: in April 2026 a US merchant said a UPS parcel due that day showed an arrival</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/1fOYW0dtJpM</video:player_loc>
     <video:publication_date>2026-10-08T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/ueni-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/6YaPjif9GmI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>UENI Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>It&#x27;s done-for-you, which is the appeal and the catch. DIY editing and customisation are limited, e-commerce and integrations are basic, and the most common complaint is the gap between the 7-day promise and reality: slow design turnaround and patchy communication with the team. Expect some upselling.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/6YaPjif9GmI</video:player_loc>
-    <video:publication_date>2026-07-23T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -2390,16 +1620,6 @@ The features most stores would pay for sit on the $49 tier. Estimated delivery d
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/visibility-mesh-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/rXdCBscalgE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Visibility Mesh Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>It is young and small: launched on the Shopify App Store on 10 July 2026, with a handful of reviews. AI-search visibility is hard to measure and the vendor itself promises no rankings, citations, traffic or sales, so you are paying for an audit and a fix list, not an outcome. Only Growth at $179 applies fixes; on the lower plans the work is yours. The cancellation policy on its website still names older plan names (Essential, Advanced, Agency) and rules out partial-month refunds.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/rXdCBscalgE</video:player_loc>
-    <video:publication_date>2026-11-02T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/vista-social-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/4-moFplUSf4/hqdefault.jpg</video:thumbnail_loc>
@@ -2434,16 +1654,6 @@ The two pricing pages do not match. The listing stops at Pro, $79 a month; the v
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/warmup-inbox-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/hu9ZzwIgN0Q/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Warmup Inbox Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The pricing is published and readable: three tiers, per inbox, with both billing toggles printing a rate: $19, $59 and $99 monthly, or $15, $49 and $79 on the yearly plan. The bigger caveat is structural: warmup is priced per inbox, so a team running twenty sending addresses pays for twenty, although the published volume ladder brings Pro down to $35 an inbox on yearly billing from fifteen inboxes. And warmup is a floor, not a ceiling: it builds sender reputation, but no amount of it rescues a bad list or a bad offer.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/hu9ZzwIgN0Q</video:player_loc>
-    <video:publication_date>2026-07-13T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/warn-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/F7zoT1cRvIs/hqdefault.jpg</video:thumbnail_loc>
@@ -2468,16 +1678,6 @@ The free plan is usable on a live store, which is worth saying plainly: the same
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/wiz-checkout-upsell-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/cQnDfYQxmMw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Wiz Checkout Upsell Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The name says checkout, but the $49 Essential plan does not include checkout upsells. That tier is post-purchase, thank-you page and order status page only, and the listing explicitly marks it as not applicable for Shopify Plus. Everything the app is named after: checkout upsells, checkout banners and trust badges, input fields, gift messages, free gifts at checkout: starts on the $99 Plus Growth plan. There is no free plan either, only a 14-day trial; as of 19 September that tier carries a BFCM offer of $1 for the first month, undated, so today the cheapest honest look at checkout upsells is a dollar and after this promotion it is $99 a month again. And A/B testing across all extensions, the feature you would want precisely to prove that $99 was worth it, sits one rung higher again at $199, even though the listing advertises built-in A/B testing in its own highlights.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/cQnDfYQxmMw</video:player_loc>
-    <video:publication_date>2026-09-26T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/zendrop-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/TMFiUCdTd5c/hqdefault.jpg</video:thumbnail_loc>
@@ -2485,16 +1685,6 @@ The free plan is usable on a live store, which is worth saying plainly: the same
       <video:description>The free plan is a catalogue browser rather than a working tier: it allows no linked products, so nothing can actually be sold through it. Past that you are paying for an allowance, not for capability: Beginner, Pro and Plus carry exactly the same feature list, and the only thing $79 buys over $29 is room for more than a hundred linked products. The subscription is also the smaller half of the bill: product and shipping cost lands per order on top, and Zendrop bills that separately from your Shopify invoice, so the figure you budget is not the figure you pay. Their own pricing page and the App Store listing do not agree: the site sells Free, Pro and Plus with annual rates and no $29 tier, which means the price depends on where you sign up. And the 4.5 average covers a split verdict, with 83% five stars alongside 7% one star across 1,264 reviews (read 5 October 2026): 86 people rating it bottom of the scale. In our own test of 17 November 2026 the app&#x27;s onboarding offered only Plus and a Flex route, so the listing&#x27;s $29 and $49 tiers and its free level were not on offer inside the app.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/TMFiUCdTd5c</video:player_loc>
     <video:publication_date>2026-09-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/ereleases-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/kG5_YK7yaBY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>eReleases Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>This is a per-release service, not software, so there is no ongoing plan or free trial. Add-ons cost $150 or more each, the page shows no refund terms, and the claims about reach and results are the vendor&#x27;s own and we did not verify them.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/kG5_YK7yaBY</video:player_loc>
-    <video:publication_date>2026-11-22T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -2515,24 +1705,6 @@ The free plan is usable on a live store, which is worth saying plainly: the same
       <video:description>The tier pages sell live funnels, but the meter that empties first is contacts. Start collects 300 contacts a month against 10,000 funnel visits, so a funnel converting at 3% hits the contact ceiling and the visit ceiling in the same week, and the next 200 contacts cost €8.33 on top. Those two meters appear only in the in-app comparison table; the public table publishes the AI-credit allowance but not visits or contacts. The free plan is documented in exactly one place, and not where you would look for it: the pricing FAQ caps it at 50 submissions or 500 visits a month and warns that your funnels lock until the next calendar month if you hit that without upgrading, while the plan cards say nothing at all about what it includes. We measured that part: 2 live funnels, involve.me branding, no team seats, and you only learn it by hitting the wall, because a free account has no usage panel: “Plans &amp; Billing” goes straight to the upgrade page. And the honest fundamental for any interactive-funnel tool: quizzes and calculators convert traffic you already have: they don&#x27;t create it, so validate on the free plan before the subscription outruns the pipeline.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/7cIqRToMKIE</video:player_loc>
     <video:publication_date>2026-08-30T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://marketingandsalessoftware.com/repete-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/AbxgUkAzvC4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>rePete Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The pricing is honest and the arithmetic still deserves care, because this is a percentage with no ceiling on it. There is no cap, no volume discount and no tier: 3% of attributed reorders at $5,000 a month is $150, at $50,000 it is $1,500, and at $200,000 it is $6,000: for the same software. Most Shopify apps stop charging more once you pass their top tier; this one never does. If rePete works, the bill grows exactly as fast as the result, which is the deal you are signing rather than a trap, but it is the opposite shape to every subscription app you are comparing it against.
-
-The seven-day window is where I would push back. Direct Sales at 3% requires the purchase within 24 hours of the nudge, which is a strong causal claim. Assisted Sales at 1% counts anything that lands within seven days, and a customer who buys coffee, supplements or pet food every month was going to reorder in that window anyway. You will pay 1% on a quantity of revenue that would have arrived without the message, and there is no way to tell from the outside how much. Ask for the split between direct and assisted in your first month before you judge the return.
-
-The highest rate sits on the smallest claim. Upsells and cross-sells are 5%, charged on any extra item added beyond the reorder product, so a customer who reorders and adds one more thing pays 3% on the first and 5% on the second. That is the most expensive rate on the page attached to the action rePete has the weakest claim to have caused.
-
-The evidence base is thin rather than bad. Nine reviews, all five-star, the visible ones from early September 2026 and describing two to three months of use. That is real usage by named stores, and it is still nine.
-
-One thing to read before installing: the data scope is wide. The listing asks to view sensitive customer data, and to view *and edit* customers, products, orders, discounts, shop analytics and the online store. That is consistent with an app that writes discounts and builds carts, but </video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/AbxgUkAzvC4</video:player_loc>
-    <video:publication_date>2026-10-05T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
