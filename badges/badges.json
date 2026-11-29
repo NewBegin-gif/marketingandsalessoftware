@@ -2609,6 +2609,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/smarty-discounts-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/smarty-discounts.svg\" width=\"340\" height=\"115\" alt=\"Smarty Discounts hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 9; 2 confirmed · 1 contradicted · 6 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "socialbee",
+  "name": "SocialBee",
+  "review_url": "https://marketingandsalessoftware.com/socialbee-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/socialbee.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#socialbee",
+  "tested_on": "2026-11-05",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 4",
+   "1 confirmed · 3 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "SocialBee hands-on test by Marketing & Sales Software, 5 Nov 2026: Vendor claims checked 4; 1 confirmed · 3 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/socialbee-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/socialbee.svg\" width=\"340\" height=\"115\" alt=\"SocialBee hands-on test by Marketing &amp; Sales Software, 5 Nov 2026: Vendor claims checked 4; 1 confirmed · 3 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "socialdesk",
   "name": "SocialDesk",
   "review_url": "https://marketingandsalessoftware.com/socialdesk-review.html",
@@ -3167,6 +3183,23 @@
   ],
   "alt": "WhatConverts sign-up attempt by Marketing & Sales Software, 12 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/whatconverts-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/whatconverts.svg\" width=\"340\" height=\"132\" alt=\"WhatConverts sign-up attempt by Marketing &amp; Sales Software, 12 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "wholesale-gorilla",
+  "name": "Wholesale Gorilla",
+  "review_url": "https://marketingandsalessoftware.com/wholesale-gorilla-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/wholesale-gorilla.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#wholesale-gorilla",
+  "tested_on": "2026-11-17",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 3",
+   "2 confirmed · 1 not comparable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Wholesale Gorilla sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 2 confirmed · 1 not comparable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/wholesale-gorilla-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/wholesale-gorilla.svg\" width=\"340\" height=\"132\" alt=\"Wholesale Gorilla sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 2 confirmed · 1 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "wiz-email-app",
