@@ -2105,19 +2105,19 @@
    "entry_price": "$29",
    "entry_price_terms": "per month, 1 user, unlimited usage",
    "pricing_status": "public",
-   "price_note": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life. Solo is $29/month for one user with unlimited usage, up to 30 viewers per share and up to 10 video-conferencing participants. Team starts at $99/month for unlimited users sharing 100 meetings a month, rising in steps: Team 200 $194, Team 500 $467, Team 1000 $882, Team 2000 $1,562. Busy User discount plans cost less for a capped number of users — Team 100 at $59 for three users, Team 500 at $287 for fifteen. Enterprise is quoted per year and the page prints no figure. A meeting counts at 40 seconds with a viewer, or when you create a share link or segment, or on an Instant Demo call.",
+   "price_note": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life. Solo is $29/month for one user with unlimited usage, up to 30 viewers per share and up to 10 video-conferencing participants. Team starts at $99/month for unlimited users sharing 100 meetings a month, rising in steps: Team 200 $194, Team 500 $467, Team 1000 $882, Team 2000 $1,562. Busy User discount plans cost less for a capped number of users — Team 100 at $59 for three users, Team 500 at $287 for fifteen. Enterprise is quoted per year and the page prints no figure. A meeting counts at 40 seconds with a viewer, or when you create a share link or segment, or on an Instant Demo call. On 29 November 2026 the served page still showed Solo at $29 a month and Team from $99 a month with 100 shared meetings, and the same free plan (1 user, 15 meetings a month, 3 viewers per meeting, one-week recording retention). The Team 200 to Team 2000 steps and the Busy User prices are no longer in the served page text, so the figures above for those steps are the ones read on 9 October 2026 and were not re-confirmed.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life.",
-     "evidence_excerpt": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for…",
+     "evidence": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 15 days, then up to 15 sessions a month for life.",
+     "evidence_excerpt": "(read on crankwheel.com/pricing, 2026-08-21, re-verified unchanged 2026-10-09 and again for Solo and Team on 2026-11-29) A free plan with no payment details required — unlimited usage for the first 1…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-21"
   },
   {
@@ -6038,10 +6038,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September 2026. The theme pages on pixelunion.net print the price in plain text beside the 'Try theme for free' button, and the store's own product feed and the JSON-LD offer on those same pages carry the same figures, so all three agree: every theme is a one-time purchase in USD, Startup $100, Editions $120, Grid $280, Atlantic $300, Empire $360 and Tailor $360. That is a change between our two readings -- on 7 September the theme pages showed the button and no amount, and the price was readable only in the store's product data. The Shopify Theme Store lists Empire at the same $360 USD. Sister brand Out of the Sandbox, sold from outofthesandbox.com, runs from $220 (Responsive, Retina) and $240 (Launch, Pacific) through $260 (Parallax), $320 (Superstore) and $425 (Turbo) to $495 (Flex) and $499 (Amphora, Merlot, Vino); those amounts are from the 7 September reading and were not re-checked. The one recurring charge in the group is an optional Priority Support Subscription at $96 a year, auto-renewing, covering Pixel Union, Archetype, Clean Canvas and Out of the Sandbox themes.",
+   "price_note": "Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September and 29 November 2026. The theme pages on pixelunion.net print the price in plain text beside the 'Try theme for free' button, and the store's own product feed and the JSON-LD offer on those same pages carry the same figures, so all three agree: every theme is a one-time purchase in USD, Startup $100, Editions $120, Grid $280, Atlantic $300, Empire $360 and Tailor $360. That is a change between our two readings -- on 7 September the theme pages showed the button and no amount, and the price was readable only in the store's product data. The Shopify Theme Store lists Empire at the same $360 USD. Sister brand Out of the Sandbox, sold from outofthesandbox.com, runs from $200 (Parallax, Retina) and $220 (Responsive) through $240 (Launch, Pacific), $320 (Superstore) and $425 (Turbo) to $495 (Flex) and $499 (Amphora, Merlot, Vino); those amounts were read from outofthesandbox.com/products.json on 29 November 2026 (on 7 September Parallax was $260 and Retina $220). The one recurring charge in the group is an optional Priority Support Subscription at $96 a year, auto-renewing, covering Pixel Union, Archetype, Clean Canvas and Out of the Sandbox themes. On 29 November 2026 the Tailor page showed a 'Save -13 %' badge next to $360: the store data gives Tailor a compare-at price of $320, below its selling price, so the badge is a data error, not a discount.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-27",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": null
   },
   {

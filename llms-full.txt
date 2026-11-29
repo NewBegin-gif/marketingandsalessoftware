@@ -1156,7 +1156,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/pixel-union-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Pixel Union: Every theme is a one-time purchase in USD, Startup $100, Editions $120, Grid $280, Atlantic $300, Empire $360 and Tailor $360.
-- Price: Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September 2026. The theme pages on pixelunion.net print the price in plain text beside the 'Try theme for free' button, and the store's own product feed and the JSON-LD offer on those same pages carry the same figures, so all three agree: every theme is a one-time purchase in USD, Startup $100, Editions $120, Grid $280, Atlantic…
+- Price: Read on 7 September 2026, re-read on 12 September 2026 and again, unchanged, on 27 September and 29 November 2026. The theme pages on pixelunion.net print the price in plain text beside the 'Try theme for free' button, and the store's own product feed and the JSON-LD offer on those same pages carry the same figures, so all three agree: every theme is a one-time purchase in USD, Startup $100, Editions $120, Grid…
 
 ## Ploy
 - Review: https://marketingandsalessoftware.com/ploy-review.html
