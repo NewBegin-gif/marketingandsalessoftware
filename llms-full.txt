@@ -129,8 +129,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Atria
 - Review: https://marketingandsalessoftware.com/atria-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: The new Free account showed 1,250 credits; one generation of four variants cost 144 credits (1,250 to 1,106).
-- Verdict: Atria: Core is $129/mo, a stated $360 saving a year. Its edge is competitor ad intelligence plus creative generation in one place.
-- Price: (re-verified 2026-08-17 and 2026-10-07 on their own pricing page, annual billing, which Atria advertises as 20% off) Core is $129/mo, a stated $360 saving a year. That covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage and 3 brand profiles.
+- Verdict: Atria: team plans from $129/mo billed annually ($159 monthly); Plus read $343 under a Black Friday offer. Ad intelligence plus creative generation.
+- Price: (read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Billed monthly: Core $159, Plus $429, Business $1,199.
 
 ## Attribuly
 - Review: https://marketingandsalessoftware.com/attribuly-review.html
@@ -232,7 +232,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/bold-upsell-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Busy stores on the Shopify Basic plan". What we saw: About 8 minutes after the install and about 12 clicks from Manual Offers, one Upsell offer was made and shown in the preview inside…
 - Verdict: Bold Upsell: Shopify Basic is $4.99 a month, Shopify Grow $24.99, Shopify Advanced $74.99 and Shopify Plus $399.99. We have not run the app ourselves.
-- Price: (read 2026-10-06 on the Shopify App Store listing at apps.shopify.com/product-upsell, prices in USD) Four plans, and you do not choose between them: each is named after a Shopify plan, so the app costs what your store's own Shopify plan dictates. Shopify Basic is $4.99 a month, Shopify Grow $24.99, Shopify Advanced $74.99 and Shopify Plus $399.99.
+- Price: (read 2026-10-06 and again 2026-11-29 on the Shopify App Store listing at apps.shopify.com/product-upsell, prices in USD) Four plans, and you do not choose between them: each is named after a Shopify plan, so the app costs what your store's own Shopify plan dictates. Shopify Basic is $4.99 a month, Shopify Grow $24.99, Shopify Advanced $74.99 and Shopify Plus $399.99.
 
 ## Bookyourdata
 - Review: https://marketingandsalessoftware.com/bookyourdata-review.html
