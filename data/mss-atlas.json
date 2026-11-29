@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 350 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 351 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 350,
-  "flags": 526,
+  "tools": 351,
+  "flags": 527,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -3491,6 +3491,30 @@
    "first_observed_at": "2026-09-10"
   },
   {
+   "name": "Guideflow",
+   "category": "Sales & CRM",
+   "domain": "guideflow.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/guideflow-review/",
+   "from_price_usd_mo": 40.0,
+   "entry_price": "$40",
+   "entry_price_terms": "Solo · Solo $40 a month on guideflow.com/pricing, read 29 November…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-11-29 on guideflow.com/pricing, USD) Free: $0, 5 guideflows, 7 days of analytics, watermark, 1 team member. Solo: $40 a month, or $35 a month billed yearly, 1 member included, extra user $35 a month. Startup: $599 a month, or $499 a month billed yearly, 10 members included, extra user $50 a month. Advanced: $1,799 a month, or $1,499 billed yearly. Enterprise: contact sales.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-11-29 on guideflow.com/pricing, USD) Free: $0, 5 guideflows, 7 days of analytics, watermark, 1 team member.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.guideflow.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-29"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-29",
+   "first_observed_at": "2026-11-29"
+  },
+  {
    "name": "Gushwork",
    "category": "SEO & Marketing",
    "domain": "gushwork.ai",
@@ -4476,7 +4500,7 @@
    "entry_price": "$69",
    "entry_price_terms": "per month ($55 billed yearly) for unlimited users",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) No free plan, 14-day trial. Email is $69/month, or $55/month on yearly billing, covering unlimited users and 50,000 emails a month. Multichannel is $109/month per user, or $87/month yearly, with unlimited emails and messages and 5 senders per user. Quarterly billing saves 10% and yearly 20%. Enterprise (5+ users) is quote-only. Contact data is a separate add-on: Lead data enrichment is €20 a month (€16 a month on yearly billing) for 2,000 credits, which the page equates to about 400 emails or 100 phone numbers; unused credits roll over while you stay subscribed. Buying-intent signals are now their own add-on: €29 a month (€21 yearly) for 100 signals.",
+   "price_note": "(re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) No free plan, 14-day trial. Email is $69/month, or $55/month on yearly billing, covering unlimited users and 50,000 emails a month. Multichannel is $109/month per user, or $87/month yearly, with unlimited emails and messages and 5 senders per user. Quarterly billing saves 10% and yearly 20%. Enterprise (5+ users) is quote-only. Contact data is a separate add-on: Lead data enrichment is €20 a month (€16 a month on yearly billing) for 2,000 credits, which the page equates to about 400 emails or 100 phone numbers; unused credits roll over while you stay subscribed. Buying-intent signals are now their own add-on: €29 a month (€21 yearly) for 100 signals. Re-read on 29 November 2026 (served HTML of lemlist.com/en/pricing, this time in dollars, including the plan data behind the volume selectors). The Email plan is priced by monthly volume, not capped at 50,000: 50,000 emails cost $69 a month billed monthly, $62 quarterly or $55 yearly; 100,000 cost $89, $80 or $71; 200,000 cost $159, $143 or $127; 500,000 cost $359, $323 or $287; and 1,000,000 cost $659, $593 or $527. Multichannel is $109, $99 or $87 per user. Lead data enrichment also scales: 2,000 credits $20, $18 or $16; 5,000 $49, $44 or $39; 10,000 $94, $85 or $75; 25,000 $225, $203 or $180; 50,000 $441, $397 or $353; 100,000 $833, $750 or $666; 200,000 $1,568, $1,411 or $1,254. The 2,000-credit card now reads '400 emails or 80 phones', where it said 100 phone numbers in October. Buying intent signals: 100 for $29, $23 or $21; 200 for $55, $44 or $39; 500 for $130, $103 or $93; 1,000 for $238, $190 or $171; 5,000 for $1,068, $854 or $768. Checking the discount labels: yearly is 20% off on the seat plans ($69 to $55, $109 to $87), but on signals $29 to $21 is 28% off; quarterly Multichannel at $99 is 9% off $109, a little under the 10% the toggle states. The FAQ says the 14-day trial includes the Multichannel features except in-app calls, plus 200 free credits, and that credits are charged only for successful results.",
    "flags": [
     {
      "flag": "per_seat",
@@ -4484,7 +4508,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.lemlist.com/en/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-05"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "usage_metered",
@@ -4492,7 +4516,7 @@
      "evidence_excerpt": "Contact data is a separate add-on: Lead data enrichment is €20 a month (€16 a month on yearly billing) for 2,000 credits, which the page equates to about 400 emails or 100 phone numbers; unused credi…",
      "source_url": "https://www.lemlist.com/en/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-05"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -4500,11 +4524,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.lemlist.com/en/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-05"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-05",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-10-05"
   },
   {
