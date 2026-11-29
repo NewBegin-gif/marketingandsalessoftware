@@ -48,7 +48,7 @@
   "category": "Growth & Revenue",
   "domain": "adwisely.com",
   "desc": "Automated retargeting and prospecting ads on Meta and Google for Shopify, WooCommerce and BigCommerce stores.",
-  "link": "https://aibuildermarketplace.com/b2b/adwisely-review/",
+  "link": "https://marketingandsalessoftware.com/adwisely-review.html",
   "platform": "shopify"
  },
  {
@@ -1822,7 +1822,7 @@
   "category": "Marketing",
   "domain": "mktg.ai",
   "desc": "Always-on AI marketing analyst: unified creative visibility, live performance signals and plain-language questions over your own spend data. No public pricing, demo-first.",
-  "link": "https://aibuildermarketplace.com/b2b/mktg-ai-review/"
+  "link": "https://marketingandsalessoftware.com/mktg-ai-review.html"
  },
  {
   "name": "Modelize",
@@ -2379,7 +2379,7 @@
   "category": "Growth & Revenue",
   "domain": "riverside.com",
   "desc": "Records podcasts and video locally at each end, so guests on poor connections still come out broadcast-quality.",
-  "link": "https://aibuildermarketplace.com/b2b/riverside-review/",
+  "link": "https://marketingandsalessoftware.com/riverside-review.html",
   "replaces": "Zencastr"
  },
  {
@@ -2695,7 +2695,7 @@
   "category": "Growth & Revenue",
   "domain": "socialbee.io",
   "desc": "Social media management and scheduling with content categories. Plan, recycle and publish posts across all your channels from one calendar.",
-  "link": "https://aibuildermarketplace.com/b2b/socialbee-review/",
+  "link": "https://marketingandsalessoftware.com/socialbee-review.html",
   "replaces": "Hootsuite"
  },
  {
@@ -3282,7 +3282,7 @@
   "category": "E-commerce",
   "domain": "wholesalegorilla.com",
   "desc": "B2B wholesale inside an ordinary Shopify store: custom prices per customer group, a signup and approval flow, net payment terms, wholesale-only shipping rules and a quick-order form, so trade buyers order from the same storefront as retail customers. Nothing is metered: the three tiers gate features, not volume. Read on the App Store and the vendor's own comparison chart on 8 September 2026.",
-  "link": "https://aibuildermarketplace.com/b2b/wholesale-gorilla-review/"
+  "link": "https://marketingandsalessoftware.com/wholesale-gorilla-review.html"
  },
  {
   "name": "Wing Assistant",
@@ -3437,7 +3437,7 @@
   "category": "E-commerce",
   "domain": "dynasort.io",
   "desc": "Shopify app that re-sorts collections, variant lists, search results and upsell blocks automatically, using recipes built from 60+ signals such as sales, margin, inventory and reviews.",
-  "link": "https://aibuildermarketplace.com/b2b/dynasort-review/",
+  "link": "https://marketingandsalessoftware.com/dynasort-review.html",
   "platform": "shopify"
  },
  {
@@ -3462,15 +3462,6 @@
   "desc": "Shopify app that plays a track of your choice in the background of a storefront, with control over the player's colour, size, position, volume, loop and autoplay, and sources ranging from an uploaded MP3 to Spotify, SoundCloud, Apple Music and YouTube formats. Built for Shopify, live since January 2020.",
   "link": "https://aibuildermarketplace.com/b2b/mx-ai-review/",
   "platform": "shopify"
- },
- {
-  "name": "Helm",
-  "category": "Analytics",
-  "domain": "pactai.app",
-  "desc": "Shopify business-intelligence app (sold on the vendor's own site under the GrowGiant brand, by PactAI, LLC of Texas) that reads Shopify, QuickBooks Online, Meta Ads, Google Ads and GA4 together and flags what is costing money: discount and pricing drift, unexplained cost movements, inventory risk, ad performance deteriorating beyond normal variation, and sales anomalies against day, week, month and last year. Adds a drag-and-drop KPI dashboard, scenario modelling and a recurring management review. Integrations are read-only; the listing requests view permissions only. Launched 7 September 2026, still no reviews as of 16 Sep 2026.",
-  "link": "https://aibuildermarketplace.com/b2b/helm-review/",
-  "platform": "shopify",
-  "brand": "Helm (GrowGiant)"
  },
  {
   "name": "PhotoGenerator",
@@ -5150,7 +5141,7 @@
   "category": "E-commerce",
   "domain": "apps.shopify.com",
   "desc": "Shopify app that hides prices behind an Add to quote button, lets merchants build quotes with custom prices and PO numbers, and converts them into draft orders.",
-  "link": "https://apps.shopify.com/"
+  "link": "https://marketingandsalessoftware.com/bss-b2b-request-a-quote-review.html"
  },
  {
   "name": "KeepCart",
@@ -5206,5 +5197,27 @@
   "domain": "pabbly.com",
   "desc": "Workflow automation tool that connects apps with webhooks, formatters and API steps. Only actions on outside apps count as tasks, and there is a free plan.",
   "link": "https://aibuildermarketplace.com/b2b/pabbly-connect-review/"
+ },
+ {
+  "name": "Reviewers.com",
+  "category": "E-commerce",
+  "domain": "reviewers.com",
+  "desc": "Shopify app that gets video reviews from real US shoppers who order your product with a free code, with a free first campaign of up to 10 videos.",
+  "link": "https://marketingandsalessoftware.com/reviewers-com-review.html",
+  "platform": "shopify"
+ },
+ {
+  "name": "Guideflow",
+  "category": "Sales & CRM",
+  "domain": "guideflow.com",
+  "desc": "Interactive product demo builder: turn screenshots, video or slides into a clickable demo with hotspots, share it by link or embed, and add lead forms and analytics on paid plans.",
+  "link": "https://marketingandsalessoftware.com/guideflow-review.html"
+ },
+ {
+  "name": "WiseStamp",
+  "category": "IT & Productivity",
+  "domain": "wisestamp.com",
+  "desc": "Email signature maker for individuals and teams: design a branded signature from templates and install it in Gmail or Outlook, with directory sync and banners on team plans.",
+  "link": "https://aibuildermarketplace.com/b2b/wisestamp-review/"
  }
 ]
