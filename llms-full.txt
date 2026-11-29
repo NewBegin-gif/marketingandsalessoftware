@@ -856,7 +856,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/later-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Later: Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly. The Starter caps are where the price really lives.
-- Price: (re-verified 2026-08-17 and 2026-10-07) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial, and on the page as we read it on 31 August 2026 that trial is the only no-cost route offered: three paid tiers, nothing beneath them, and an FAQ that discusses users per plan rather than any…
+- Price: (re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial, and on the page as we read it on 31 August 2026 that trial is the only no-cost route offered: three paid tiers, nothing beneath them, and an FAQ that discusses users per plan…
 
 ## Leadfeeder
 - Review: https://marketingandsalessoftware.com/leadfeeder-review.html
@@ -1264,7 +1264,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/reditus-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Reditus: The published entry plan is Growth at $99/mo billed annually, $1,188 once a year. The advertised $99 is the annual-commitment rate.
-- Price: (re-verified 2026-10-07; figures unchanged since 2026-08-17) 14-day free trial, no credit card. The published entry plan is Growth at $99/mo billed annually — $1,188 once a year, which the page presents as 34% off and four months free — covering up to $60K of tracked ARR.
+- Price: (re-verified 2026-10-07 and 2026-11-29; figures unchanged since 2026-08-17) 14-day free trial, no credit card. The published entry plan is Growth at $99/mo billed annually — $1,188 once a year, which the page presents as 34% off and four months free — covering up to $60K of tracked ARR.
 
 ## rePete
 - Review: https://marketingandsalessoftware.com/repete-review.html

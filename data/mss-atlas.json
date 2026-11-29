@@ -4348,7 +4348,7 @@
    "entry_price": "$18.75",
    "entry_price_terms": "a month billed yearly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial, and on the page as we read it on 31 August 2026 that trial is the only no-cost route offered: three paid tiers, nothing beneath them, and an FAQ that discusses users per plan rather than any zero-price option. Our earlier note here also described a permanently free option, which we could not source; Later has historically run a no-cost link-in-bio product that may still sit behind the signup flow, but the pricing page does not sell it. Included per plan: Starter 1 Social Set (one profile on each of eight networks), 1 user, 30 posts per profile a month and 5 AI credits; Growth 2 sets, 2 users, 180 posts and 50 credits; Scale 6 sets, 4 users, unlimited posts and 100 credits. Add-ons are sold on Growth and Scale only; the Starter card says extra Social Sets, users and AI credits are not available. On Growth and Scale extra Social Sets are $11.25 a month each, extra users $3.75 a month each, and extra AI credits $3.75 a month per 100 credits. Starter covers casual scheduling; Growth adds the inbox, approvals and longer analytics; Scale is aimed at enterprise-level analytics without an enterprise contract.",
+   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial, and on the page as we read it on 31 August 2026 that trial is the only no-cost route offered: three paid tiers, nothing beneath them, and an FAQ that discusses users per plan rather than any zero-price option. Our earlier note here also described a permanently free option, which we could not source; Later has historically run a no-cost link-in-bio product that may still sit behind the signup flow, but the pricing page does not sell it. Included per plan: Starter 1 Social Set (one profile on each of eight networks), 1 user, 30 posts per profile a month and 5 AI credits; Growth 2 sets, 2 users, 180 posts and 50 credits; Scale 6 sets, 4 users, unlimited posts and 100 credits. Add-ons are sold on Growth and Scale only; the Starter card says extra Social Sets, users and AI credits are not available. On Growth and Scale extra Social Sets are $11.25 a month each, extra users $3.75 a month each, and extra AI credits $3.75 a month per 100 credits. Starter covers casual scheduling; Growth adds the inbox, approvals and longer analytics; Scale is aimed at enterprise-level analytics without an enterprise contract. Platform analytics reach back up to 3 months on Starter, a year on Growth and two years on Scale (read 29 November 2026). Prices are in USD and taxes are extra.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -4356,7 +4356,7 @@
      "evidence_excerpt": "Included per plan: Starter 1 Social Set (one profile on each of eight networks), 1 user, 30 posts per profile a month and 5 AI credits; Growth 2 sets, 2 users, 180 posts and 50 credits; Scale 6 sets,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     },
     {
      "flag": "addons_extra",
@@ -4364,11 +4364,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -6676,7 +6676,7 @@
    "entry_price": "$99",
    "entry_price_terms": "per month billed annually ($1,188/yr), up to $60K tracked ARR",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-07; figures unchanged since 2026-08-17) 14-day free trial, no credit card. The published entry plan is Growth at $99/mo billed annually — $1,188 once a year, which the page presents as 34% off and four months free — covering up to $60K of tracked ARR. The tier above covers up to $360K ARR, and larger plans and Enterprise sit above that, annual-only. Payout processing is charged on top on every plan at 5% for card and 2% for invoice. Note the tier names have shifted since our earlier reading, so match on the ARR ceiling rather than on the plan name. The page sets the currency by visitor location: read from the Netherlands on 7 October 2026 it showed the same figures in euros (€99, €149 monthly, Scale Up €399 or €4,788 a year, Enterprise from €799 or €9,588 a year), and Reditus's llms.txt says plans start at €99. The ARR ceilings are printed in dollars either way.",
+   "price_note": "(re-verified 2026-10-07 and 2026-11-29; figures unchanged since 2026-08-17) 14-day free trial, no credit card. The published entry plan is Growth at $99/mo billed annually — $1,188 once a year, which the page presents as 34% off and four months free — covering up to $60K of tracked ARR. The tier above covers up to $360K ARR, and larger plans and Enterprise sit above that, annual-only. Payout processing is charged on top on every plan at 5% for card and 2% for invoice. Note the tier names have shifted since our earlier reading, so match on the ARR ceiling rather than on the plan name. The page sets the currency by visitor location: read from the Netherlands on 7 October 2026 it showed the same figures in euros (€99, €149 monthly, Scale Up €399 or €4,788 a year, Enterprise from €799 or €9,588 a year), and Reditus's llms.txt says plans start at €99. The ARR ceilings are printed in dollars either way.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6684,11 +6684,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-11-29"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-11-29",
    "first_observed_at": "2026-10-07"
   },
   {
