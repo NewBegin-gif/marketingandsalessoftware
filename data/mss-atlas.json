@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 351 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 352 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 351,
-  "flags": 527,
+  "tools": 352,
+  "flags": 529,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1205,8 +1205,17 @@
    "entry_price": "$199",
    "entry_price_terms": "Individual · per month, billed annually",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-18 in a browser on brand24.com/prices in the monthly and annual view, USD) Five plans, priced per month. Individual is $249 a month billed monthly or $199 a month billed annually: 3 keywords, 2K mentions a month, 1 user, updates every 12 hours. Team is $349 or $299: 7 keywords, 10k mentions, unlimited users, hourly updates and chat support. Pro is $499 or $399: 12 keywords, 40K mentions, real-time updates, AI Events Detection, the AI Brand Assistant, and AI Insights and AI Topics for 2 projects. Business is $699 or $599: 25 keywords, 100K mentions, AI Insights for 5 projects, a Client Success Lead and advanced reports. Enterprise starts at $1,499 a month billed annually, with custom keyword and mention limits and the AI Visibility module. API access is sold at an additional fee of $149; the page does not say for what period. The annual toggle advertises 'Up to 3 months free'. There is no free plan; the 14-day trial needs no credit card. The pricing FAQ offers a 30-day money-back guarantee, excluding custom plans and deals negotiated with the sales team, says you can cancel at any time, and says you are never charged more than your plan's price if you exceed its limits.",
-   "flags": [],
+   "price_note": "(read 2026-10-18 in a browser on brand24.com/prices in the monthly and annual view, USD) Five plans, priced per month. Individual is $249 a month billed monthly or $199 a month billed annually: 3 keywords, 2K mentions a month, 1 user, updates every 12 hours. Team is $349 or $299: 7 keywords, 10k mentions, unlimited users, hourly updates and chat support. Pro is $499 or $399: 12 keywords, 40K mentions, real-time updates, AI Events Detection, the AI Brand Assistant, and AI Insights and AI Topics for 2 projects. Business is $699 or $599: 25 keywords, 100K mentions, AI Insights for 5 projects, a Client Success Lead and advanced reports. Enterprise starts at $1,499 a month billed annually, with custom keyword and mention limits and the AI Visibility module. API access is sold at an additional fee of $149; the page does not say for what period. The annual toggle advertises 'Up to 3 months free'. There is no free plan; the 14-day trial needs no credit card. The pricing FAQ, read 30 November 2026, says subscription fees are generally non-refundable (with exceptions where the law requires it or by individual agreement), that you can cancel at any time, that extra keywords are never charged automatically, and that mentions above the monthly limit are subject to overage fees.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "The pricing FAQ, read 30 November 2026, says subscription fees are generally non-refundable (with exceptions where the law requires it or by individual agreement), that you can cancel at any time, that extra keywords are never charged automatically, and that mentions above the monthly limit are subject to overage fees.",
+     "evidence_excerpt": "The pricing FAQ, read 30 November 2026, says subscription fees are generally non-refundable (with exceptions where the law requires it or by individual agreement), that you can cancel at any time, th…",
+     "source_url": "https://brand24.com/prices/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-10-18"
+    }
+   ],
    "researched": "2026-07",
    "price_verified_at": "2026-10-18",
    "first_observed_at": "2026-10-18"
@@ -1858,15 +1867,15 @@
    "entry_price": "$19",
    "entry_price_terms": "Solo, per user · per month, billed month to month",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-19 and 2026-11-23 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits.",
+   "price_note": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits. Re-read 30 November 2026: the twelve amounts are unchanged and each plan now states the annual saving ('Save $120/yr' on Solo, $168 per user on Essentials, $120 per user on Growth and Scale, which matches the monthly and annual prices). New on the page: every plan includes 'AI connections via MCP' to connect ChatGPT, Claude and other compatible AI tools to the CRM, and Close offers 'free migration help for standard moves from HubSpot, Salesforce, Pipedrive, and other CRMs', while 'Complex migrations, such as multiple systems, heavy cleanup, or custom requirements, may include professional services fees.' New seats are prorated.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-verified 2026-11-19 and 2026-11-23 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026.",
-     "evidence_excerpt": "(re-verified 2026-11-19 and 2026-11-23 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 an…",
+     "evidence": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026.",
+     "evidence_excerpt": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9,…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "usage_metered",
@@ -1874,7 +1883,7 @@
      "evidence_excerpt": "No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the pa…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "addons_extra",
@@ -1882,11 +1891,11 @@
      "evidence_excerpt": null,
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-23",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": "2026-11-19"
   },
   {
@@ -2759,7 +2768,7 @@
    "entry_price": "$6.99",
    "entry_price_terms": "Starter · per month for up to 20,000 bar views, or $67.08 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-29 on apps.shopify.com/essential-announcement-bar, on essential-apps.com/announcement-bar and in the vendor's help articles on bar types and on views; plan prices, annual prices, view limits and the 7-day trial re-verified unchanged on the Shopify App Store listing on 2026-10-21) Four plans priced on monthly bar views. Free covers up to 2,000 views a month with unlimited simple bars and unlimited rotating bars, each with a link or button. Starter is $6.99 a month, or $67.08 a year at a stated 20% saving, for up to 20,000 views, and adds running-line (scrolling marquee) bars and icons, including your own uploaded icons. Essential is $9.99 a month or $95.88 a year for up to 50,000 views, and adds cart-page bars, scheduling, geolocation targeting and translations. Professional is $29.99 a month or $287.88 a year for unlimited views and every premium feature. Paid plans carry a 7-day free trial. A view is counted every time a bar is rendered: per page load, not per visitor, and two bars on one page count twice. There is no overage charge: past the limit you get an email, and if you do not upgrade within 3 days your bars are unpublished; views reset on the 1st of the month, but the help centre says the bars are not published again automatically. All charges are in USD, billed through Shopify every 30 days. Developer Essential Apps, with an address in Vilnius, Lithuania; the listing gives a launch date of 9 August 2023 and shows 1,302 reviews.",
+   "price_note": "(read 2026-09-29 on apps.shopify.com/essential-announcement-bar, on essential-apps.com/announcement-bar and in the vendor's help articles on bar types and on views; plan prices, annual prices, view limits and the 7-day trial re-verified unchanged on the Shopify App Store listing on 2026-10-21) Four plans priced on monthly bar views. Free covers up to 2,000 views a month with unlimited simple bars and unlimited rotating bars, each with a link or button. Starter is $6.99 a month, or $67.08 a year at a stated 20% saving, for up to 20,000 views, and adds running-line (scrolling marquee) bars and icons, including your own uploaded icons. Essential is $9.99 a month or $95.88 a year for up to 50,000 views, and adds cart-page bars, scheduling, geolocation targeting and translations. Professional is $29.99 a month or $287.88 a year for unlimited views and every premium feature. Paid plans carry a 7-day free trial. A view is counted every time a bar is rendered: per page load, not per visitor, and two bars on one page count twice. There is no overage charge: past the limit you get an email, and if you do not upgrade within 3 days your bars are unpublished; views reset on the 1st of the month, but the help centre says the bars are not published again automatically. All charges are in USD, billed through Shopify every 30 days. Developer Essential Apps, with an address in Vilnius, Lithuania; the listing gives a launch date of 9 August 2023 and shows 1,302 reviews. Re-read 30 November 2026 on the same App Store listing: Free (2,000 views), Starter $6.99 or $67.08 a year (20,000), Essential $9.99 or $95.88 (50,000) and Professional $29.99 or $287.88 (unlimited) are unchanged, each annual price still labelled 'save 20%', with the 7-day free trial on paid plans and charges in USD; the listing now shows 1,330 reviews.",
    "flags": [
     {
      "flag": "free_tier",
@@ -2767,11 +2776,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/essential-announcement-bar",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-21",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": "2026-09-29"
   },
   {
@@ -6852,6 +6861,30 @@
    "first_observed_at": "2026-11-28"
   },
   {
+   "name": "Revive Social",
+   "category": "Growth & Revenue",
+   "domain": "revive.social",
+   "review_url": "https://aibuildermarketplace.com/b2b/revive-social-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "$99",
+   "entry_price_terms": "Starter · per year, introductory first-year price for 1 website",
+   "pricing_status": "public",
+   "price_note": "(read 2026-11-30 on revive.social/plugins/revive-old-post/, USD a year) Revive Social is a WordPress plugin that shares your posts to social networks. A free version is on wordpress.org. The paid plans are priced per year. Starter is $99 for 1 website, Business is $199 for 3 websites and Marketer is $399 for unlimited websites. The page lists $129, $259 and $529 next to them and says: 'Special introductory pricing, all renewals are at full price.' Each plan includes 1 year of updates and support and a 30-day no-questions-asked money-back guarantee. Starter shares to Facebook, X, Tumblr, VKontakte and Mastodon; the page lists Instagram Business, Telegram, LinkedIn Company Pages and Google My Business on higher plans. We have not paid for a plan.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "A free version is on wordpress.org.",
+     "evidence_excerpt": null,
+     "source_url": "https://revive.social/plugins/revive-old-post/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-30"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-30",
+   "first_observed_at": "2026-11-30"
+  },
+  {
    "name": "Rewardful",
    "category": "Growth & Revenue",
    "domain": "rewardful.com",
@@ -7145,15 +7178,15 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(read 2026-09-30 on seamless.ai/pricing, seamless.ai/pricing-inquiry, Seamless's help centre and seamless.ai/llms.txt) The pricing page no longer shows plans: seamless.ai/pricing now forwards the browser to seamless.ai/pricing-inquiry, a demo-request form headed 'Perfect Pricing for Startups to the Fortune 500' that offers special pricing for unlimited users, bulk credits, prospector, job changes, buyer intent and enrichment, and carries no amount, no plan table and no FAQ. Still no published price above the free plan, in a fifth reading. Seamless's help centre now states the allowances: Free is 50 Universal Credits that do not replenish; a Basic licence gets 250 Universal Credits a month and a Pro licence 10,000 a month, both refreshing on the contract date; bulk pool credits are bought up front and do not replenish. Legacy Pro accounts created before 1 April 2026 keep 1,000 credits a day, no longer sold. Researching a contact costs 1 credit for the whole profile, a Data Enrich row 1, an Autopilot contact 1, and an AI Assistant interaction or AI-written message 0.2. Buyer Intent runs on separate Intent Topics, not credits. Credit Back Protection refunds the credit when Seamless's own check flags an email as invalid, but not for soft bounces, role addresses like info@, or phone numbers. Until 7 September the pricing page's FAQ said Pro starts at 10,000 annual credits; the help article says 10,000 a month, so ask which one your quote uses. Third-party guides report an entry around $147 a month for roughly 250 credits; that matches the Basic allowance, but the dollar figure is not Seamless's number.",
+   "price_note": "(read 2026-09-30 on seamless.ai/pricing, seamless.ai/pricing-inquiry, Seamless's help centre and seamless.ai/llms.txt) The pricing page no longer shows plans: seamless.ai/pricing now forwards the browser to seamless.ai/pricing-inquiry, a demo-request form headed 'Perfect Pricing for Startups to the Fortune 500' that offers special pricing for unlimited users, bulk credits, prospector, job changes, buyer intent and enrichment, and carries no amount, no plan table and no FAQ. Still no published price above the free plan, in a fifth reading. Seamless's help centre now states the allowances: Free is 50 Universal Credits that do not replenish; a Basic licence gets 250 Universal Credits a month and a Pro licence 10,000 a month, both refreshing on the contract date; bulk pool credits are bought up front and do not replenish. Legacy Pro accounts created before 1 April 2026 keep 1,000 credits a day, no longer sold. Researching a contact costs 1 credit for the whole profile, a Data Enrich row 1, an Autopilot contact 1, and an AI Assistant interaction or AI-written message 0.2. Buyer Intent runs on separate Intent Topics, not credits. Credit Back Protection refunds the credit when Seamless's own check flags an email as invalid, but not for soft bounces, role addresses like info@, or phone numbers. Until 7 September the pricing page's FAQ said Pro starts at 10,000 annual credits; the help article says 10,000 a month, so ask which one your quote uses. Third-party guides report an entry around $147 a month for roughly 250 credits; that matches the Basic allowance, but the dollar figure is not Seamless's number. Re-read 30 November 2026 in a rendered browser: seamless.ai/pricing still forwards to seamless.ai/pricing-inquiry, the same demo-request form with no amount and no plan table, a sixth reading without a published price; seamless.ai/llms.txt names no price either and says search and enrichment are separate, with enrichment consuming credits.",
    "flags": [
     {
      "flag": "quote_only",
-     "evidence": "No published price above the free plan; seamless.ai/pricing forwards to a demo-request form (pricing-inquiry) with no amounts, fifth confirmed reading (read 30 Sep 2026); help centre: Basic 250 and Pro 10,000 Universal Credits a month",
+     "evidence": "No published price above the free plan; seamless.ai/pricing forwards to a demo-request form (pricing-inquiry) with no amounts (read 30 Sep and 30 Nov 2026); help centre: Basic 250 and Pro 10,000 Universal Credits a month",
      "evidence_excerpt": null,
      "source_url": "https://seamless.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "usage_metered",
@@ -7161,7 +7194,7 @@
      "evidence_excerpt": "(read 2026-09-30 on seamless.ai/pricing, seamless.ai/pricing-inquiry, Seamless's help centre and seamless.ai/llms.txt) The pricing page no longer shows plans: seamless.ai/pricing now forwards the bro…",
      "source_url": "https://seamless.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "free_tier",
@@ -7169,11 +7202,11 @@
      "evidence_excerpt": null,
      "source_url": "https://seamless.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-30"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-30",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": "2026-09-30"
   },
   {
