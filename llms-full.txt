@@ -357,7 +357,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Cloro
 - Review: https://marketingandsalessoftware.com/cloro-review.html
 - Hands-on: tested by us on 2026-08-19
-- Verdict: Cloro: Free is $0 for 500 credits a month, one concurrent job and one seat. The free tier is a sampler, not a trial of the real thing.
+- Verdict: cloro: Free is $0 for 500 credits a month, one concurrent job and one seat. The free tier is a sampler, not a trial of the real thing.
 - Price: (prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mode) Credit-metered, and the credit table matters more than the plan price. Free is $0 for 500 credits a month, one concurrent job and one seat.
 
 ## Close
