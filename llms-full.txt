@@ -585,8 +585,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Expandi
 - Review: https://marketingandsalessoftware.com/expandi-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Expandi, For teams: Solo, 1 account, $99 a month month-to-month or $79 a month billed annually. Built for sales teams and agencies running LinkedIn.
-- Price: (re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers) 7-day free trial, no free plan; the FAQ says you are charged only once you decide to use Expandi after the trial. Pricing is per LinkedIn account, one seat each, on two tabs.
+- Verdict: Expandi: $948 a year against $1,188, a $240 saving that the FAQ also calls two months free, closer to two and a half. It's also LinkedIn automation.
+- Price: (re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers, and 2026-11-30) 7-day free trial, no free plan. The FAQ read on 30 November 2026 says the trial 'turns into a paid subscription automatically' when the 7 days end, so cancel before then if Expandi is not the right fit; on 23 November it still said you were charged only once you decided to continue.
 
 ## ExpertSender
 - Review: https://marketingandsalessoftware.com/expertsender-review.html
@@ -634,7 +634,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/folk-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: Onboarding took six screens and asked for no card; the last one said 'Welcome to your 14-day free trial' with access to all Premium features, and the app then showed 'Premium trial (2 weeks left)'.…
 - Verdict: folk: $30/member/month on Standard and $60 on Premium when billed monthly. Automation is still uneven, but the picture moved in September.
-- Price: $30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23). Enterprise changed since our September reading: the card now reads $80 per user/month as a "Starting price, annual billing only", so there is no monthly Enterprise rate any more and no yearly total is printed.
+- Price: $30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23 and 2026-11-30). Enterprise changed since our September reading: the card now reads $80 per user/month as a "Starting price, annual billing only", so there is no monthly Enterprise rate any more and no yearly…
 
 ## Frase
 - Review: https://marketingandsalessoftware.com/frase-review.html

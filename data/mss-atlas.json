@@ -2975,7 +2975,7 @@
    "entry_price": "$99",
    "entry_price_terms": "Solo… · per month, month-to-month per account",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers) 7-day free trial, no free plan; the FAQ says you are charged only once you decide to use Expandi after the trial. Pricing is per LinkedIn account, one seat each, on two tabs. For teams: Solo, 1 account, $99 a month month-to-month or $79 a month billed annually; Studio, 2 to 10 accounts, $89 or $69 per account a month; above 10 accounts the team tab sends you to sales. For agencies: Launch, 11 to 24 accounts, $79 or $59 per account a month; Growth, 25 to 50 accounts, $69 or $49; Agency+, 50+ accounts, quote only. The billing toggle says \"Save 20%\", which holds exactly only on Solo: $948 a year against $1,188, a $240 saving that the FAQ also calls two months free, closer to two and a half. Checked tier by tier, the annual discount is 22% on Studio, 25% on Launch and 29% on Growth. The page lists the same features in every seat; image and GIF personalisation and video personalisation through Sendspark are paid add-ons. Taxes vary by country and are added on top.",
+   "price_note": "(re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers, and 2026-11-30) 7-day free trial, no free plan. The FAQ read on 30 November 2026 says the trial 'turns into a paid subscription automatically' when the 7 days end, so cancel before then if Expandi is not the right fit; on 23 November it still said you were charged only once you decided to continue. Pricing is per LinkedIn account, one seat each, on two tabs. For teams: Solo, 1 account, $99 a month month-to-month or $79 a month billed annually; Studio, 2 to 10 accounts, $89 or $69 per account a month; above 10 accounts the team tab sends you to sales. For agencies: Launch, 11 to 24 accounts, $79 or $59 per account a month; Growth, 25 to 50 accounts, $69 or $49; Agency+, 50+ accounts, quote only. The billing toggle says \"Save 20%\", which holds exactly only on Solo: $948 a year against $1,188, a $240 saving that the FAQ also calls two months free, closer to two and a half. Checked tier by tier, the annual discount is 22% on Studio, 25% on Launch and 29% on Growth. The page lists the same features in every seat; image and GIF personalisation and video personalisation through Sendspark are paid add-ons. Taxes vary by country and are added on top. Re-read 30 November 2026: every list price above is unchanged. A Black Friday banner reads 'Up to 77% off every LinkedIn account' with the rate 'locked for 12 months', for new subscriptions started before December 4th, 11:59pm CET; the discounted rates themselves are not printed on the page, so we cannot confirm what a given seat count would pay. The same banner says every plan includes a free 48-hour migration plus Expandi Email and MCP, and the feature list now shows Expandi MCP (Beta), for connecting Claude, ChatGPT or another MCP client to the account, and Signals Center (Beta) in every seat.",
    "flags": [
     {
      "flag": "per_seat",
@@ -2983,7 +2983,7 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "addons_extra",
@@ -2991,7 +2991,7 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "annual_lock",
@@ -2999,11 +2999,11 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-23",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": "2026-08-17"
   },
   {
@@ -3246,15 +3246,15 @@
    "entry_price": "$30",
    "entry_price_terms": "Standard, per member · billed monthly",
    "pricing_status": "public",
-   "price_note": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23). Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total is printed. On 3 Sep 2026 the same card showed from $100 monthly and from $80 yearly. The euro side: 27€ and 54€ monthly, 22€ and 43€ yearly, for 259€ and 518€ a year, with Enterprise from 67€ a month on annual billing. The free trial is two weeks and needs no credit card; folk's own FAQ says an account that does not upgrade is blocked rather than deleted at the end, and that the trial can be extended by a week on request. The published caps (23 Nov 2026): email enrichment 500 a month on Standard, 1,000 on Premium and custom on Enterprise; AI fields 2,000 and 5,000 a month; Workflow Assistant 1,500 and 10,000 a month; messages 2,000 and 5,000 per member a month; synced email, calendar and WhatsApp accounts one per member and five per member. Sequences and API access are not included on Standard.",
+   "price_note": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23 and 2026-11-30). Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total is printed. On 3 Sep 2026 the same card showed from $100 monthly and from $80 yearly. The euro side: 27€ and 54€ monthly, 22€ and 43€ yearly, for 259€ and 518€ a year, with Enterprise from 67€ a month on annual billing. The free trial is two weeks and needs no credit card; folk's own FAQ says an account that does not upgrade is blocked rather than deleted at the end, and that the trial can be extended by a week on request. The published caps (23 Nov 2026): email enrichment 500 a month on Standard, 1,000 on Premium and custom on Enterprise; AI fields 2,000 and 5,000 a month; Workflow Assistant 1,500 and 10,000 a month; messages 2,000 and 5,000 per member a month; synced email, calendar and WhatsApp accounts one per member and five per member. Sequences and API access are not included on Standard. Re-read 30 November 2026: the dollar and euro amounts in both billing modes, the $80 annual-only Enterprise floor (67€), the 14-day trial without a card and every cap listed above are unchanged; MCP is still ticked on all three plans while the Rest API and Zapier and Make apps start on Premium.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23).",
+     "evidence": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23 and 2026-11-30).",
      "evidence_excerpt": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     },
     {
      "flag": "annual_lock",
@@ -3262,11 +3262,11 @@
      "evidence_excerpt": "Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-23"
+     "verified_at": "2026-11-30"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-23",
+   "price_verified_at": "2026-11-30",
    "first_observed_at": null
   },
   {
