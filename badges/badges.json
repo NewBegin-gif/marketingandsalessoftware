@@ -669,6 +669,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/content-raptor-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/content-raptor.svg\" width=\"340\" height=\"132\" alt=\"Content Raptor sign-up attempt by Marketing &amp; Sales Software, 31 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 2; 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "convert",
+  "name": "Convert",
+  "review_url": "https://marketingandsalessoftware.com/convert-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/convert.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#convert",
+  "tested_on": "2026-11-18",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 14",
+   "7 confirmed · 2 contradicted · 5 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Convert hands-on test by Marketing & Sales Software, 18 Nov 2026: Vendor claims checked 14; 7 confirmed · 2 contradicted · 5 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/convert-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/convert.svg\" width=\"340\" height=\"115\" alt=\"Convert hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 14; 7 confirmed · 2 contradicted · 5 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "doba",
   "name": "Doba",
   "review_url": "https://marketingandsalessoftware.com/doba-review.html",
@@ -1685,6 +1701,22 @@
   ],
   "alt": "Loyalino hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 8; 4 confirmed · 1 contradicted · 3 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/loyalino-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/loyalino.svg\" width=\"340\" height=\"115\" alt=\"Loyalino hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 8; 4 confirmed · 1 contradicted · 3 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "lumencart",
+  "name": "LumenCart",
+  "review_url": "https://marketingandsalessoftware.com/lumencart-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/lumencart.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#lumencart",
+  "tested_on": "2026-11-17",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 9",
+   "6 confirmed · 1 contradicted · 1 not comparable · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "LumenCart hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 9; 6 confirmed · 1 contradicted · 1 not comparable · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/lumencart-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/lumencart.svg\" width=\"340\" height=\"115\" alt=\"LumenCart hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 9; 6 confirmed · 1 contradicted · 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "lusha",
