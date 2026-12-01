@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 352 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 354 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 352,
-  "flags": 529,
+  "tools": 354,
+  "flags": 531,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -6382,6 +6382,38 @@
    "first_observed_at": "2026-09-18"
   },
   {
+   "name": "Proveway PayPal Tracking Sync",
+   "category": "E-commerce",
+   "domain": "apps.shopify.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/proveway-paypal-tracking-sync-review/",
+   "from_price_usd_mo": 9.99,
+   "entry_price": "$9.99",
+   "entry_price_terms": "Unlimited · per month, Unlimited $9.99 / month with a 7 day free trial on the Shopify App…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-11-24 on apps.shopify.com/add-paypal-tracking-by-uptrack, USD) Free: 50 PayPal and Stripe orders synced, 50 shipments tracked, labelled for development stores. Unlimited: $9.99 a month for Shopify Basic users, unlimited PayPal and Stripe sync, 500 shipments, 7 day trial. High Growth: $29.99 a month for Shopify Plus and Advanced users, 1200 shipments, everything in Unlimited, 7 day trial.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "The maker's FAQ names a lower starting price than the listing, and the app showed a banner on 22 November that the per order rate had risen by $0.005.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/add-paypal-tracking-by-uptrack",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-24"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-11-24 on apps.shopify.com/add-paypal-tracking-by-uptrack, USD) Free: 50 PayPal and Stripe orders synced, 50 shipments tracked, labelled for development stores.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/add-paypal-tracking-by-uptrack",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-24"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-24",
+   "first_observed_at": "2026-11-24"
+  },
+  {
    "name": "Pumper Bundles",
    "category": "Growth & Revenue",
    "domain": "pumper.run",
@@ -8928,6 +8960,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-17",
    "first_observed_at": "2026-11-17"
+  },
+  {
+   "name": "Tracking Bridge",
+   "category": "E-commerce",
+   "domain": "apps.shopify.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/tracking-bridge-review/",
+   "from_price_usd_mo": 49.0,
+   "entry_price": "$49",
+   "entry_price_terms": "Pro Conversion · per month, Pro Conversion $49 / month with a 14 day free trial on the Shopify App…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-11-24 on apps.shopify.com/swiftnode-one, USD) One paid plan: Pro Conversion, $49 a month, unlimited conversion volume, 14 day free trial. No free plan is listed. We found no usage fees on top of the $49.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-24",
+   "first_observed_at": "2026-11-24"
   },
   {
    "name": "Tradelle",
