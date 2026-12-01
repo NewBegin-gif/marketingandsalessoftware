@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 354 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 355 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 354,
-  "flags": 532,
+  "tools": 355,
+  "flags": 535,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2529,6 +2529,38 @@
    "first_observed_at": "2026-09-04"
   },
   {
+   "name": "EComposer",
+   "category": "E-commerce",
+   "domain": "apps.shopify.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/ecomposer-review/",
+   "from_price_usd_mo": 25.0,
+   "entry_price": "$25",
+   "entry_price_terms": "Standard · per month, Standard $25 / month (or $228 a year) with a 7 day free trial…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-01 on apps.shopify.com/ecomposer, USD) Free: 1 live page or section, 50 AI credits, basic templates. Standard: $25 a month or $228 a year, 15 live pages, 200 AI credits, 7 day trial. Pro: $49 a month or $468 a year, 50 live pages, 800 AI credits, A/B testing, 7 day trial. Premium: $129 a month or $1,236 a year, unlimited pages, 2000 AI credits, priority support, 7 day trial. Charges are billed through Shopify every 30 days.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "(read 2026-12-01 on apps.shopify.com/ecomposer, USD) Free: 1 live page or section, 50 AI credits, basic templates.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/ecomposer",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-01"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-01 on apps.shopify.com/ecomposer, USD) Free: 1 live page or section, 50 AI credits, basic templates.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/ecomposer",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-01"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-01",
+   "first_observed_at": "2026-12-01"
+  },
+  {
    "name": "EcomXray",
    "category": "E-commerce",
    "domain": "ecomxray.io",
@@ -3691,7 +3723,7 @@
    "entry_price": "€9",
    "entry_price_terms": "Starter… · per month billed yearly for 3 profiles, 1 user and 30 posts a month",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-03 and 2026-11-21) Read on iconosquare.com/pricing (now served at /plans-and-pricing) from a Netherlands connection, with both billing toggles. Free covers 2 social profiles, 1 user and 10 posts a month per profile, with one month of analytics history. Starter now carries a profile selector: €9 a month billed yearly (€11 month to month) for up to 3 profiles, or €15 (€18) for up to 5, with 1 user and 30 posts a month. Launch is €33 billed yearly (€39 monthly) for 5 profiles, 1 user and 100 posts. Scale, badged Most popular, is the first tier with 3 users, unlimited posts, one group and two years of history, and it is priced by profile count: €69 billed yearly (€83 monthly) for 5 profiles, €119 (€143) for 10, €169 (€203) for 15 and €219 (€263) for 20. Custom starts at €116 billed yearly or €139 month to month and covers 5 to unlimited profiles and 1 or unlimited users, with white-label reporting, API access and personalised onboarding. The page puts the yearly saving at €24 on 3-profile Starter (€36 on 5), €72 on Launch, €168 on 5-profile Scale and €276 on Custom. The ladder has been rebuilt twice since our 26 August reading over a US connection, which listed Launch $39, Scale $79 and an Excel tier at $139: by mid-September Excel had folded into Custom and Starter had appeared below Launch, and by 3 October Starter and Scale had each gained a profile selector, so Scale now reaches 20 profiles before Custom is needed. The profile count is the dial that moves the price, so a quote taken at five says little about what a team managing twenty will pay. Re-read on 21 November 2026 on iconosquare.com/plans-and-pricing: Starter from €9 (3 profiles) or €15 (5), Launch €33, Scale €69 to €219 for 5 to 20 profiles and Custom from €116, all billed yearly, with the same yearly savings (€36, €72, €168, €276), so the monthly rates behind them are unchanged. The FAQ now adds that extra profiles can be bought on Scale and Custom through sales, and that X (Twitter) is only available from Launch up. Re-read 24 November 2026: the same ladder (Starter €9 or €15, Launch €33, Scale €69 to €219, Custom from €116, all billed yearly) and the same yearly savings.",
+   "price_note": "(price re-verified 2026-10-03 and 2026-11-21) Read on iconosquare.com/pricing (now served at /plans-and-pricing) from a Netherlands connection, with both billing toggles. Free covers 2 social profiles, 1 user and 10 posts a month per profile, with one month of analytics history. Starter now carries a profile selector: €9 a month billed yearly (€11 month to month) for up to 3 profiles, or €15 (€18) for up to 5, with 1 user and 30 posts a month. Launch is €33 billed yearly (€39 monthly) for 5 profiles, 1 user and 100 posts. Scale, badged Most popular, is the first tier with 3 users, unlimited posts, one group and two years of history, and it is priced by profile count: €69 billed yearly (€83 monthly) for 5 profiles, €119 (€143) for 10, €169 (€203) for 15 and €219 (€263) for 20. Custom starts at €116 billed yearly or €139 month to month and covers 5 to unlimited profiles and 1 or unlimited users, with white-label reporting, API access and personalised onboarding. The page puts the yearly saving at €24 on 3-profile Starter (€36 on 5), €72 on Launch, €168 on 5-profile Scale and €276 on Custom. The ladder has been rebuilt twice since our 26 August reading over a US connection, which listed Launch $39, Scale $79 and an Excel tier at $139: by mid-September Excel had folded into Custom and Starter had appeared below Launch, and by 3 October Starter and Scale had each gained a profile selector, so Scale now reaches 20 profiles before Custom is needed. The profile count is the dial that moves the price, so a quote taken at five says little about what a team managing twenty will pay. Re-read on 21 November 2026 on iconosquare.com/plans-and-pricing: Starter from €9 (3 profiles) or €15 (5), Launch €33, Scale €69 to €219 for 5 to 20 profiles and Custom from €116, all billed yearly, with the same yearly savings (€36, €72, €168, €276), so the monthly rates behind them are unchanged. The FAQ now adds that extra profiles can be bought on Scale and Custom through sales, and that X (Twitter) is only available from Launch up. Re-read 24 November 2026: the same ladder (Starter €9 or €15, Launch €33, Scale €69 to €219, Custom from €116, all billed yearly) and the same yearly savings. Re-read 1 December 2026 on iconosquare.com/plans-and-pricing: Starter €9 (3 profiles) or €15 (5), Launch €33, Scale €69 to €219, Custom from €116, all billed yearly, with the same yearly savings (€36, €72, €168, €276); the FAQ puts the annual saving at 'the equivalent of 2 months'.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3699,7 +3731,7 @@
      "evidence_excerpt": "And the per-seat, per-profile tiering means agencies managing many brands climb toward the Custom plan quicker than the headline Starter price suggests: Starter and Launch carry one seat and five pro…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -3707,11 +3739,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-10-03"
   },
   {
@@ -3910,15 +3942,23 @@
    "entry_price": "$320",
    "entry_price_terms": "the whole platform · billed monthly for 2 users and 1,500 contacts",
    "pricing_status": "public",
-   "price_note": "Starting at $320 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (re-read 21 and 24 November 2026 from the plan data behind the calculator on keap.com/pricing; on 24 September 2026 the same minimum was $299). That $320 is what the calculator quotes for its own minimum: 2 users and 1,500 contacts. The contact steps did not move, so raising only the contact count now gives $356 at 2,500, $470 at 5,000, $560 at 10,000 and $740 at 25,000, and users beyond the first two are $39 a month each. The same price card carries an annual line, 'Billed at $3,195 /year', for the base configuration. Keap also requires paid implementation services (strategy consulting, data import and migration), quoted separately before you go live. Text marketing is bundled at Tier 1 (500 messages and 100 voice minutes) and steps to $24, $39, $79, $139 and $279 a month above that, with overages at $0.015 a message and $0.01 a voice minute; it is US-only. Cancelling an annual contract before its term ends carries a $299 early termination fee, and cancellation must be started by phone at least ten days before the next invoice date. Keap has been acquired by Thryv; its own pages now route training to Thryv Academy.",
+   "price_note": "Starting at $320 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (re-read 21 and 24 November 2026 from the plan data behind the calculator on keap.com/pricing; on 24 September 2026 the same minimum was $299). That $320 is what the calculator quotes for its own minimum: 2 users and 1,500 contacts. The contact steps did not move, so raising only the contact count now gives $356 at 2,500, $470 at 5,000, $560 at 10,000 and $740 at 25,000, and users beyond the first two are $39 a month each. The same price card carries an annual line, 'Billed at $3,195 /year', for the base configuration. Keap also requires paid implementation services (strategy consulting, data import and migration), quoted separately before you go live. Text marketing is bundled at Tier 1 (500 messages and 100 voice minutes) and steps to $24, $39, $79, $139 and $279 a month above that, with overages at $0.015 a message and $0.01 a voice minute; it is US-only. Cancelling an annual contract before its term ends carries a $299 early termination fee, and cancellation must be started by phone at least ten days before the next invoice date. Keap has been acquired by Thryv; its own pages now route training to Thryv Academy. Re-read 1 December 2026 from the same plan data: $320 a month or $3,195 a year for the base configuration, additional users $39 a month, the contact steps and the text-and-voice tiers ($24 to $279) unchanged, and the $299 early termination fee still in the FAQ.",
    "flags": [
+    {
+     "flag": "per_seat",
+     "evidence": "Re-read 1 December 2026 from the same plan data: $320 a month or $3,195 a year for the base configuration, additional users $39 a month, the contact steps and the text-and-voice tiers ($24 to $279) unchanged, and the $299 early termination fee still in the FAQ.",
+     "evidence_excerpt": "Re-read 1 December 2026 from the same plan data: $320 a month or $3,195 a year for the base configuration, additional users $39 a month, the contact steps and the text-and-voice tiers ($24 to $279) u…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-01"
+    },
     {
      "flag": "usage_metered",
      "evidence": "Text marketing is bundled at Tier 1 (500 messages and 100 voice minutes) and steps to $24, $39, $79, $139 and $279 a month above that, with overages at $0.015 a message and $0.01 a voice minute; it is US-only.",
      "evidence_excerpt": "Text marketing is bundled at Tier 1 (500 messages and 100 voice minutes) and steps to $24, $39, $79, $139 and $279 a month above that, with overages at $0.015 a message and $0.01 a voice minute; it i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -3926,11 +3966,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": null
   },
   {
@@ -4397,7 +4437,7 @@
    "entry_price": "$79",
    "entry_price_terms": "Discover · per month billed annually",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-26 on leadfeeder.com/pricing over a US connection) Lite is free forever with a 14-day full trial, seven days of visitor history and the last 100 companies a month. Discover starts at $79 a month, Activate at $369 and Scale at $599, all billed annually, which the page marks as 30% off. Worth knowing: the page carries both currencies with the same figures — $79 for an American is €79 for a European, not a converted amount — so the euro price is the more expensive of the two. Re-verified 12 October 2026 from a Netherlands exit: Lite €0, Discover from €79, Activate from €369 and Scale from €599 a month billed annually, the toggle still marked SAVE 30%. The page now publishes the full tier table behind its 'How is the price calculated?' link: Discover €79 / €109 / €139 / €179 / €249 / €309 for up to 50, 51-100, 101-200, 201-400, 401-500 and 501-1,000 identified companies a month (month to month €113 / €156 / €199 / €256 / €356 / €441); Activate from €369 (1,000 companies, 200 credits; €527 month to month) to €729 (4,000 companies, 1,500 credits; €1,041); Scale, billed annually only, from €599 (2,000 companies, 1,000 credits) to €2,089 (10,000 companies, 5,500 credits). Extra credits come in non-renewing blocks of 100 to 5,000, valid for two years; plan credits do not roll over at the end of the contract period. Re-read 21 November 2026 from the same Netherlands exit: Lite €0, Discover from €79 (€113 month to month), Activate from €369 (€527) and Scale from €599 a month billed annually only, the full tier table unchanged up to €309 for Discover and €2,089 for Scale. Re-read 24 November 2026: Discover from €79 (€113 month to month), Activate from €369 (€527) and Scale from €599 billed annually only, the toggle still marked SAVE 30%, and the tier table unchanged (Discover up to €309, Activate up to €729, Scale up to €2,089).",
+   "price_note": "(read 2026-08-26 on leadfeeder.com/pricing over a US connection) Lite is free forever with a 14-day full trial, seven days of visitor history and the last 100 companies a month. Discover starts at $79 a month, Activate at $369 and Scale at $599, all billed annually, which the page marks as 30% off. Worth knowing: the page carries both currencies with the same figures — $79 for an American is €79 for a European, not a converted amount — so the euro price is the more expensive of the two. Re-verified 12 October 2026 from a Netherlands exit: Lite €0, Discover from €79, Activate from €369 and Scale from €599 a month billed annually, the toggle still marked SAVE 30%. The page now publishes the full tier table behind its 'How is the price calculated?' link: Discover €79 / €109 / €139 / €179 / €249 / €309 for up to 50, 51-100, 101-200, 201-400, 401-500 and 501-1,000 identified companies a month (month to month €113 / €156 / €199 / €256 / €356 / €441); Activate from €369 (1,000 companies, 200 credits; €527 month to month) to €729 (4,000 companies, 1,500 credits; €1,041); Scale, billed annually only, from €599 (2,000 companies, 1,000 credits) to €2,089 (10,000 companies, 5,500 credits). Extra credits come in non-renewing blocks of 100 to 5,000, valid for two years; plan credits do not roll over at the end of the contract period. Re-read 21 November 2026 from the same Netherlands exit: Lite €0, Discover from €79 (€113 month to month), Activate from €369 (€527) and Scale from €599 a month billed annually only, the full tier table unchanged up to €309 for Discover and €2,089 for Scale. Re-read 24 November 2026: Discover from €79 (€113 month to month), Activate from €369 (€527) and Scale from €599 billed annually only, the toggle still marked SAVE 30%, and the tier table unchanged (Discover up to €309, Activate up to €729, Scale up to €2,089). Re-read 1 December 2026: Lite €0, Discover from €79 (€113 month to month), Activate from €369 (€527) and Scale from €599 billed annually only, SAVE 30% on the toggle, and the tier table unchanged (Discover up to €309, Activate up to €729 / €1,041, Scale up to €2,089).",
    "flags": [
     {
      "flag": "usage_metered",
@@ -4405,7 +4445,7 @@
      "evidence_excerpt": "The page now publishes the full tier table behind its 'How is the price calculated?' link: Discover €79 / €109 / €139 / €179 / €249 / €309 for up to 50, 51-100, 101-200, 201-400, 401-500 and 501-1,00…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -4413,11 +4453,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-08-26"
   },
   {
@@ -5951,7 +5991,7 @@
    "entry_price": "€14",
    "entry_price_terms": "Lite, per seat · per seat a month billed annually, one payment of EUR 168 per seat…",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-17 in a browser on pipedrive.com/en/pricing from the Netherlands, both billing views, with Pipedrive's help article on plan features; our 26 August 2026 reading over a US connection showed the same numerals in dollars) Four seat-based plans, VAT exclusive. Billed annually they are €14, €39, €59 and €79 per seat per month for Lite, Growth, Premium and Ultimate, which is one payment of €168, €468, €708 or €948 per seat per year, since Pipedrive charges the year up front. Billed monthly the same plans are €24, €49, €79 and €99 per seat. The page advertises that annual billing saves up to 42%. The numbers do not convert between currencies, they are reprinted with a different symbol, so a European pays materially more for the same seat. The public trial is 14 days with no credit card; the affiliate landing page our own link leads to advertised 30 days when we followed it on 3 September 2026. Five add-ons are priced 'starting from' on the pricing page: LeadBooster €32.50, Projects €16.66, Campaigns €13.33, Web Visitors €41 and Smart Docs €32.50. Pipedrive's help pages say LeadBooster, Projects and Smart Docs are included on Premium and Ultimate and can be bought on Lite and Growth, while Campaigns and Web Visitors are always extra. The terms make all fees non-refundable, and a cancelled account stays usable until the end of the billing cycle. Re-read 21 November 2026 on pipedrive.com/de/pricing (the English page refused our reader): €14, €39, €59 and €79 per seat a month billed annually, one payment of €168, €468, €708 or €948 per seat a year, 'up to 42%' saving and the 14-day trial without a card, all unchanged. The monthly toggle did not respond, so the €24 to €99 monthly rates date from 17 October 2026. The German page lists the Projects add-on from €16 where we read €16.66 on 17 October; the other four add-ons read the same. Re-read 24 November 2026 on pipedrive.com/de/pricing (the English page again did not load): the same €14, €39, €59 and €79 per seat a month billed annually, €168 to €948 a year, 'up to 42%', the 14-day trial, and add-ons from €32.50, €16, €13.33, €41 and €32.50.",
+   "price_note": "(re-verified 2026-10-17 in a browser on pipedrive.com/en/pricing from the Netherlands, both billing views, with Pipedrive's help article on plan features; our 26 August 2026 reading over a US connection showed the same numerals in dollars) Four seat-based plans, VAT exclusive. Billed annually they are €14, €39, €59 and €79 per seat per month for Lite, Growth, Premium and Ultimate, which is one payment of €168, €468, €708 or €948 per seat per year, since Pipedrive charges the year up front. Billed monthly the same plans are €24, €49, €79 and €99 per seat. The page advertises that annual billing saves up to 42%. The numbers do not convert between currencies, they are reprinted with a different symbol, so a European pays materially more for the same seat. The public trial is 14 days with no credit card; the affiliate landing page our own link leads to advertised 30 days when we followed it on 3 September 2026. Five add-ons are priced 'starting from' on the pricing page: LeadBooster €32.50, Projects €16.66, Campaigns €13.33, Web Visitors €41 and Smart Docs €32.50. Pipedrive's help pages say LeadBooster, Projects and Smart Docs are included on Premium and Ultimate and can be bought on Lite and Growth, while Campaigns and Web Visitors are always extra. The terms make all fees non-refundable, and a cancelled account stays usable until the end of the billing cycle. Re-read 21 November 2026 on pipedrive.com/de/pricing (the English page refused our reader): €14, €39, €59 and €79 per seat a month billed annually, one payment of €168, €468, €708 or €948 per seat a year, 'up to 42%' saving and the 14-day trial without a card, all unchanged. The monthly toggle did not respond, so the €24 to €99 monthly rates date from 17 October 2026. The German page lists the Projects add-on from €16 where we read €16.66 on 17 October; the other four add-ons read the same. Re-read 24 November 2026 on pipedrive.com/de/pricing (the English page again did not load): the same €14, €39, €59 and €79 per seat a month billed annually, €168 to €948 a year, 'up to 42%', the 14-day trial, and add-ons from €32.50, €16, €13.33, €41 and €32.50. Re-read 1 December 2026 on pipedrive.com/de/pricing (the English page returned 403): €14, €39, €59 and €79 per seat a month billed annually, €168 to €948 a year, 'up to 42%' and the 14-day trial unchanged. The page's own plan data now confirms the monthly rates again: €24, €49, €79 and €99 per seat. Add-ons from €32.50, €16, €13.33, €41 and €32.50.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5959,7 +5999,7 @@
      "evidence_excerpt": "Billed annually they are €14, €39, €59 and €79 per seat per month for Lite, Growth, Premium and Ultimate, which is one payment of €168, €468, €708 or €948 per seat per year, since Pipedrive charges t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "addons_extra",
@@ -5967,7 +6007,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -5975,11 +6015,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-10-17"
   },
   {
