@@ -6813,7 +6813,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Email Volume… · per user per month billed annually, by active contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the Black Friday code BF26REPLY still showing $29, $53 and $375.",
+   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the Black Friday code BF26REPLY still showing $29, $53 and $375. Re-read 1 December 2026 in a rendered browser: the $49 and $89 annual starting prices, $59 and $99 month to month in the comparison table, $500 for AI SDR and the $69 and $29 add-ons are unchanged; the BF26REPLY code and the $29, $53 and $375 offer prices no longer appear on the page.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6821,7 +6821,7 @@
      "evidence_excerpt": "Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "usage_metered",
@@ -6829,7 +6829,7 @@
      "evidence_excerpt": "Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "addons_extra",
@@ -6837,7 +6837,7 @@
      "evidence_excerpt": "On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 an…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -6845,11 +6845,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-10-09"
   },
   {
@@ -7496,11 +7496,11 @@
      "evidence_excerpt": "The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-09-07"
   },
   {
@@ -8400,7 +8400,7 @@
      "evidence_excerpt": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all un…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "usage_metered",
@@ -8408,7 +8408,7 @@
      "evidence_excerpt": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all un…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "addons_extra",
@@ -8416,7 +8416,7 @@
      "evidence_excerpt": "Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -8424,11 +8424,11 @@
      "evidence_excerpt": "The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-11-21"
   },
   {
