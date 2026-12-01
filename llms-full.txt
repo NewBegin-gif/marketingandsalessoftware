@@ -358,7 +358,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/clay-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The account came with 1,000 data credits and 5,000 actions every two weeks, with no card. Setup asks four survey questions and a tool must be picked before you can continue.
 - Verdict: Clay: $205, $290, $450 and $850 a month for 40K to 200K monthly actions, or $185 to $765 a month on the annual ladder.
-- Price: (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours…
+- Price: (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two…
 
 ## Cloro
 - Review: https://marketingandsalessoftware.com/cloro-review.html
@@ -1881,8 +1881,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## WebinarGeek
 - Review: https://marketingandsalessoftware.com/webinargeek-review.html
 - Hands-on: tested by us on 2026-10-21. Measured 2026-10-21: The account showed 'Free trial for 14 days. Upgrade now'. No card was asked for at sign-up or before the dry run.
-- Verdict: WebinarGeek: The plans are now Premium and Enterprise. The friendly €59 headline is the annual rate for 75 viewers, and the real cost lives in add-ons.
-- Price: (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch.
+- Verdict: WebinarGeek: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000.
+- Price: (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and…
 
 ## WhatConverts
 - Review: https://marketingandsalessoftware.com/whatconverts-review.html
