@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 354,
-  "flags": 531,
+  "flags": 532,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -809,7 +809,7 @@
    "entry_price": "$59",
    "entry_price_terms": "Lite… · billed monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-05 on beehiiv.com/pricing, prices in USD) Subscriber-based, and you keep 100% of paid subscriptions — beehiiv shows a 0% take rate, against Substack's 10%, leaving only Stripe's 2.9% + $0.30. Free is $0 up to 2,500 subscribers with unlimited sends. At up to 1,000 subscribers Lite is $59/mo billed monthly or $49/mo on yearly billing, Pro $109/mo or $95/mo yearly. At 10,000 subscribers Lite is $139/mo ($119 yearly) and Pro $239/mo ($199 yearly); at 50,000 Lite is $299/mo ($249) and Pro $469/mo ($399); at 100,000 Lite is $469/mo ($399) and Pro $699/mo ($599). Lite stops at 100,000 subscribers; Pro runs on to $999/mo billed monthly at 250,000+. Read again on 9 October 2026 with the slider, step by step (Free shows 'Unavailable' above 2,500 subscribers). Lite billed monthly: $59 at 1,000, $79 at 2,500, $109 at 5,000, $139 at 10,000, $199 at 25,000, $299 at 50,000, $389 at 75,000, $469 at 100,000; billed yearly, per month: $49, $69, $95, $119, $169, $249, $329, $399. Pro billed monthly: $109 at 1,000, $149 at 2,500, $199 at 5,000, $239 at 10,000, $349 at 25,000, $469 at 50,000, $589 at 75,000, $699 at 100,000, $799 at 150,000, $899 at 200,000, $999 at 250,000 (the last step reads '250,000+'); billed yearly, per month: $95, $129, $169, $199, $299, $399, $499, $599, $689, $779, $869. Re-read 19 November 2026 on beehiiv.com/pricing.md, generated from the same plan data as the website: Lite $59 monthly or $49 a month yearly and Pro $109 or $95 at up to 1,000 subscribers; $139 and $239 monthly at 10,000, $299 and $469 at 50,000, $469 and $699 at 100,000, Pro $999 at 250,000+; unchanged. Podcast downloads above the plan allowance cost $1.25 per 1,000 on Lite and Pro (help article updated 13 November 2026). Re-read 21 November 2026 on beehiiv.com/pricing.md: the bucket table is the same, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+; Free stays at $0 up to 2,500 subscribers. Re-read 24 November 2026 on beehiiv.com/pricing.md: the same bucket table, Lite $59 monthly ($49 a month yearly) and Pro $109 ($95) at up to 1,000 subscribers through Pro $999 monthly at 250,000+, Free $0 up to 2,500 subscribers; unchanged.",
+   "price_note": "(re-verified 2026-10-05 on beehiiv.com/pricing, prices in USD) Subscriber-based, and you keep 100% of paid subscriptions — beehiiv shows a 0% take rate, against Substack's 10%, leaving only Stripe's 2.9% + $0.30. Free is $0 up to 2,500 subscribers with unlimited sends. At up to 1,000 subscribers Lite is $59/mo billed monthly or $49/mo on yearly billing, Pro $109/mo or $95/mo yearly. At 10,000 subscribers Lite is $139/mo ($119 yearly) and Pro $239/mo ($199 yearly); at 50,000 Lite is $299/mo ($249) and Pro $469/mo ($399); at 100,000 Lite is $469/mo ($399) and Pro $699/mo ($599). Lite stops at 100,000 subscribers; Pro runs on to $999/mo billed monthly at 250,000+. Read again on 9 October 2026 with the slider, step by step (Free shows 'Unavailable' above 2,500 subscribers). Lite billed monthly: $59 at 1,000, $79 at 2,500, $109 at 5,000, $139 at 10,000, $199 at 25,000, $299 at 50,000, $389 at 75,000, $469 at 100,000; billed yearly, per month: $49, $69, $95, $119, $169, $249, $329, $399. Pro billed monthly: $109 at 1,000, $149 at 2,500, $199 at 5,000, $239 at 10,000, $349 at 25,000, $469 at 50,000, $589 at 75,000, $699 at 100,000, $799 at 150,000, $899 at 200,000, $999 at 250,000 (the last step reads '250,000+'); billed yearly, per month: $95, $129, $169, $199, $299, $399, $499, $599, $689, $779, $869. Re-read 19 November 2026 on beehiiv.com/pricing.md, generated from the same plan data as the website: Lite $59 monthly or $49 a month yearly and Pro $109 or $95 at up to 1,000 subscribers; $139 and $239 monthly at 10,000, $299 and $469 at 50,000, $469 and $699 at 100,000, Pro $999 at 250,000+; unchanged. Podcast downloads above the plan allowance cost $1.25 per 1,000 on Lite and Pro (help article updated 13 November 2026). Re-read 21 November 2026 on beehiiv.com/pricing.md: the bucket table is the same, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+; Free stays at $0 up to 2,500 subscribers. Re-read 24 November 2026 on beehiiv.com/pricing.md: the same bucket table, Lite $59 monthly ($49 a month yearly) and Pro $109 ($95) at up to 1,000 subscribers through Pro $999 monthly at 250,000+, Free $0 up to 2,500 subscribers; unchanged. Re-read 1 December 2026 on the redesigned beehiiv.com/pricing and on beehiiv.com/pricing.md: the bucket table is unchanged, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+, with Free at $0 up to 2,500 subscribers. The page FAQ now says yearly billing 'saves up to 20%'. Our own arithmetic on the published table gives at most about 17% (Lite at up to 1,000 subscribers, $588 against $708 paid month to month) and between about 13% and 17% on every other step.",
    "flags": [
     {
      "flag": "free_tier",
@@ -817,11 +817,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-10-05"
   },
   {
@@ -984,7 +984,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Premium, for individuals · billed monthly",
    "pricing_status": "public",
-   "price_note": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment, and the AI Notetaker with notes from the last 30 days. Premium is $9.99 a month billed monthly or $7.33 billed annually, for up to five custom-branded cards without Blinq branding. A Pro plan for individuals now sits above it at $22.49 a month billed monthly or $16.58 billed annually, adding advanced enrichment with phone numbers, the unlimited AI Notetaker, CSV export, and MCP and API access. Business for teams is $6.99 per card a month billed monthly or $4.99 per card billed annually, from five cards, adding CRM sync, templates, the admin platform and team analytics; custom reporting sits on Enterprise, which is custom. Capturing leads no longer costs anything per lead: the help centre says capture and AI enrichment of captured leads are included, subject to fair use. What is charged is Campaigns, the workspace for one event, at $500 per campaign on pay as you go (help centre and Event Lead Capture page, read 24 November 2026; on 21 November the help centre said $750). The Event Lead Capture page now prices three event packages, each with unlimited lead capture and enrichment: Flex at $500 per event with Business seats billed separately; Launch at $2,999 a year for 5 events and 10 Business seats, then $500 per additional event and $4.99 a month per additional user; and Unlimited at $4,999 a year for unlimited events and 25 Business seats, then $4.99 a month per additional user. The pricing page sums that up as '$500 /event or $4,999 /unlimited'. Bulk enrichment of an uploaded list is priced case by case. The page advertises up to 30% off for annual billing; our own arithmetic gives 27% on Premium, 26% on Pro and 29% on Business. Note the individual plans cost more per person than the team plan: if there are five of you, the team tier is both cheaper per head and more capable.",
+   "price_note": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, unlimited lead capture with email enrichment, and the AI Notetaker with notes from the last 30 days. Premium is $9.99 a month billed monthly or $7.33 billed annually, for up to five custom-branded cards without Blinq branding. A Pro plan for individuals now sits above it at $22.49 a month billed monthly or $16.58 billed annually, adding advanced enrichment with phone numbers, the unlimited AI Notetaker, CSV export, and MCP and API access. Business for teams is $6.99 per card a month billed monthly or $4.99 per card billed annually, from five cards, adding CRM sync, templates, the admin platform and team analytics; custom reporting sits on Enterprise, which is custom. Capturing leads no longer costs anything per lead: the help centre says capture and AI enrichment of captured leads are included, subject to fair use. What is charged is Campaigns, the workspace for one event, at $500 per campaign on pay as you go (help centre and Event Lead Capture page, read 24 November 2026; on 21 November the help centre said $750). The Event Lead Capture page now prices three event packages, each with unlimited lead capture and enrichment: Flex at $500 per event with Business seats billed separately; Launch at $2,999 a year for 5 events and 10 Business seats, then $500 per additional event and $4.99 a month per additional user; and Unlimited at $4,999 a year for unlimited events and 25 Business seats, then $4.99 a month per additional user. The pricing page sums that up as '$500 /event or $4,999 /unlimited'. Bulk enrichment of an uploaded list is priced case by case. The page advertises up to 30% off for annual billing; our own arithmetic gives 27% on Premium, 26% on Pro and 29% on Business. Note the individual plans cost more per person than the team plan: if there are five of you, the team tier is both cheaper per head and more capable. Re-read 1 December 2026 on blinq.me/pricing and the Event Lead Capture page: Premium $9.99 ($7.33 annually), Pro $22.49 ($16.58), Business $6.99 per card ($4.99 annually) from 5 cards, and the event packages (Flex $500 per event plus $4.99 a month per Business seat, Launch $2,999 a year, Unlimited $4,999 a year) are all unchanged. The plan buttons offer a 7-day free trial on Premium and Pro and a 30-day free trial on Business.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -992,7 +992,7 @@
      "evidence_excerpt": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -1000,7 +1000,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "free_tier",
@@ -1008,11 +1008,11 @@
      "evidence_excerpt": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, u…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-11-21"
   },
   {
@@ -1675,7 +1675,7 @@
    "entry_price": "$89",
    "entry_price_terms": "Professional · per month billed annually",
    "pricing_status": "public",
-   "price_note": "(2026) Professional about $89/mo billed annually, Business $199/mo annual, Scale $419/mo annual, plus a custom Circle Plus tier for fully branded apps. On top of the subscription Circle takes a commission on every sale you make through the platform (roughly 2% on Professional, 1% on Business and Scale, 0.5% on Plus) plus standard Stripe processing. Email Hub is available as a separate add-on. 14-day free trial, but no always-free option. Re-verified 12 October 2026 on circle.so/pricing and its pricing.md: Professional $89, Business $199 and Scale $419 a month, all marked as annual-billing USD prices excluding tax, Circle Plus on custom pricing; transaction fees 2%, 1%, 1% and 0.5%; Circle AI credits 2,500, 2,500 and 5,000 a month, extra credits $10 per 1,000; Business includes 5,000 Admin API requests a month ($.005 per extra request), Scale 30,000 ($.002). The $129 monthly figure is not printed on the page we read. Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%, 1%, 1% and 0.5%; AI credits 2,500, 2,500 and 5,000 a month with extra credits at $10 per 1,000; unchanged. The monthly-billing price is still not printed on the page. Re-read 24 November 2026 on circle.so/pricing.md and circle.so/llms.txt: the same $89, $199 and $419 annual-billing prices, the same transaction fees, AI credit allowances and $10 per 1,000 extra credits, and the 30-day money-back guarantee; the monthly-billing price is still not printed.",
+   "price_note": "(2026) Professional about $89/mo billed annually, Business $199/mo annual, Scale $419/mo annual, plus a custom Circle Plus tier for fully branded apps. On top of the subscription Circle takes a commission on every sale you make through the platform (roughly 2% on Professional, 1% on Business and Scale, 0.5% on Plus) plus standard Stripe processing. Email Hub is available as a separate add-on. 14-day free trial, but no always-free option. Re-verified 12 October 2026 on circle.so/pricing and its pricing.md: Professional $89, Business $199 and Scale $419 a month, all marked as annual-billing USD prices excluding tax, Circle Plus on custom pricing; transaction fees 2%, 1%, 1% and 0.5%; Circle AI credits 2,500, 2,500 and 5,000 a month, extra credits $10 per 1,000; Business includes 5,000 Admin API requests a month ($.005 per extra request), Scale 30,000 ($.002). The $129 monthly figure is not printed on the page we read. Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%, 1%, 1% and 0.5%; AI credits 2,500, 2,500 and 5,000 a month with extra credits at $10 per 1,000; unchanged. The monthly-billing price is still not printed on the page. Re-read 24 November 2026 on circle.so/pricing.md and circle.so/llms.txt: the same $89, $199 and $419 annual-billing prices, the same transaction fees, AI credit allowances and $10 per 1,000 extra credits, and the 30-day money-back guarantee; the monthly-billing price is still not printed. Re-read 1 December 2026 on circle.so/pricing and circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month on annual billing excluding tax, the 2%, 1%, 1% and 0.5% transaction fees, the AI credit allowances with extra credits at $10 per 1,000, and the 30-day money-back guarantee are unchanged; the monthly-billing price is still not printed. The optional Email Hub is priced by contact count and charged on top of the community plan, with the first 30 days free. The page showed $0 a month for fewer than 100 contacts; the higher contact steps did not render in our reader, so we quote no price for them.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1683,7 +1683,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "addons_extra",
@@ -1691,7 +1691,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
     },
     {
      "flag": "annual_lock",
@@ -1699,11 +1699,19 @@
      "evidence_excerpt": "Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-24"
+     "verified_at": "2026-12-01"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "The page showed $0 a month for fewer than 100 contacts; the higher contact steps did not render in our reader, so we quote no price for them.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-24",
+   "price_verified_at": "2026-12-01",
    "first_observed_at": null
   },
   {
