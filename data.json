@@ -632,7 +632,7 @@
   "category": "E-commerce",
   "domain": "profitoniumapps.com",
   "desc": "Bulk copy generator for Shopify from Profitonium: product descriptions, titles, meta tags and image alt text for thousands of products at once, in 30+ languages, with custom instruction templates and automatic descriptions on import. Live since 2021.",
-  "link": "https://aibuildermarketplace.com/b2b/chatgpt-ai-product-description-review/",
+  "link": "https://marketingandsalessoftware.com/chatgpt-ai-product-description-review.html",
   "platform": "shopify"
  },
  {
@@ -700,7 +700,8 @@
   "category": "Marketing",
   "domain": "cloro.dev",
   "link": "https://marketingandsalessoftware.com/cloro-review.html",
-  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON."
+  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON.",
+  "brand": "cloro"
  },
  {
   "name": "Close",
@@ -2167,7 +2168,7 @@
  {
   "name": "Pricefy",
   "domain": "pricefy.io",
-  "link": "https://aibuildermarketplace.com/b2b/pricefy-review/",
+  "link": "https://marketingandsalessoftware.com/pricefy-review.html",
   "category": "E-commerce",
   "desc": "Competitor price monitoring and dynamic repricing for e-commerce, with AI product matching, price-intelligence dashboards, feed channels and autopilot repricing."
  },
@@ -2236,7 +2237,7 @@
  {
   "name": "Pythago",
   "domain": "pythago.io",
-  "link": "https://aibuildermarketplace.com/b2b/pythago-review/",
+  "link": "https://marketingandsalessoftware.com/pythago-review.html",
   "category": "E-commerce",
   "desc": "AI analytics and ROI tracking for dropshippers: real-time ROAS optimization, product research and competitor tools across one or more Shopify stores.",
   "platform": "shopify"
