@@ -56,7 +56,7 @@
   "category": "Growth & Revenue",
   "domain": "aftersell.com",
   "desc": "Post-purchase upsell and cross-sell app for Shopify (by Rokt): one-click upsells, downsells and thank-you-page offers plus checkout customization to lift average order value, with no extra ad spend.",
-  "link": "https://aibuildermarketplace.com/b2b/aftersell-review/",
+  "link": "https://marketingandsalessoftware.com/aftersell-review.html",
   "platform": "shopify"
  },
  {
@@ -2463,7 +2463,7 @@
   "category": "E-commerce",
   "domain": "sectionlibrary.com",
   "desc": "Shopify app that adds 200+ ready-made theme sections plus AI-generated custom ones (Gemini 3.1 Pro), all inside the native theme editor so layouts change without a developer. Live since October 2023 with a single App Store review.",
-  "link": "https://aibuildermarketplace.com/b2b/section-library-review/",
+  "link": "https://marketingandsalessoftware.com/section-library-review.html",
   "platform": "shopify"
  },
  {
@@ -3310,7 +3310,7 @@
  {
   "name": "Woodpecker",
   "domain": "woodpecker.co",
-  "link": "https://aibuildermarketplace.com/b2b/woodpecker-review/",
+  "link": "https://marketingandsalessoftware.com/woodpecker-review.html",
   "category": "Sales & CRM",
   "desc": "Cold email and LinkedIn outreach platform priced by contacted prospects, with unlimited team seats and email accounts, built-in warm-ups, deliverability tooling and a lead finder."
  },
@@ -5286,5 +5286,12 @@
   "domain": "aistudios.com",
   "desc": "AI avatar video tool that turns a script or one sentence into a presenter video and dubs clips into other languages with lip sync.",
   "link": "https://aibuildermarketplace.com/b2b/ai-studios-review/"
+ },
+ {
+  "name": "Playout",
+  "category": "Content & Media",
+  "domain": "playout.video",
+  "desc": "Livestream tool that plays your uploaded videos 24/7 to YouTube, Twitch and other platforms, with a free plan to set up a first stream.",
+  "link": "https://aibuildermarketplace.com/b2b/playout-review/"
  }
 ]
