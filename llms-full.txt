@@ -100,7 +100,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/alli-ai-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Alli AI, Paid annually: Business $2,990 a year and Agency $5,990 a year. The entry is $299 a month paid monthly, agency-grade automation priced accordingly.
-- Price: (prices re-verified 2026-09-19 on alliai.com/pricing) Billed in USD, no free tier, a 10-day free trial on every plan and cancellation from the dashboard at any time. The page shows two ladders behind a Monthly/Annual toggle.
+- Price: (prices re-verified 2026-09-19 on alliai.com/pricing, and again on 2026-12-02 through a text render of the same page, when every Business and Agency figure below was unchanged) Billed in USD, no free tier, a 10-day free trial on every plan and cancellation from the dashboard at any time. The page shows two ladders behind a Monthly/Annual toggle.
 
 ## AltText.ai
 - Review: https://marketingandsalessoftware.com/alttext-ai-review.html

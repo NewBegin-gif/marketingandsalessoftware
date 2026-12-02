@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 355,
-  "flags": 535,
+  "flags": 537,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -404,19 +404,27 @@
    "entry_price": "$299",
    "entry_price_terms": "per month (5 sites, 5 users, 500 keywords)",
    "pricing_status": "public",
-   "price_note": "(prices re-verified 2026-09-19 on alliai.com/pricing) Billed in USD, no free tier, a 10-day free trial on every plan and cancellation from the dashboard at any time. The page shows two ladders behind a Monthly/Annual toggle. Paid monthly: Business $299 a month (5 sites, 5 team members, 500 keywords, 1,250 pages) and Agency $599 a month (15 sites, 15 team members, 2,000 keywords, 5,000 pages). Paid annually: Business $2,990 a year and Agency $5,990 a year, which the page prints as $249 and $499 a month, a saving of $598 and $1,198 respectively. Enterprise is quote-only (50 sites, 50 team members, 5,000 keywords, 20,000 pages). Every quota has a published add-on price that differs per tier and per term: monthly Business is extra sites from $39 each, extra keywords from $24.99 per 100 and extra pages from $14.99 per 250; annual Business $32.50, $20.83 and $12.50; monthly Agency $29, $14.99 and $9.99; annual Agency $24.17, $12.50 and $8.33. Business and Agency carry the same engine — the AI Search Visibility Engine, pre-rendering for 50-plus AI crawlers, the AI bot traffic monitor, LLM Mode, keyword tracking, site speed optimizer, link builder, standard reports and a weekly crawl — and Agency adds only API access, white label and snippet hosting.",
+   "price_note": "(prices re-verified 2026-09-19 on alliai.com/pricing, and again on 2026-12-02 through a text render of the same page, when every Business and Agency figure below was unchanged) Billed in USD, no free tier, a 10-day free trial on every plan and cancellation from the dashboard at any time. The page shows two ladders behind a Monthly/Annual toggle. Paid monthly: Business $299 a month (5 sites, 5 team members, 500 keywords, 1,250 pages) and Agency $599 a month (15 sites, 15 team members, 2,000 keywords, 5,000 pages). Paid annually: Business $2,990 a year and Agency $5,990 a year, which the page prints as $249 and $499 a month, a saving of $598 and $1,198 respectively. Enterprise is quote-only (50 sites, 50 team members, 5,000 keywords, 20,000 pages). Every quota has a published add-on price that differs per tier and per term: monthly Business is extra sites from $39 each, extra keywords from $24.99 per 100 and extra pages from $14.99 per 250; annual Business $32.50, $20.83 and $12.50; monthly Agency $29, $14.99 and $9.99; annual Agency $24.17, $12.50 and $8.33. Business and Agency carry the same engine — the AI Search Visibility Engine, pre-rendering for 50-plus AI crawlers, the AI bot traffic monitor, LLM Mode, keyword tracking, site speed optimizer, link builder, standard reports and a weekly crawl — and Agency adds only API access, white label and snippet hosting. On 2 December 2026 the toggle read 'Save up to 17%', and the Enterprise card, still without a price, now also listed add-on rates: extra sites from $19.00 each, keywords from $9.99 per 100 and pages from $4.99 per 250 on monthly billing, or $15.84, $8.33 and $4.16 on annual billing.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "Every quota has a published add-on price that differs per tier and per term: monthly Business is extra sites from $39 each, extra keywords from $24.99 per 100 and extra pages from $14.99 per 250; annual Business $32.50, $20.83 and $12.50; monthly Agency $29, $14.99 and $9.99; annual Agency $24.17, $12.50 and $8.33.",
-     "evidence_excerpt": "Every quota has a published add-on price that differs per tier and per term: monthly Business is extra sites from $39 each, extra keywords from $24.99 per 100 and extra pages from $14.99 per 250; ann…",
+     "evidence": "On 2 December 2026 the toggle read 'Save up to 17%', and the Enterprise card, still without a price, now also listed add-on rates: extra sites from $19.00 each, keywords from $9.99 per 100 and pages from $4.99 per 250 on monthly billing, or $15.84, $8.33 and $4.16 on annual billing.",
+     "evidence_excerpt": "On 2 December 2026 the toggle read 'Save up to 17%', and the Enterprise card, still without a price, now also listed add-on rates: extra sites from $19.00 each, keywords from $9.99 per 100 and pages …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-19"
+     "verified_at": "2026-12-02"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "On 2 December 2026 the toggle read 'Save up to 17%', and the Enterprise card, still without a price, now also listed add-on rates: extra sites from $19.00 each, keywords from $9.99 per 100 and pages from $4.99 per 250 on monthly billing, or $15.84, $8.33 and $4.16 on annual billing.",
+     "evidence_excerpt": "On 2 December 2026 the toggle read 'Save up to 17%', and the Enterprise card, still without a price, now also listed add-on rates: extra sites from $19.00 each, keywords from $9.99 per 100 and pages …",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-19",
+   "price_verified_at": "2026-12-02",
    "first_observed_at": "2026-09-19"
   },
   {
@@ -571,7 +579,7 @@
    "entry_price": "$129",
    "entry_price_terms": "a month, billed annually (a stated $360/yr saving), 5 seats",
    "pricing_status": "public",
-   "price_note": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Billed monthly: Core $159, Plus $429, Business $1,199. Enterprise is custom. Each card now shows a struck-through 'Was' price of $219, $549 and $1,549, and the savings it prints ($1,080, $2,472 and $7,080 a year on annual billing, $720, $1,440 and $4,200 on monthly) are measured from those 'Was' prices, which we have never seen charged. Measured from the monthly rate instead, annual billing saves $30 a month on Core (18.9%), $86 on Plus (20.0%) and $240 on Business (20.0%). Core and Business cost exactly what they did on 7 October 2026. Plus is lower: it was $479 annual and $599 monthly then. Whether the Plus price holds after the offer ends on 1 December is not confirmed. Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month. Plus: 8 seats, 10,000 credits, 100 brands with AI insights, 10 ad accounts, $1M of ad spend, 1TB storage, 8 brand profiles and unlimited MCP and REST API calls. Business: 15 seats, 25,000 credits, 200 brands with AI insights, unlimited ad accounts and ad spend, 5TB storage, unlimited brand profiles, custom metrics and guests. Extra seats are $20 each a month on Core, Plus and Business. Each team plan now has a credit selector (Core 4,000, 14,000 or 24,000 credits; Plus 10,000, 25,000 or 40,000; Business 25,000, 50,000 or 75,000), and the prices above are for the smallest step. New since October are two Maker plans for one creator, without the ad library, brand tracking, ad analytics or Radar: Maker Starter at $19 a month, 'Same price monthly or annually', with 1,500 credits and 1GB storage, and Maker Pro at $43 billed monthly or $39 billed annually, with 4,000 credits and 3GB storage; both include 100 MCP and 100 REST API calls a month. The page says plan credits 'refresh on your billing date every month'. On the 7 October reading each MCP or REST call over Core's cap cost 1 AI credit.",
+   "price_note": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo. Billed monthly: Core $159, Plus $429, Business $1,199. Enterprise is custom. Each card now shows a struck-through 'Was' price of $219, $549 and $1,549, and the savings it prints ($1,080, $2,472 and $7,080 a year on annual billing, $720, $1,440 and $4,200 on monthly) are measured from those 'Was' prices, which we have never seen charged. Measured from the monthly rate instead, annual billing saves $30 a month on Core (18.9%), $86 on Plus (20.0%) and $240 on Business (20.0%). Core and Business cost exactly what they did on 7 October 2026. Plus is lower: it was $479 annual and $599 monthly then. Re-read 2 December 2026 (served HTML, annual billing): Core $129, Plus $343 and Business $959, with the same 'Was' prices, now under a 'Black Friday Cyber Monday: up to 41% off' banner that gives no end date; the monthly rates were not re-read. Plus has stayed at $343 past the 1 December date the earlier banner gave, but while a sale banner is up, whether $343 is the lasting price is not confirmed. Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP calls and 1,200 REST API calls a month. Plus: 8 seats, 10,000 credits, 100 brands with AI insights, 10 ad accounts, $1M of ad spend, 1TB storage, 8 brand profiles and unlimited MCP and REST API calls. Business: 15 seats, 25,000 credits, 200 brands with AI insights, unlimited ad accounts and ad spend, 5TB storage, unlimited brand profiles, custom metrics and guests. Extra seats are $20 each a month on Core, Plus and Business. Each team plan now has a credit selector (Core 4,000, 14,000 or 24,000 credits; Plus 10,000, 25,000 or 40,000; Business 25,000, 50,000 or 75,000), and the prices above are for the smallest step. New since October are two Maker plans for one creator, without the ad library, brand tracking, ad analytics or Radar: Maker Starter at $19 a month, 'Same price monthly or annually', with 1,500 credits and 1GB storage, and Maker Pro at $43 billed monthly or $39 billed annually, with 4,000 credits and 3GB storage; both include 100 MCP and 100 REST API calls a month. The page says plan credits 'refresh on your billing date every month'. On the 7 October reading each MCP or REST call over Core's cap cost 1 AI credit.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -579,7 +587,7 @@
      "evidence_excerpt": "Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP cal…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "annual_lock",
@@ -587,11 +595,11 @@
      "evidence_excerpt": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-29"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-29",
+   "price_verified_at": "2026-12-02",
    "first_observed_at": null
   },
   {
@@ -4948,15 +4956,23 @@
    "entry_price": "$17",
    "entry_price_terms": "per month, or $14/mo billed annually, at 250 contacts",
    "pricing_status": "public",
-   "price_note": "Read on their own pricing page, 6 September 2026, and again, unchanged, 25 September 2026. Free: $0, 25 active contacts, 2 channels, 1 user. Paid tiers are banded by active contacts and priced two ways — month to month, or the lower rate if you pay for the year. Essential $17/mo or $14/mo billed annually ($168, 18% off), 250 contacts, 2 channels, 2 users. Pro $39/mo or $29 annually ($348, 25% off), 2,500 contacts, 3 channels, 3 users. Business $99/mo or $69 annually ($828, 30% off), 7,500 contacts, unlimited channels, 5 users. Advanced $199/mo or $139 annually ($1,668, 30% off), 25,000 contacts, unlimited channels, 10 users. Going over your allowance does not stop your automations: each extra active contact is billed at $0.10, $0.05, $0.025 and $0.004 on monthly billing, or $0.082, $0.038, $0.018 and $0.0028 on annual. Essential and Pro carry a 14-day free trial. AI features are a separate add-on: \"Manychat AI is an add-on to Manychat Pro, and costs $29/month\" (manychat.com/product/ai, read 11 November 2026), and the page adds \"AI only available as add-on to Manychat Pro\", so Essential users cannot buy it without moving to Pro.",
+   "price_note": "Read on their own pricing page, 6 September 2026, and again, unchanged, 25 September 2026. Free: $0, 25 active contacts, 2 channels, 1 user. Paid tiers are banded by active contacts and priced two ways — month to month, or the lower rate if you pay for the year. Essential $17/mo or $14/mo billed annually ($168, 18% off), 250 contacts, 2 channels, 2 users. Pro $39/mo or $29 annually ($348, 25% off), 2,500 contacts, 3 channels, 3 users. Business $99/mo or $69 annually ($828, 30% off), 7,500 contacts, unlimited channels, 5 users. Advanced $199/mo or $139 annually ($1,668, 30% off), 25,000 contacts, unlimited channels, 10 users. Going over your allowance does not stop your automations: each extra active contact is billed at $0.10, $0.05, $0.025 and $0.004 on monthly billing, or $0.082, $0.038, $0.018 and $0.0028 on annual. Essential and Pro carry a 14-day free trial. AI features are a separate add-on: \"Manychat AI is an add-on to Manychat Pro, and costs $29/month\" (manychat.com/product/ai, read 11 November 2026), and the page adds \"AI only available as add-on to Manychat Pro\", so Essential users cannot buy it without moving to Pro. Re-read 2 December 2026 through a text render of manychat.com/pricing (the page blocks scripts): every plan price, contact band, user count, trial and overage rate above is unchanged. The Pro card now lists 'Manychat AI' among its features, while the AI product page still says \"Manychat AI is an add-on to Manychat Pro, and costs $29/month\"; whether Pro now includes it without the add-on is not confirmed.",
    "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "Re-read 2 December 2026 through a text render of manychat.com/pricing (the page blocks scripts): every plan price, contact band, user count, trial and overage rate above is unchanged.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-02"
+    },
     {
      "flag": "addons_extra",
      "evidence": "AI features are a separate add-on: \"Manychat AI is an add-on to Manychat Pro, and costs $29/month\" (manychat.com/product/ai, read 11 November 2026), and the page adds \"AI only available as add-on to Manychat Pro\", so Essential users cannot buy it without moving to Pro.",
      "evidence_excerpt": "AI features are a separate add-on: \"Manychat AI is an add-on to Manychat Pro, and costs $29/month\" (manychat.com/product/ai, read 11 November 2026), and the page adds \"AI only available as add-on to …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-25"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "free_tier",
@@ -4964,11 +4980,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-25"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-25",
+   "price_verified_at": "2026-12-02",
    "first_observed_at": null
   },
   {
