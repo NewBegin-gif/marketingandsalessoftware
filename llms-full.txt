@@ -969,8 +969,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Lusha
 - Review: https://marketingandsalessoftware.com/lusha-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Lusha: Free is $0 with 40 credits a month, 1 seat and no credit card. Annual credits are granted upfront and reset at the end of the year.
-- Price: (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card. Starter is $49.90 a month billed monthly with 400 credits a month, or $37.45 a month billed yearly with 4,800 credits a year granted upfront; 1 seat, adding lookalikes, bulk enrichment, the AI assistant and 5…
+- Verdict: Lusha: Free $0 with 40 credits a month. A phone number costs 5 credits, so the credit counts on the plan cards buy far fewer phone numbers than contacts.
+- Price: (price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800 credits a year, seats, feature lists and the credit costs unchanged; the FAQ was not re-opened) (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD,…
 
 ## MailerLite
 - Review: https://marketingandsalessoftware.com/mailerlite-review.html
@@ -1257,8 +1257,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## ProtectMyOrder
 - Review: https://marketingandsalessoftware.com/protectmyorder-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: ProtectMyOrder: The App Store route has closed. The vendor's site is still live and still selling, and its own footer still links to that dead page.
-- Price: (re-read 2026-09-18 and again on 2026-10-05) The App Store route has closed. apps.shopify.com/protectmyorder, the page this review was built on, now returns “This app is not currently available on the Shopify App Store.
+- Verdict: ProtectMyOrder: 19.99% of delivery protection revenue with a minimum charge of $20 per month, billed in USD. Start with what is no longer there.
+- Price: (price re-verified 2026-12-02: the Shopify App Store listing still says the app is not currently available, and protectmyorder.com/pricing is unchanged at 19.99%, 24.99% and 44.99% of upsell revenue, plus 30% to hand over claim liability, with volume discounts by call from $20m of online revenue) (re-read 2026-09-18 and again on 2026-10-05) The App Store route has closed. apps.shopify.com/protectmyorder, the page…
 
 ## Proveway PayPal Tracking Sync
 - Review: https://marketingandsalessoftware.com/proveway-paypal-tracking-sync-review.html
@@ -1845,8 +1845,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Vify Order Printer
 - Review: https://marketingandsalessoftware.com/vify-order-printer-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Plans page shows STARTER at $8.99 USD/Month (monthly) and the Shopify screen shows $8,99 USD every 30 days; the listing and the recorded name $10.99. The Yearly view was not opened.
-- Verdict: Vify Order Printer: Premium is $29.99 a month or $299 a year and adds more templates, custom invoices and quotes, a custom sender email, commercial invoices.
-- Price: (read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans. Free: freely customised templates, the 50 latest orders, PDF invoice download for customers on the storefront, auto-detected address formats, draft orders and 24/7 support.
+- Verdict: Vify Order Printer: Free, Premium $29.99 or $299 a year, Ultimate $69.99 or $699 a year. Free only reaches your 50 latest orders and keeps Vify's branding.
+- Price: (price re-verified 2026-12-02 on the Shopify App Store listing: Starter is now $8.99 a month or $89 a year, where our 11 October read had $10.99 and $109. The listing now matches the $8.99 our hands-on test saw inside the app.
 
 ## Visibility Mesh
 - Review: https://marketingandsalessoftware.com/visibility-mesh-review.html

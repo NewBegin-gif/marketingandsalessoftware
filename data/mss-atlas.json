@@ -4868,28 +4868,28 @@
    "entry_price": "$37.45",
    "entry_price_terms": "Starter · per month billed yearly, 4,800 credits a year granted upfront, 1 seat",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card. Starter is $49.90 a month billed monthly with 400 credits a month, or $37.45 a month billed yearly with 4,800 credits a year granted upfront; 1 seat, adding lookalikes, bulk enrichment, the AI assistant and 5 buying-intent topics. Pro is $69.90 monthly with 600 credits a month, or $52.45 a month yearly with 7,200 credits a year; 2 seats included, adding full API access, CSV enrichment, signals and webhooks. Premium, marked most popular, is $399.90 monthly with 3,400 credits a month, or $299.95 a month yearly with 40,800 credits a year; 5 seats, team management and credit allocation. Scale is a custom annual plan with SSO, 25 buying-intent topics and what the page calls 50%+ off the price per credit. Paying yearly is labelled 25% off. The FAQ prices the credits: a verified email costs 1 credit, a phone number 5 and company information 1; a lookup with no match costs nothing. Through the API a request costs 1 credit per up to 25 results plus the data revealed. Data Waterfall, on Pro and above, costs 2 credits for an email and 8 for a phone when it finds one. On the monthly Pro and Premium cards unused credits roll over up to twice the monthly amount; annual credits arrive upfront and reset at the end of the year. Plans renew automatically at the then-current price, and the FAQ says to cancel at least 14 days before the renewal date.",
+   "price_note": "(price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800 credits a year, seats, feature lists and the credit costs unchanged; the FAQ was not re-opened) (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card. Starter is $49.90 a month billed monthly with 400 credits a month, or $37.45 a month billed yearly with 4,800 credits a year granted upfront; 1 seat, adding lookalikes, bulk enrichment, the AI assistant and 5 buying-intent topics. Pro is $69.90 monthly with 600 credits a month, or $52.45 a month yearly with 7,200 credits a year; 2 seats included, adding full API access, CSV enrichment, signals and webhooks. Premium, marked most popular, is $399.90 monthly with 3,400 credits a month, or $299.95 a month yearly with 40,800 credits a year; 5 seats, team management and credit allocation. Scale is a custom annual plan with SSO, 25 buying-intent topics and what the page calls 50%+ off the price per credit. Paying yearly is labelled 25% off. The FAQ prices the credits: a verified email costs 1 credit, a phone number 5 and company information 1; a lookup with no match costs nothing. Through the API a request costs 1 credit per up to 25 results plus the data revealed. Data Waterfall, on Pro and above, costs 2 credits for an email and 8 for a phone when it finds one. On the monthly Pro and Premium cards unused credits roll over up to twice the monthly amount; annual credits arrive upfront and reset at the end of the year. Plans renew automatically at the then-current price, and the FAQ says to cancel at least 14 days before the renewal date.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card.",
-     "evidence_excerpt": "(read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit …",
+     "evidence": "(price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800 credits a year, seats, feature lists and the credit costs unchanged; the FAQ was not re-opened) (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card.",
+     "evidence_excerpt": "(price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800…",
      "source_url": "https://www.lusha.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card.",
-     "evidence_excerpt": "(read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit …",
+     "evidence": "(price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800 credits a year, seats, feature lists and the credit costs unchanged; the FAQ was not re-opened) (read 2026-10-10 on lusha.com/pricing with both billing toggles, at the credit-slider position the page opened on, USD, and on lusha.com/faq) Free is $0 with 40 credits a month, 1 seat and no credit card.",
+     "evidence_excerpt": "(price re-verified 2026-12-02 on lusha.com/pricing: Free $0 with 40 credits a month; Starter $37.45 yearly or $49.90 monthly, Pro $52.45 or $69.90, Premium $299.95 or $399.90; 4,800, 7,200 and 40,800…",
      "source_url": "https://www.lusha.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
-   "first_observed_at": "2026-10-10"
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "MailerLite",
@@ -6430,7 +6430,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-read 2026-09-18 and again on 2026-10-05) The App Store route has closed. apps.shopify.com/protectmyorder, the page this review was built on, now returns “This app is not currently available on the Shopify App Store. If you have support questions, contact ProtectMyOrder directly.” — no plan block, no review record, no install button. With it goes the only plan that carried a figure you could read before signing up: 19.99% of delivery protection revenue with a minimum charge of $20 per month, billed in USD. ProtectMyOrder's own pricing page, re-read the same day, is unchanged and still sells three tiers, all priced as a share of upsell revenue rather than a monthly fee. Standard at 19.99% adds a profitability guarantee, a gradual roll-out to 50% of visitors, fully customisable design and wording, and an assigned support agent. Carbon at 24.99% adds automatic carbon calculation and offsetting for every delivery, with a choice of project. Pro at 44.99% puts their own agents on your shipping-claim support with 24/7 cover and ten-minute replies, and for a further 30% of upsell revenue they assume the liability for refunds and replacements as well — 74.99% in total. Volume discounts are by call for brands above $20m of online revenue. Getting in is now described as a request rather than an install: add the app, fill in an installation request form, accept a collaborator-access request, and their team does the rest; merchants not on Shopify are pointed at email, live chat and an API. No monthly minimum appears anywhere on that page, and the site's own footer still links “Download Shopify app” to the listing that no longer resolves.",
+   "price_note": "(price re-verified 2026-12-02: the Shopify App Store listing still says the app is not currently available, and protectmyorder.com/pricing is unchanged at 19.99%, 24.99% and 44.99% of upsell revenue, plus 30% to hand over claim liability, with volume discounts by call from $20m of online revenue) (re-read 2026-09-18 and again on 2026-10-05) The App Store route has closed. apps.shopify.com/protectmyorder, the page this review was built on, now returns “This app is not currently available on the Shopify App Store. If you have support questions, contact ProtectMyOrder directly.” — no plan block, no review record, no install button. With it goes the only plan that carried a figure you could read before signing up: 19.99% of delivery protection revenue with a minimum charge of $20 per month, billed in USD. ProtectMyOrder's own pricing page, re-read the same day, is unchanged and still sells three tiers, all priced as a share of upsell revenue rather than a monthly fee. Standard at 19.99% adds a profitability guarantee, a gradual roll-out to 50% of visitors, fully customisable design and wording, and an assigned support agent. Carbon at 24.99% adds automatic carbon calculation and offsetting for every delivery, with a choice of project. Pro at 44.99% puts their own agents on your shipping-claim support with 24/7 cover and ten-minute replies, and for a further 30% of upsell revenue they assume the liability for refunds and replacements as well — 74.99% in total. Volume discounts are by call for brands above $20m of online revenue. Getting in is now described as a request rather than an install: add the app, fill in an installation request form, accept a collaborator-access request, and their team does the rest; merchants not on Shopify are pointed at email, live chat and an API. No monthly minimum appears anywhere on that page, and the site's own footer still links “Download Shopify app” to the listing that no longer resolves.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6438,12 +6438,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/protectmyorder",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-05"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-05",
-   "first_observed_at": "2026-09-18"
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "Proveway PayPal Tracking Sync",
@@ -9395,10 +9395,10 @@
    "domain": "vify.io",
    "review_url": "https://aibuildermarketplace.com/b2b/vify-order-printer-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$10.99",
-   "entry_price_terms": "Starter · per month, or $109 a year",
+   "entry_price": "$8.99",
+   "entry_price_terms": "Starter · per month, or $89 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans. Free: freely customised templates, the 50 latest orders, PDF invoice download for customers on the storefront, auto-detected address formats, draft orders and 24/7 support. Starter is $10.99 a month or $109 a year (the listing says save 17%) and adds bulk processing, branding removal, unlimited orders, automatic PDF invoices by email, invoice editing, custom invoice numbers and language detection. Premium is $29.99 a month or $299 a year and adds more templates, custom invoices and quotes, a custom sender email, commercial invoices, product metafields and free customisation. Ultimate is $69.99 a month or $699 a year and adds priority live chat support and free custom templates tailored to your design; its developer API is listed as coming soon. Every paid plan has a 14-day free trial. The listing also says the app supports the European e-invoicing standards Peppol, ZUGFeRD and Factur-X and captures customer VAT numbers on B2B invoices, without saying which plan those belong to.",
+   "price_note": "(price re-verified 2026-12-02 on the Shopify App Store listing: Starter is now $8.99 a month or $89 a year, where our 11 October read had $10.99 and $109. The listing now matches the $8.99 our hands-on test saw inside the app. Free, Premium $29.99 or $299 a year, Ultimate $69.99 or $699 a year, the 14-day trials, the 30-day billing note and the coming-soon API are unchanged) (read 2026-10-11 on the Shopify App Store listing apps.shopify.com/vify-order-printer, USD; the listing says recurring charges are billed every 30 days) Four plans. Free: freely customised templates, the 50 latest orders, PDF invoice download for customers on the storefront, auto-detected address formats, draft orders and 24/7 support. Starter is $8.99 a month or $89 a year (the listing says save 18%) and adds bulk processing, branding removal, unlimited orders, automatic PDF invoices by email, invoice editing, custom invoice numbers and language detection. Premium is $29.99 a month or $299 a year and adds more templates, custom invoices and quotes, a custom sender email, commercial invoices, product metafields and free customisation. Ultimate is $69.99 a month or $699 a year and adds priority live chat support and free custom templates tailored to your design; its developer API is listed as coming soon. Every paid plan has a 14-day free trial. The listing also says the app supports the European e-invoicing standards Peppol, ZUGFeRD and Factur-X and captures customer VAT numbers on B2B invoices, without saying which plan those belong to.",
    "flags": [
     {
      "flag": "free_tier",
@@ -9406,12 +9406,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/vify-order-printer",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-11"
+     "verified_at": "2026-12-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-11",
-   "first_observed_at": "2026-10-11"
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
   },
   {
    "name": "Visibility Mesh",
