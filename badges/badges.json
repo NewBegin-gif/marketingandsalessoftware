@@ -32,6 +32,23 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/adwave-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/adwave.svg\" width=\"340\" height=\"115\" alt=\"Adwave hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "aftersell",
+  "name": "AfterSell",
+  "review_url": "https://marketingandsalessoftware.com/aftersell-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/aftersell.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#aftersell",
+  "tested_on": "2026-11-17",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 4",
+   "3 confirmed · 1 contradicted",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "AfterSell sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 3 confirmed · 1 contradicted; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/aftersell-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/aftersell.svg\" width=\"340\" height=\"132\" alt=\"AfterSell sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 3 confirmed · 1 contradicted; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "agencyanalytics",
   "name": "AgencyAnalytics",
   "review_url": "https://marketingandsalessoftware.com/agencyanalytics-review.html",
@@ -2467,6 +2484,22 @@
   ],
   "alt": "Seamless.ai hands-on test by Marketing & Sales Software, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/seamless-ai-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/seamless-ai.svg\" width=\"340\" height=\"115\" alt=\"Seamless.ai hands-on test by Marketing &amp; Sales Software, 31 Oct 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "section-library",
+  "name": "Section Library",
+  "review_url": "https://marketingandsalessoftware.com/section-library-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/section-library.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#section-library",
+  "tested_on": "2026-11-17",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 10",
+   "7 confirmed · 1 contradicted · 1 not testable · 1 out of date",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Section Library hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 10; 7 confirmed · 1 contradicted · 1 not testable · 1 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/section-library-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/section-library.svg\" width=\"340\" height=\"115\" alt=\"Section Library hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 10; 7 confirmed · 1 contradicted · 1 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "section-store",
