@@ -9,7 +9,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## 24-7PressRelease
 - Review: https://marketingandsalessoftware.com/24-7pressrelease-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: 24-7PressRelease: Six plans, each paid per press release rather than by subscription. Every release is paid separately, from $29 to $479.
+- Verdict: 24-7PressRelease: Visibility Boost is $49, described as structured regional online distribution. Every release is paid separately, from $29 to $479.
 - Price: (price re-verified 2026-12-03 on 24-7pressrelease.com/pricing: all six per-release prices unchanged, $29 to $479) (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription. Simple Post is $29 and adds your news to their own website only, with no additional distribution.
 
 ## ActiveCampaign
@@ -1869,7 +1869,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## VidPal
 - Review: https://marketingandsalessoftware.com/vidpal-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: In this one run the video was still pending after more than 12 minutes and after 2 retries, and still at 14:47, 21 minutes after the start; the retries were answered with Voice or render is in progress.…
-- Verdict: VidPal: Starter $12/mo billed annually ($144/yr) or $19 month to month, 15 credits/mo. Credits don't carry over month to month.
+- Verdict: VidPal: In the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 and 100 credits. Credits don't carry over month to month.
 - Price: (price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 and 100 credits. A banner now announces a limited-time launch offer of 50% off all plans for life.
 
 ## Vify Order Printer

@@ -17,11 +17,11 @@
    "entry_price": "$29",
    "entry_price_terms": "Simple Post · one-off, per release, posted on their own site only",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription. Simple Post is $29 and adds your news to their own website only, with no additional distribution. Visibility Boost is $49, described as structured regional online distribution. PR Network Plus is $89 and expands digital distribution for regional reach. Integrated Media Pro, marked most popular, is $139 and adds digital and traditional media distribution. Integrated Media Pro+, marked best value, is $199 and extends distribution across US and Canadian media networks. Mass Media Visibility is $479 and is the only plan that names PR Newswire, for national and extended digital distribution. Each plan has a one-line description and a 'View Plan Details' link; the comparison page linked from the pricing page returned 'Page Not Found' when we read it. The site also lists an agency discount program and writing services, without prices on the pricing page. The home page says the service has run since 2004 and promises publication within 24 hours.",
+   "price_note": "(price re-verified 2026-12-03 on 24-7pressrelease.com/pricing: all six per-release prices unchanged, $29 to $479) (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription. Simple Post is $29 and adds your news to their own website only, with no additional distribution. Visibility Boost is $49, described as structured regional online distribution. PR Network Plus is $89 and expands digital distribution for regional reach. Integrated Media Pro, marked most popular, is $139 and adds digital and traditional media distribution. Integrated Media Pro+, marked best value, is $199 and extends distribution across US and Canadian media networks. Mass Media Visibility is $479 and is the only plan that names PR Newswire, for national and extended digital distribution. Each plan has a one-line description and a 'View Plan Details' link; the comparison page linked from the pricing page returned 'Page Not Found' on 8 October 2026. On 3 December 2026 it loads and compares the five distribution plans (Simple Post is not in it): guaranteed publication placements of 100+, 200+, 300+, 400+ and 500+ from Visibility Boost up to Mass Media Visibility, 5, 8 or 10 industry categories, 4 images on Visibility Boost and 5 above, 2 keyword anchor links on Visibility Boost and unlimited above, and a 375-word limit on Mass Media Visibility where the other four are unlimited. The site also lists an agency discount program and writing services, without prices on the pricing page. The home page says the service has run since 2004 and promises publication within 24 hours.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-08",
-   "first_observed_at": "2026-10-08"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "ActiveCampaign",
@@ -8051,9 +8051,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/sledge-review/",
    "from_price_usd_mo": 29.99,
    "entry_price": "$29.99",
-   "entry_price_terms": "Pro · Pro $29.99 a month on the Shopify App Store listing, read 26 November…",
+   "entry_price_terms": "Pro · Pro $29.99 a month on the Shopify App Store listing, read 3 December…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial. Scale: $89.99 a month, 200,000 products indexed, 14 day free trial. Accelerate: $199 a month, unlimited products indexed, 14 day free trial. The app also showed Ultimate at $399 a month. Charges are billed every 30 days.",
+   "price_note": "(price re-verified 2026-12-03 on apps.shopify.com/sledge: the free development store plan, Pro $29.99, Scale $89.99 and Accelerate $199 a month unchanged) (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial. Scale: $89.99 a month, 200,000 products indexed, 14 day free trial. Accelerate: $199 a month, unlimited products indexed, 14 day free trial. The app also showed Ultimate at $399 a month. Charges are billed every 30 days. Each paid card also names a monthly cap on sales made through Sledge: Pro covers $8,000 a month, Scale $30,000 and Accelerate $75,000, and each says 'Past cap: same price, tools keep running'. AI conversational search is capped at 2,000 a month on Pro, 7,000 on Scale and 18,500 on Accelerate.",
    "flags": [
     {
      "flag": "free_tier",
@@ -8061,12 +8061,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/sledge",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-26",
-   "first_observed_at": "2026-11-26"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Smartli",
@@ -9379,23 +9379,23 @@
    "domain": "vibe.co",
    "review_url": "https://aibuildermarketplace.com/b2b/vibe-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$50",
-   "entry_price_terms": "Minimum daily ad spend · per usage, no subscription",
+   "entry_price": "$15",
+   "entry_price_terms": "CPM, low end… · per usage, no subscription",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-22 on vibe.co/pricing, USD) No subscription: you pay for the ads you run. CPM $15 to $40 depending on channel and time, minimum spend $50 a day, no contract and no commitment, paid by credit card or wire. The pricing page lists targeting, Vibe Studio, reporting, A/B testing, automatic and manual bidding, and 24/7 support as included. Banner on 22 November 2026: spend $5,000 on streaming TV ads, get $5,000 in bonus ad credits. In our test the budget step filled in $100 a day and a card was asked for before publishing.",
+   "price_note": "(price re-verified 2026-12-03 on vibe.co/pricing, its FAQ and vibe.co/llms.txt, USD) No subscription: you pay for the ads you run. CPM $15 to $35 per thousand impressions, set by the channel, the audience and when the spot runs (it was $15 to $40 on 22 November 2026). The page says there is no platform fee, no seat charge, no annual contract, no term commitment, no minimum campaign length and no insertion order, and takes credit card, wire transfer or invoice. On 22 November the page listed a minimum spend of $50 a day; on 3 December it no longer states a daily minimum, its budget simulator starts at $50, and Vibe's llms.txt says 'no minimums'. Whether the app still enforces a daily floor is not confirmed. Included per the page: targeting, Vibe Studio, reporting, A/B testing, automatic and manual bidding, frequency capping and 24/7 support, plus the Vibe API and MCP server at no extra cost. The 22 November banner (spend $5,000 on streaming TV ads, get $5,000 in bonus ad credits) was gone on 3 December. In our test the budget step filled in $100 a day and a card was asked for before publishing.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Banner on 22 November 2026: spend $5,000 on streaming TV ads, get $5,000 in bonus ad credits.",
+     "evidence": "The 22 November banner (spend $5,000 on streaming TV ads, get $5,000 in bonus ad credits) was gone on 3 December.",
      "evidence_excerpt": null,
      "source_url": "https://www.vibe.co/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-22",
-   "first_observed_at": "2026-11-22"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "VideoUpload",
@@ -9430,28 +9430,28 @@
    "entry_price": "$12",
    "entry_price_terms": "per month billed annually ($144/yr), or $19 month to month",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no card. Starter $12/mo billed annually ($144/yr) or $19 month to month, 15 credits/mo; Pro $23/mo annually ($276/yr) or $39 month to month, 40 credits, auto-publish and scheduling, 2K exports; Business $41/mo annually ($492/yr) or $69 month to month, 100 credits, 4K, three daily slots; Enterprise on quote. One credit is a Reel, a carousel, an editing upload or ten minutes of clip source; an AI Avatar or long-form video is five. Monthly credits do not roll over, annual credits arrive as a yearly pool, and top-up packs expire after 60 days. Refunds cover the unused credit balance within 30 days.",
+   "price_note": "(price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 and 100 credits. A banner now announces a limited-time launch offer of 50% off all plans for life. The 50% is measured against struck prices of $24, $46 and $82, which are higher than the monthly rates the same page gives; against monthly billing the annual saving is 37% on Starter and 41% on Pro and Business, as the plan cards also say) (monthly rates confirmed by VidPal in writing on 2026-10-07) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no card. Starter $12/mo billed annually ($144/yr) or $19 month to month, 15 credits/mo; Pro $23/mo annually ($276/yr) or $39 month to month, 40 credits, auto-publish and scheduling, 2K exports; Business $41/mo annually ($492/yr) or $69 month to month, 100 credits, 4K, three daily slots; Enterprise on quote. One credit is a Reel, a carousel, an editing upload or ten minutes of clip source; an AI Avatar or long-form video is five. Monthly credits do not roll over, annual credits arrive as a yearly pool, and top-up packs expire after 60 days. Refunds cover the unused credit balance within 30 days.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no card.",
-     "evidence_excerpt": "(price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no …",
+     "evidence": "(price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 and 100 credits.",
+     "evidence_excerpt": "(price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 a…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
-     "evidence": "(price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no card.",
-     "evidence_excerpt": "(price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no …",
+     "evidence": "The 50% is measured against struck prices of $24, $46 and $82, which are higher than the monthly rates the same page gives; against monthly billing the annual saving is 37% on Starter and 41% on Pro and Business, as the plan cards also say) (monthly rates confirmed by VidPal in writing on 2026-10-07) (2026) Free: 4 lifetime credits, standard-quality exports, \"Made with Vidpal.ai\" watermark, no card.",
+     "evidence_excerpt": "The 50% is measured against struck prices of $24, $46 and $82, which are higher than the monthly rates the same page gives; against monthly billing the annual saving is 37% on Starter and 41% on Pro …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
-   "first_observed_at": "2026-10-07"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Vify Order Printer",
