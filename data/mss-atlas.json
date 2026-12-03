@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 357 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 358 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 357,
-  "flags": 541,
+  "tools": 358,
+  "flags": 542,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -198,7 +198,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Starter · per month for 100 successful automated fixes, billed in USD…",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 on apps.shopify.com/agentnest; first read 2026-08-19, no amount or allowance changed in between, though the listing now calls the app 'AgentNest - ChatGPT Ad Catalog' and pitches the scan as preparation for ChatGPT Ads) Four tiers, and the split between them is unusual: the diagnosis is free and you pay only for the repairs. Free: unlimited catalogue scans, a catalogue readiness score, product-level issue reports and the full findings view. Starter $19 a month: 100 successful automated fixes a month, one-click fixes for all eligible issues, product-level recommendations. Growth $49 a month: 1,000 fixes a month, revenue-priority catalogue insights, fix history and progress tracking. Scale $99 a month: 5,000 fixes a month, advanced revenue-priority insights and bulk catalogue fixes. All charges are billed in USD and recur every 30 days, and no tier shows a free trial. The billing unit is a 'successful automated fix', and the listing never defines it. Whether one fix is one product, one field on one product, or one alt text on one image is the difference between $19 covering a hundred products and a hundred images. It is also the only variable separating the three paid tiers. Developer Ecommerce Storez, 1255 23rd St NW, Washington DC; the app launched on 6 August 2026 and has no reviews at all.",
+   "price_note": "(re-verified 2026-12-03 on apps.shopify.com/agentnest, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/agentnest; first read 2026-08-19, no amount or allowance changed in between, though the listing now calls the app 'AgentNest - ChatGPT Ad Catalog' and pitches the scan as preparation for ChatGPT Ads) Four tiers, and the split between them is unusual: the diagnosis is free and you pay only for the repairs. Free: unlimited catalogue scans, a catalogue readiness score, product-level issue reports and the full findings view. Starter $19 a month: 100 successful automated fixes a month, one-click fixes for all eligible issues, product-level recommendations. Growth $49 a month: 1,000 fixes a month, revenue-priority catalogue insights, fix history and progress tracking. Scale $99 a month: 5,000 fixes a month, advanced revenue-priority insights and bulk catalogue fixes. All charges are billed in USD and recur every 30 days, and no tier shows a free trial. The billing unit is a 'successful automated fix', and the listing never defines it. Whether one fix is one product, one field on one product, or one alt text on one image is the difference between $19 covering a hundred products and a hundred images. It is also the only variable separating the three paid tiers. Developer Ecommerce Storez, 1255 23rd St NW, Washington DC; the app launched on 6 August 2026 and has no reviews at all. Re-read on 3 December 2026: Free, Starter $19, Growth $49 and Scale $99 with 100, 1,000 and 5,000 successful automated fixes a month are unchanged, every charge is still billed in USD every 30 days, and the listing still shows no reviews and still does not define a successful automated fix.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -206,7 +206,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/agentnest",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -214,12 +214,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/agentnest",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-10-09"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "AI Autocomplete",
@@ -666,15 +666,15 @@
    "entry_price": "$9",
    "entry_price_terms": "Starter · per month, billed every 30 days in USD",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO. Starter $9: 30 posts, 30 images, 3 workflows, brand voices, auto-publish, expert SEO. Pro $29: 100 posts, 100 images, 10 workflows, product references, generation priority. Business $79: 300 posts, 300 images, 30 workflows, support priority. All charges are billed in USD every 30 days. Correction to our own earlier note: on 18 August we wrote that the listing showed no paid tiers, which was our reading failing on a client-side table, not the vendor withholding prices. One conflict remains: the vendor's own FAQ on autowrite.blog, read 9 October 2026, says the Free plan includes 3 blog posts a month, against 10 on the App Store listing.",
+   "price_note": "(re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO. Starter $9: 30 posts, 30 images, 3 workflows, brand voices, auto-publish, expert SEO. Pro $29: 100 posts, 100 images, 10 workflows, product references, generation priority. Business $79: 300 posts, 300 images, 30 workflows, support priority. All charges are billed in USD every 30 days. Correction to our own earlier note: on 18 August we wrote that the listing showed no paid tiers, which was our reading failing on a client-side table, not the vendor withholding prices. One conflict remains: the vendor's own FAQ on autowrite.blog, read 9 October 2026, says the Free plan includes 3 blog posts a month, against 10 on the App Store listing. Re-read on 3 December 2026: the four tiers and their amounts are unchanged, the listing still shows no reviews, and the vendor FAQ at autowrite.blog/faq still says the Free plan includes 3 blog posts a month against 10 on the App Store listing, so that conflict is open.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month.",
-     "evidence_excerpt": "(re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images an…",
+     "evidence": "(re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month.",
+     "evidence_excerpt": "(re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a bro…",
      "source_url": "https://apps.shopify.com/autowrite",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -682,12 +682,12 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/autowrite",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-10-09"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Auware",
@@ -3117,6 +3117,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-10-07",
    "first_observed_at": null
+  },
+  {
+   "name": "Explee",
+   "category": "Sales & CRM",
+   "domain": "explee.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/explee-review/",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "see_details",
+   "price_note": "(read 2026-11-28 on explee.com home page and trial dialog, USD; the site blocked a later automated re-read) Trial: $30 in free credits when you set up billing; a card is asked to verify it, with a temporary $1 hold possible. After the credits run out: $0.04 per email, cancel anytime. No plan table was read.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "(read 2026-11-28 on explee.com home page and trial dialog, USD; the site blocked a later automated re-read) Trial: $30 in free credits when you set up billing; a card is asked to verify it, with a temporary $1 hold possible.",
+     "evidence_excerpt": "(read 2026-11-28 on explee.com home page and trial dialog, USD; the site blocked a later automated re-read) Trial: $30 in free credits when you set up billing; a card is asked to verify it, with a te…",
+     "source_url": "https://explee.com/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-28"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-11-28",
+   "first_observed_at": "2026-11-28"
   },
   {
    "name": "Fast Bundle",
@@ -9358,7 +9382,7 @@
    "entry_price": "$12.49",
    "entry_price_terms": "Starter · per month billed yearly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-08 on vendoo.co/pricing from a US connection, USD, with both the monthly and the yearly toggle) Vendoo sells three self-serve plans for resellers. Starter is $14.99 a month billed monthly or $12.49 a month billed yearly: unlimited items, all marketplaces, sale detection and auto-delisting, listing templates, importing, delist and relist, analytics and the iOS and Android app, with no PhotoRoom background removals. Growth is $29.99 monthly or $24.99 a month yearly and adds AI listing enhancement, bulk actions on up to 240 listings at once and up to 300 PhotoRoom background removals. Pro is $59.99 monthly or $49.99 a month yearly and adds automatic send offers on 6+ marketplaces, marketplace sharing on Poshmark, Depop and Grailed, up to 1,500 background removals and listing videos; the yearly Pro card also lists premium support and live call support. Enterprise, for businesses creating more than 1,000 new listings a month, is priced by sales. The yearly toggle says up to 2 months free. The comparison table lists crossposting to 10+ marketplaces and sale detection and auto-delisting for Poshmark, eBay, Mercari, Depop, Whatnot and Etsy. The FAQ says the 14-day free trial requires a valid payment method and the subscription starts automatically on day 14; once billed, monthly and annual charges are non-refundable, annual plans cannot be changed until the end of the cycle, and state sales tax is added where required. From a Netherlands connection the same URL redirects to vendoo.co/uk/pricing, a different model priced in pounds by new items per month: Free £0 for 5 items, Simple £16.99 a month for 125, Plus £27.99 for 250 and Pro £49.99 for 600, with 6 marketplaces.",
+   "price_note": "(re-verified 2026-12-03 on vendoo.co/pricing from a US connection, both billing toggles, every amount unchanged; earlier reading: read 2026-10-08 on vendoo.co/pricing from a US connection, USD, with both the monthly and the yearly toggle) Vendoo sells three self-serve plans for resellers. Starter is $14.99 a month billed monthly or $12.49 a month billed yearly: unlimited items, all marketplaces, sale detection and auto-delisting, listing templates, importing, delist and relist, analytics and the iOS and Android app, with no PhotoRoom background removals. Growth is $29.99 monthly or $24.99 a month yearly and adds AI listing enhancement, bulk actions on up to 240 listings at once and up to 300 PhotoRoom background removals. Pro is $59.99 monthly or $49.99 a month yearly and adds automatic send offers on 6+ marketplaces, marketplace sharing on Poshmark, Depop and Grailed, up to 1,500 background removals and listing videos; the yearly Pro card also lists premium support and live call support. Enterprise, for businesses creating more than 1,000 new listings a month, is priced by sales. The yearly toggle says up to 2 months free. The comparison table lists crossposting to 10+ marketplaces and sale detection and auto-delisting for Poshmark, eBay, Mercari, Depop, Whatnot and Etsy. The FAQ says the 14-day free trial requires a valid payment method and the subscription starts automatically on day 14; once billed, monthly and annual charges are non-refundable, annual plans cannot be changed until the end of the cycle, and state sales tax is added where required. From a Netherlands connection the same URL redirects to vendoo.co/uk/pricing, a different model priced in pounds by new items per month: Free £0 for 5 items, Simple £16.99 a month for 125, Plus £27.99 for 250 and Pro £49.99 for 600, with 6 marketplaces. Re-read on 3 December 2026: Starter $14.99 monthly or $12.49 a month billed yearly, Growth $29.99 or $24.99 and Pro $59.99 or $49.99 are unchanged, as are the plan contents, the 14-day free trial and the Enterprise tier for over 1,000 new listings a month. The page now also carries a note that Vendoo is tax-deductible and tells you to consult your tax advisor; it is not a pricing change.",
    "flags": [
     {
      "flag": "free_tier",
@@ -9366,12 +9390,12 @@
      "evidence_excerpt": "From a Netherlands connection the same URL redirects to vendoo.co/uk/pricing, a different model priced in pounds by new items per month: Free £0 for 5 items, Simple £16.99 a month for 125, Plus £27.9…",
      "source_url": "https://www.vendoo.co/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-08"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-08",
-   "first_observed_at": "2026-10-08"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Vibe",
@@ -9541,7 +9565,7 @@
    "entry_price": "$95",
    "entry_price_terms": "Budget · Budget $95 a month with 500 voice units",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-15 on voicedrop.ai/pricing and the home page FAQ, US dollars a month) VoiceDrop sells ringless voicemail by usage units. Budget costs $95 a month for 500 units and 1,000 static voicemails, with one voice clone seat and no account manager. Individual costs $495 a month for 6,500 units. Growth costs $995 a month for 15,000 units and includes an account manager. Scale costs $1,995 a month for 40,000 units. Enterprise has custom pricing from 1,000,000 units. One unit spans 150 to 500 characters of your script and a static recording costs 0.5 units. You are charged only for successful deliveries, and unused units roll over for 90 days. Choosing quarterly billing saves 8% and annual billing gives 2 months free. A card is needed for the 7-day free trial, which includes $20 of credits, about 200 messages. Calls that come in to your VoiceDrop numbers cost 2 cents a minute, rounded up to the full minute. We have not paid for a plan.",
+   "price_note": "(read 2026-11-15 on voicedrop.ai/pricing and the home page FAQ, US dollars a month) VoiceDrop sells ringless voicemail by usage units. Budget costs $95 a month for 500 units and 1,000 static voicemails, with one voice clone seat and no account manager. Individual costs $495 a month for 6,500 units. Growth costs $995 a month for 15,000 units and includes an account manager. Scale costs $1,995 a month for 40,000 units. Enterprise has custom pricing from 1,000,000 units. One unit spans 150 to 500 characters of your script and a static recording costs 0.5 units. You are charged only for successful deliveries, and unused units roll over for 90 days. Choosing quarterly billing saves 8% and annual billing gives 2 months free. A card is needed for the 7-day free trial, which includes $20 of credits, about 200 messages. Vendor terms (voicedrop.ai/terms, read 3 Dec 2026, not something we saw ourselves): starting the trial places a temporary authorization on your card for up to one monthly fee of the plan you pick (their example is $495 on Individual), and the trial converts to a paid subscription at the end of the trial or once trial usage passes $20, unless you cancel first. Calls that come in to your VoiceDrop numbers cost 2 cents a minute, rounded up to the full minute. We have not paid for a plan.",
    "flags": [
     {
      "flag": "usage_metered",

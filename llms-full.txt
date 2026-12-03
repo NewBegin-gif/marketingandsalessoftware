@@ -58,7 +58,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/agentnest-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "View and edit store data". What we saw: At the install already on the Free plan, the dialog asked for rights to view and edit store data (products, orders, Shopify admin), while the Free…
 - Verdict: AgentNest, Free: unlimited catalogue scans, a catalogue readiness score, product-level issue reports and the full findings view.
-- Price: (re-verified 2026-10-09 on apps.shopify.com/agentnest; first read 2026-08-19, no amount or allowance changed in between, though the listing now calls the app 'AgentNest - ChatGPT Ad Catalog' and pitches the scan as preparation for ChatGPT Ads) Four tiers, and the split between them is unusual: the diagnosis is free and you pay only for the repairs. Free: unlimited catalogue scans, a catalogue readiness score,…
+- Price: (re-verified 2026-12-03 on apps.shopify.com/agentnest, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/agentnest; first read 2026-08-19, no amount or allowance changed in between, though the listing now calls the app 'AgentNest - ChatGPT Ad Catalog' and pitches the scan as preparation for ChatGPT Ads) Four tiers, and the split between them is unusual: the diagnosis is free and…
 
 ## AI Autocomplete
 - Review: https://marketingandsalessoftware.com/ai-autocomplete-review.html
@@ -154,7 +154,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/autowrite-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Our research lists brand voices as a Starter feature, but on the Free plan Settings accepted a new voice and showed Brand voice saved and 1 voice, Test voice, professional. Whether the voice is used in a…
 - Verdict: AutoWrite, One conflict remains: the vendor's own FAQ on autowrite.blog, read 9 October 2026, says the Free plan includes 3 blog posts a month.
-- Price: (re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO.
+- Price: (re-verified 2026-12-03 on apps.shopify.com/autowrite, every amount unchanged; earlier reading: re-verified 2026-10-09 on apps.shopify.com/autowrite, no amount changed; first read 2026-08-19 in a browser, because the plan table then rendered client-side) Four tiers, metered on posts, images and workflows per month. Free: 10 posts, 10 images, 1 workflow, basic SEO.
 
 ## Auware
 - Review: https://marketingandsalessoftware.com/auware-review.html
@@ -1858,7 +1858,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/vendoo-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Vendoo: Free £0 for 5 items, Simple £16.99 a month for 125, Plus £27.99 for 250 and Pro £49.99 for 600, with 6 marketplaces.
-- Price: (read 2026-10-08 on vendoo.co/pricing from a US connection, USD, with both the monthly and the yearly toggle) Vendoo sells three self-serve plans for resellers. Starter is $14.99 a month billed monthly or $12.49 a month billed yearly: unlimited items, all marketplaces, sale detection and auto-delisting, listing templates, importing, delist and relist, analytics and the iOS and Android app, with no PhotoRoom…
+- Price: (re-verified 2026-12-03 on vendoo.co/pricing from a US connection, both billing toggles, every amount unchanged; earlier reading: read 2026-10-08 on vendoo.co/pricing from a US connection, USD, with both the monthly and the yearly toggle) Vendoo sells three self-serve plans for resellers. Starter is $14.99 a month billed monthly or $12.49 a month billed yearly: unlimited items, all marketplaces, sale detection…
 
 ## Vibe
 - Review: https://marketingandsalessoftware.com/vibe-review.html
