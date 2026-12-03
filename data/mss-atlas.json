@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 358,
-  "flags": 542,
+  "flags": 543,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -32,28 +32,36 @@
    "entry_price": "$15",
    "entry_price_terms": "per month billed annually (1 user)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and again 2026-09-29 in the browser; the figures below are the 'starts at' prices on annual billing, before you pick a contact count) No free plan, trial only. There are four tiers. Starter is from $15/mo with 1 user, limited segmentation and 5 actions per automation. Plus is from $49/mo with 1 user, standard segmentation, unlimited automation actions and landing pages. Pro is from $79/mo with 3 users, advanced segmentation, predictive and conditional content and attribution tracking. Enterprise is from $145/mo with 5 users, premium segmentation, SSO, custom objects and a dedicated account team. Your email send allowance is a multiple of your contact count — 10x on Starter and Plus, 12x on Pro, 15x on Enterprise. The bill then scales with list size, and the ladder only renders after you select a contact count: at 10,000 contacts on 2026-09-29 it read Starter $149, Plus $189, Pro $375 and Enterprise $589 a month on annual billing. A separate Email + WhatsApp plan starts at $112 (Plus), $142 (Pro) and $284 (Enterprise) a month, each with up to 5 WhatsApp lines. CRM pipelines, SMS and extra users remain paid add-ons. Read again on 9 October 2026 with the contact selector, billed annually (the page offers no monthly option). Starter $15 at 1,000, $39 at 2,500, $79 at 5,000, $109 at 7,500, $149 at 10,000, $231 at 15,000, $311 at 20,000, $391 at 25,000 contacts, and 'Only available on plans with 25,000 contacts or less'. Plus $49 at 1,000, $95 at 2,500, $145 at 5,000, $169 at 7,500, $189 at 10,000, $265 at 15,000, $329 at 20,000, $389 at 25,000, $449 at 30,000, $549 at 40,000, $609 at 50,000. Pro $79 at 1,000, $149 at 2,500, $205 at 5,000, $289 at 7,500, $375 at 10,000, $465 at 15,000, $549 at 20,000, $629 at 25,000, $709 at 30,000, $879 at 40,000, $969 at 50,000. Enterprise $145 at 1,000, $255 at 2,500, $375 at 5,000, $479 at 7,500, $589 at 10,000, $689 at 15,000, $785 at 20,000, $879 at 25,000, $949 at 30,000, $1,095 at 40,000, $1,169 at 50,000. Above 50,000 contacts the page shows no price.",
+   "price_note": "(re-verified 2026-12-03 on activecampaign.com/pricing and /pricing/whatsapp, text render at 1,000 contacts, see the note at the end for what changed; earlier reading: re-verified 2026-08-17 and again 2026-09-29 in the browser; the figures below are the 'starts at' prices on annual billing, before you pick a contact count) No free plan, trial only. There are four tiers. Starter is from $15/mo with 1 user, limited segmentation and 5 actions per automation. Plus is from $49/mo with 1 user, standard segmentation, unlimited automation actions and landing pages. Pro is from $79/mo with 3 users, advanced segmentation, predictive and conditional content and attribution tracking. Enterprise is from $145/mo with 5 users, premium segmentation, SSO, custom objects and a dedicated account team. Your email send allowance is a multiple of your contact count — 10x on Starter and Plus, 12x on Pro, 15x on Enterprise. The bill then scales with list size, and the ladder only renders after you select a contact count: at 10,000 contacts on 2026-09-29 it read Starter $149, Plus $189, Pro $375 and Enterprise $589 a month on annual billing. On 29 September 2026 a separate Email + WhatsApp plan started at $112 (Plus), $142 (Pro) and $284 (Enterprise) a month, each with up to 5 WhatsApp lines; that is historical. On 3 December 2026 WhatsApp had its own pricing page with three tiers, Core (up to 2 lines, 3 users), Advanced (up to 5 lines, 5 users) and Premium (up to 5 lines, 8 users), whose amounts did not render in our text reading, so the current WhatsApp prices are not confirmed. CRM pipelines, SMS and extra users remain paid add-ons. Read again on 9 October 2026 with the contact selector, billed annually (the page offers no monthly option). Starter $15 at 1,000, $39 at 2,500, $79 at 5,000, $109 at 7,500, $149 at 10,000, $231 at 15,000, $311 at 20,000, $391 at 25,000 contacts, and 'Only available on plans with 25,000 contacts or less'. Plus $49 at 1,000, $95 at 2,500, $145 at 5,000, $169 at 7,500, $189 at 10,000, $265 at 15,000, $329 at 20,000, $389 at 25,000, $449 at 30,000, $549 at 40,000, $609 at 50,000. Pro $79 at 1,000, $149 at 2,500, $205 at 5,000, $289 at 7,500, $375 at 10,000, $465 at 15,000, $549 at 20,000, $629 at 25,000, $709 at 30,000, $879 at 40,000, $969 at 50,000. Enterprise $145 at 1,000, $255 at 2,500, $375 at 5,000, $479 at 7,500, $589 at 10,000, $689 at 15,000, $785 at 20,000, $879 at 25,000, $949 at 30,000, $1,095 at 40,000, $1,169 at 50,000. Above 50,000 contacts the page shows no price. Re-read on 3 December 2026 at 1,000 contacts, billed yearly: Starter $15, Plus $49, Pro $79 and Enterprise $145 a month, with 1, 1, 3 and 5 users and email sends of 10x, 10x, 12x and 15x the contact limit, are unchanged, and Starter still has 5 actions per automation. The ladder above 1,000 contacts did not load in our text reading and was not re-read. New on the page: every plan includes Active Intelligence credits, 10 on Starter, 50 on Plus and 500 on Pro and Enterprise, and more can be added at checkout or in the account; the page shows no price for extra credits.",
    "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "New on the page: every plan includes Active Intelligence credits, 10 on Starter, 50 on Plus and 500 on Pro and Enterprise, and more can be added at checkout or in the account; the page shows no price for extra credits.",
+     "evidence_excerpt": "New on the page: every plan includes Active Intelligence credits, 10 on Starter, 50 on Plus and 500 on Pro and Enterprise, and more can be added at checkout or in the account; the page shows no price…",
+     "source_url": "https://www.activecampaign.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    },
     {
      "flag": "addons_extra",
      "evidence": "CRM pipelines, SMS and extra users remain paid add-ons.",
      "evidence_excerpt": null,
      "source_url": "https://www.activecampaign.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(re-verified 2026-08-17 and again 2026-09-29 in the browser; the figures below are the 'starts at' prices on annual billing, before you pick a contact count) No free plan, trial only.",
-     "evidence_excerpt": null,
+     "evidence": "(re-verified 2026-12-03 on activecampaign.com/pricing and /pricing/whatsapp, text render at 1,000 contacts, see the note at the end for what changed; earlier reading: re-verified 2026-08-17 and again 2026-09-29 in the browser; the figures below are the 'starts at' prices on annual billing, before you pick a contact count) No free plan, trial only.",
+     "evidence_excerpt": "(re-verified 2026-12-03 on activecampaign.com/pricing and /pricing/whatsapp, text render at 1,000 contacts, see the note at the end for what changed; earlier reading: re-verified 2026-08-17 and again…",
      "source_url": "https://www.activecampaign.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-08-17"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "AdCreative.ai",
@@ -436,20 +444,20 @@
    "entry_price": "$5",
    "entry_price_terms": "per month (100 credits/mo)",
    "pricing_status": "public",
-   "price_note": "(re-verified 10 Oct 2026; figures unchanged since 26 Aug 2026) Credit-metered — one credit = one image. Free trial: 25 credits, no credit card required. Monthly: Bronze $5/mo (100 credits/mo, 5¢ per image), Silver $19/mo (500), Gold $59/mo (2,000), Titanium $119/mo (5,000), Platinum $229/mo (10,000). Annual buys the same yearly credit volume at a discount the page labels 17-31% off: $49/yr (1,200 credits), $189/yr (6,000), $489/yr (24,000), $1,179/yr (60,000), $2,199/yr (120,000). One-time credit packs are 50 credits for $3 with no subscription; beyond 120,000 credits a year is custom enterprise pricing. Unused plan credits roll over when the plan renews on its normal cycle, and banked rollover credits and one-time packs stay in the account — but the FAQ states that changing plans, up or down, forfeits the current period’s unused plan credits. You can cancel anytime and keep what is unused, and every feature ships on every plan. Two multipliers change the real per-image cost: advanced formats (AVIF, HEIC, HEIF, JP2, SVG, TIFF) bill 2 credits and are paid-plans-only, and each additional translation language costs 1 more credit per image.",
+   "price_note": "(re-verified 2026-12-03 on alttext.ai/pricing, every amount unchanged; earlier reading: re-verified 10 Oct 2026; figures unchanged since 26 Aug 2026) Credit-metered — one credit = one image. Free trial: 25 credits, no credit card required. Monthly: Bronze $5/mo (100 credits/mo, 5¢ per image), Silver $19/mo (500), Gold $59/mo (2,000), Titanium $119/mo (5,000), Platinum $229/mo (10,000). Annual buys the same yearly credit volume at a discount the page labels 17-31% off: $49/yr (1,200 credits), $189/yr (6,000), $489/yr (24,000), $1,179/yr (60,000), $2,199/yr (120,000). One-time credit packs are 50 credits for $3 with no subscription; beyond 120,000 credits a year is custom enterprise pricing. Unused plan credits roll over when the plan renews on its normal cycle, and banked rollover credits and one-time packs stay in the account — but the FAQ states that changing plans, up or down, forfeits the current period’s unused plan credits. You can cancel anytime and keep what is unused, and every feature ships on every plan. Two multipliers change the real per-image cost: advanced formats (AVIF, HEIC, HEIF, JP2, SVG, TIFF) bill 2 credits and are paid-plans-only, and each additional translation language costs 1 more credit per image. Re-read on 3 December 2026: all five monthly and yearly tiers, the 25 free trial credits without a card, the 50-credit pack for $3, the 2-credit advanced formats and the 1 credit per extra translation language are unchanged. The yearly toggle labels the savings per tier as 19%, 17%, 31%, 17% and 20%, and the FAQ still says a plan change forfeits the current period's unused plan credits.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 10 Oct 2026; figures unchanged since 26 Aug 2026) Credit-metered — one credit = one image.",
+     "evidence": "(re-verified 2026-12-03 on alttext.ai/pricing, every amount unchanged; earlier reading: re-verified 10 Oct 2026; figures unchanged since 26 Aug 2026) Credit-metered — one credit = one image.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
-   "first_observed_at": null
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Amplemarket",
@@ -3517,7 +3525,7 @@
    "entry_price": "€13.12",
    "entry_price_terms": "per month billed annually (€16 monthly), quoted at 1,000 contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-02 on their own pricing page, in euros, quoted at 1,000 contacts) Starter €16/mo or €13.12/mo billed annually: 1 automation workflow, up to 3 users. Marketer €54/mo or €44.28 annual: unlimited workflows, ecommerce tools, advanced segmentation, abandoned-cart recovery. Creator €62/mo or €50.84 annual: website builder, course creator up to 500 students, webinars. Enterprise is quote-only and adds SMS, a dedicated IP and sending domain, SSO and unlimited users. Annual billing saves a stated 18%, and prices step up at 1k, 2.5k, 5k, 10k, 25k, 50k and 100k contacts. What changed since our August 2026 reading is the free tier: the pricing page no longer sells one. It opens with a 14-day trial that needs no card, and nine fresh loads on 14 September 2026 each showed the same four plan cards with no free option among them. Free accounts have not been withdrawn altogether — the FAQ on that same page still describes a Free account that keeps working once the trial lapses, with limits on webinars, messages, landing pages, marketing automation and chats — but it is no longer a tier you can pick from the grid, so treat it as what the trial decays into rather than as a plan. One currency warning survives unchanged: that same FAQ quotes the entry plan at $19 a month for 1,000 subscribers while the plan grid served us euros, so check which currency your own checkout uses before you budget. Charities and NGOs are offered 50% off every monthly plan. Re-read on 2 October 2026: every amount above unchanged and still no Free card in the grid; the help article the FAQ links to describes the Free account as capped at 500 contacts, 2,500 messages a month and 1,000 unique visits across all landing pages, after which those pages go offline. Read again on 9 October 2026 with the list-size selector, in euros, monthly / billed yearly per month: Starter €16 / €13.12 at 1,000, €27 / €22.14 at 2,500, €48 / €39.36 at 5,000, €69 / €56.58 at 10,000, €149 / €122.18 at 25,000, €259 / €212.38 at 50,000, €469 / €384.58 at 100,000; Marketer €54 / €44.28 at 1,000, €69 / €56.58 at 2,500, €82 / €67.24 at 5,000, €99 / €81.18 at 10,000, €189 / €154.98 at 25,000, €319 / €261.58 at 50,000, €519 / €425.58 at 100,000; Creator €62 / €50.84 at 1,000, €79 / €64.78 at 2,500, €94 / €77.08 at 5,000, €114 / €93.48 at 10,000, €219 / €179.58 at 25,000, €369 / €302.58 at 50,000, €599 / €491.18 at 100,000. The selector ends at '100,000+', which showed the 100,000 prices.",
+   "price_note": "(re-verified 2026-12-03 on getresponse.com/pricing at 1,000 contacts, in euros, every amount unchanged; earlier reading: re-verified 2026-10-02 on their own pricing page, in euros, quoted at 1,000 contacts) Starter €16/mo or €13.12/mo billed annually: 1 automation workflow, up to 3 users. Marketer €54/mo or €44.28 annual: unlimited workflows, ecommerce tools, advanced segmentation, abandoned-cart recovery. Creator €62/mo or €50.84 annual: website builder, course creator up to 500 students, webinars. Enterprise is quote-only and adds SMS, a dedicated IP and sending domain, SSO and unlimited users. Annual billing saves a stated 18%, and prices step up at 1k, 2.5k, 5k, 10k, 25k, 50k and 100k contacts. What changed since our August 2026 reading is the free tier: the pricing page no longer sells one. It opens with a 14-day trial that needs no card, and nine fresh loads on 14 September 2026 each showed the same four plan cards with no free option among them. Free accounts have not been withdrawn altogether — the FAQ on that same page still describes a Free account that keeps working once the trial lapses, with limits on webinars, messages, landing pages, marketing automation and chats — but it is no longer a tier you can pick from the grid, so treat it as what the trial decays into rather than as a plan. One currency warning survives unchanged: that same FAQ quotes the entry plan at $19 a month for 1,000 subscribers while the plan grid served us euros, so check which currency your own checkout uses before you budget. Charities and NGOs are offered 50% off every monthly plan. Re-read on 2 October 2026: every amount above unchanged and still no Free card in the grid; the help article the FAQ links to describes the Free account as capped at 500 contacts, 2,500 messages a month and 1,000 unique visits across all landing pages, after which those pages go offline. Read again on 9 October 2026 with the list-size selector, in euros, monthly / billed yearly per month: Starter €16 / €13.12 at 1,000, €27 / €22.14 at 2,500, €48 / €39.36 at 5,000, €69 / €56.58 at 10,000, €149 / €122.18 at 25,000, €259 / €212.38 at 50,000, €469 / €384.58 at 100,000; Marketer €54 / €44.28 at 1,000, €69 / €56.58 at 2,500, €82 / €67.24 at 5,000, €99 / €81.18 at 10,000, €189 / €154.98 at 25,000, €319 / €261.58 at 50,000, €519 / €425.58 at 100,000; Creator €62 / €50.84 at 1,000, €79 / €64.78 at 2,500, €94 / €77.08 at 5,000, €114 / €93.48 at 10,000, €219 / €179.58 at 25,000, €369 / €302.58 at 50,000, €599 / €491.18 at 100,000. The selector ends at '100,000+', which showed the 100,000 prices. Re-read on 3 December 2026 at 1,000 contacts: the monthly prices of €16, €54 and €62 are unchanged, and the page gives €13.12, €44.28 and €50.84 as the lowest yearly price of the last 30 days, which matches our earlier reading. On that date a Black Friday banner (\"Save up to 40%\", \"Offer ends Dec 3\") cut the yearly prices to €11.15, €37.64 and €43.21 a month; it was a one-day-left offer, so do not budget on it. The FAQ still describes the 14-day trial, the 18% discount for 12-month prepay and the $19 entry price for 1,000 subscribers. The list-size ladder above 1,000 contacts did not load in our text reading and was not re-read.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -3525,12 +3533,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-10-02"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "GrapeLeads",
