@@ -10,7 +10,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/24-7pressrelease-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: 24-7PressRelease: Six plans, each paid per press release rather than by subscription. Every release is paid separately, from $29 to $479.
-- Price: (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription. Simple Post is $29 and adds your news to their own website only, with no additional distribution.
+- Price: (price re-verified 2026-12-03 on 24-7pressrelease.com/pricing: all six per-release prices unchanged, $29 to $479) (read 2026-10-08 on 24-7pressrelease.com/pricing, USD, prices per release) Six plans, each paid per press release rather than by subscription. Simple Post is $29 and adds your news to their own website only, with no additional distribution.
 
 ## ActiveCampaign
 - Review: https://marketingandsalessoftware.com/activecampaign-review.html
@@ -1588,7 +1588,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/sledge-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Sledge, Pro: $29.99 a month, 10,000 products indexed, 14 day free trial. We tested only the free development store setup.
-- Price: (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial.
+- Price: (price re-verified 2026-12-03 on apps.shopify.com/sledge: the free development store plan, Pro $29.99, Scale $89.99 and Accelerate $199 a month unchanged) (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial.
 
 ## Smarty Discounts
 - Review: https://marketingandsalessoftware.com/smarty-discounts-review.html
@@ -1857,8 +1857,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Vibe
 - Review: https://marketingandsalessoftware.com/vibe-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Vibe, Banner on 22 November 2026: spend $5,000 on streaming TV ads, get $5,000 in bonus ad credits. Vibe sells ad spend, so cost depends on delivery.
-- Price: (read 2026-11-22 on vibe.co/pricing, USD) No subscription: you pay for the ads you run. CPM $15 to $40 depending on channel and time, minimum spend $50 a day, no contract and no commitment, paid by credit card or wire.
+- Verdict: Vibe: CPM $15 to $35 per thousand impressions, set by the channel, the audience and when the spot runs (it was $15 to $40 on 22 November 2026).
+- Price: (price re-verified 2026-12-03 on vibe.co/pricing, its FAQ and vibe.co/llms.txt, USD) No subscription: you pay for the ads you run. CPM $15 to $35 per thousand impressions, set by the channel, the audience and when the spot runs (it was $15 to $40 on 22 November 2026).
 
 ## VideoUpload
 - Review: https://marketingandsalessoftware.com/videoupload-review.html
@@ -1870,7 +1870,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/vidpal-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: In this one run the video was still pending after more than 12 minutes and after 2 retries, and still at 14:47, 21 minutes after the start; the retries were answered with Voice or render is in progress.…
 - Verdict: VidPal: Starter $12/mo billed annually ($144/yr) or $19 month to month, 15 credits/mo. Credits don't carry over month to month.
-- Price: (price re-verified 2026-10-07 against the vendor's own pricing page and confirmed by VidPal in writing) (2026) Free: 4 lifetime credits, standard-quality exports, "Made with Vidpal.ai" watermark, no card. Starter $12/mo billed annually ($144/yr) or $19 month to month, 15 credits/mo; Pro $23/mo annually ($276/yr) or $39 month to month, 40 credits, auto-publish and scheduling, 2K exports; Business $41/mo annually…
+- Price: (price re-verified 2026-12-03 on vidpal.ai/pricing: annual $12, $23 and $41 a month ($144, $276 and $492 a year) and, in the FAQ, $19, $39 and $69 month to month, unchanged, with 4 lifetime, 15, 40 and 100 credits. A banner now announces a limited-time launch offer of 50% off all plans for life.
 
 ## Vify Order Printer
 - Review: https://marketingandsalessoftware.com/vify-order-printer-review.html
