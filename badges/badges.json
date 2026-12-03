@@ -1316,6 +1316,39 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/hubspot-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/hubspot.svg\" width=\"340\" height=\"115\" alt=\"HubSpot hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 15; 6 confirmed · 2 contradicted · 2 not comparable · 5 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "icontact",
+  "name": "iContact",
+  "review_url": "https://marketingandsalessoftware.com/icontact-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/icontact.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#icontact",
+  "tested_on": "2026-11-13",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 4",
+   "3 confirmed · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "iContact hands-on test by Marketing & Sales Software, 13 Nov 2026: Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/icontact-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/icontact.svg\" width=\"340\" height=\"115\" alt=\"iContact hands-on test by Marketing &amp; Sales Software, 13 Nov 2026: Vendor claims checked 4; 3 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "imgify",
+  "name": "Imgify",
+  "review_url": "https://marketingandsalessoftware.com/imgify-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/imgify.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#imgify",
+  "tested_on": "2026-11-17",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 4",
+   "2 confirmed · 1 contradicted · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Imgify sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/imgify-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/imgify.svg\" width=\"340\" height=\"132\" alt=\"Imgify sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 2 confirmed · 1 contradicted · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "inboxally",
   "name": "InboxAlly",
   "review_url": "https://marketingandsalessoftware.com/inboxally-review.html",
@@ -2576,6 +2609,22 @@
   ],
   "alt": "Sellfy hands-on test by Marketing & Sales Software, 18 Nov 2026: Vendor claims checked 14; 8 confirmed · 1 not comparable · 5 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/sellfy-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/sellfy.svg\" width=\"340\" height=\"115\" alt=\"Sellfy hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 14; 8 confirmed · 1 not comparable · 5 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "semrush",
+  "name": "Semrush",
+  "review_url": "https://marketingandsalessoftware.com/semrush-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/semrush.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#semrush",
+  "tested_on": "2026-12-02",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Semrush hands-on test by Marketing & Sales Software, 2 Dec 2026: Vendor claims checked 1; 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/semrush-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/semrush.svg\" width=\"340\" height=\"115\" alt=\"Semrush hands-on test by Marketing &amp; Sales Software, 2 Dec 2026: Vendor claims checked 1; 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "sender",
