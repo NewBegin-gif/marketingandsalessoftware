@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 355 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 357 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 355,
-  "flags": 537,
+  "tools": 357,
+  "flags": 541,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -4948,6 +4948,30 @@
    "first_observed_at": "2026-11-18"
   },
   {
+   "name": "Mangools",
+   "category": "SEO & Marketing",
+   "domain": "mangools.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/mangools-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "€37.70",
+   "entry_price_terms": "Basic · Basic EUR 37.70 a month billed yearly…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-02 on mangools.com/plans-and-pricing, both billing views, EUR per month) Free: EUR 0, 5 keyword, 5 SERP and 5 site lookups per 24 hours, no card. Basic: EUR 37.70 a month billed yearly (EUR 452.40 a year), EUR 61 billed monthly; 100 keyword lookups per 24 hours, 200 tracked keywords, weekly rank updates, 100k backlinks a month, no extra seats. Premium: EUR 52.70 a month billed yearly (EUR 632.40 a year), EUR 81 billed monthly; 500 lookups per 24 hours, 700 tracked keywords, 3 extra seats. Agency: EUR 97.70 a month billed yearly (EUR 1,172.40 a year), EUR 141 billed monthly; 1.2k lookups per 24 hours, 1.5k tracked keywords, daily rank updates, 5 extra seats. 48-hour money-back guarantee, not for 2 consecutive subscriptions.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-02 on mangools.com/plans-and-pricing, both billing views, EUR per month) Free: EUR 0, 5 keyword, 5 SERP and 5 site lookups per 24 hours, no card.",
+     "evidence_excerpt": null,
+     "source_url": "https://mangools.com/plans-and-pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-02"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-02",
+   "first_observed_at": "2026-12-02"
+  },
+  {
    "name": "ManyChat",
    "category": "Growth & Revenue",
    "domain": "manychat.com",
@@ -7518,6 +7542,46 @@
    "researched": "2026-07",
    "price_verified_at": "2026-12-01",
    "first_observed_at": "2026-09-07"
+  },
+  {
+   "name": "Semrush",
+   "category": "SEO & Marketing",
+   "domain": "semrush.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/semrush-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "€112.52",
+   "entry_price_terms": "SEO · SEO EUR 112.52 a month billed yearly on semrush.com/pricing, read…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-03 on semrush.com/pricing, both billing views, EUR per month) Free: $0, no card, 1 demo project, 10 reports per day. SEO: EUR 112.52 a month billed yearly, EUR 134 billed monthly; 5 websites, 500 keywords tracked daily. Starter: EUR 158.40 billed yearly, EUR 190 monthly; adds MCP access and AI visibility with 50 prompts a day. Pro+: EUR 238 billed yearly, EUR 286 monthly; 15 websites, 1,500 keywords. Advanced: EUR 436.99 billed yearly, EUR 526 monthly; 40 websites, 5,000 keywords, API data integration. Add-ons: Additional Users from EUR 43 a month, Base Report EUR 9.59, Pro Report EUR 19.18. Enterprise on request.",
+   "flags": [
+    {
+     "flag": "per_seat",
+     "evidence": "Add-ons: Additional Users from EUR 43 a month, Base Report EUR 9.59, Pro Report EUR 19.18.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.semrush.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "Add-ons: Additional Users from EUR 43 a month, Base Report EUR 9.59, Pro Report EUR 19.18.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.semrush.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-03 on semrush.com/pricing, both billing views, EUR per month) Free: $0, no card, 1 demo project, 10 reports per day.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.semrush.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-03"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Sender",
