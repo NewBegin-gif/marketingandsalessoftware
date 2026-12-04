@@ -1912,6 +1912,23 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/moosend-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/moosend.svg\" width=\"340\" height=\"115\" alt=\"Moosend hands-on test by Marketing &amp; Sales Software, 29 Oct 2026: Vendor claims checked 3; 3 confirmed; Data export: file opened, re-import tested\"></a>"
  },
  {
+  "slug": "mx-ai",
+  "name": "MX AI",
+  "review_url": "https://marketingandsalessoftware.com/mx-ai-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/mx-ai.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#mx-ai",
+  "tested_on": "2026-11-17",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 3",
+   "1 confirmed · 2 contradicted",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "MX AI sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 confirmed · 2 contradicted; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/mx-ai-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/mx-ai.svg\" width=\"340\" height=\"132\" alt=\"MX AI sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 1 confirmed · 2 contradicted; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "my-stories",
   "name": "My Stories",
   "review_url": "https://marketingandsalessoftware.com/my-stories-review.html",
