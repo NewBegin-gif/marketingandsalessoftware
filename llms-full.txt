@@ -1246,7 +1246,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/poptin-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The free plan needs no card and gives you 1,000 visitors a month on one domain, with Poptin branding.
 - Verdict: Poptin: Free is $0 forever with 1,000 unique visitors a month, one domain and unlimited poptins. Poptin sells two products behind one toggle.
-- Price: (re-verified 10 October 2026 in a live browser on poptin.com/pricing, in both product modes; first read 18 September 2026, with the in-app billing page at app.popt.in checked alongside it) The page opens with a question — “What are you looking for?” — and the answer changes the whole ladder. Pick Poptins, the popup product, and the ladder is priced by visitors.
+- Price: (re-verified 2026-12-04 on poptin.com/pricing, served HTML, every amount we could read unchanged; earlier reading: re-verified 10 October 2026 in a live browser on poptin.com/pricing, in both product modes; first read 18 September 2026, with the in-app billing page at app.popt.in checked alongside it) The page opens with a question — “What are you looking for?” — and the answer changes the whole ladder. Pick…
 
 ## Positive User
 - Review: https://marketingandsalessoftware.com/positive-user-review.html

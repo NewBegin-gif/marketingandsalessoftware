@@ -276,7 +276,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-15"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
@@ -284,11 +284,11 @@
      "evidence_excerpt": "Team plans are for teams contacting 1,000+ people a month: priced on volume with 'up to 40% lower price per contact', no amount published, billed monthly from the day you sign up on a quarterly or an…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-15"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-15",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-10-15"
   },
   {
@@ -1771,7 +1771,7 @@
      "evidence_excerpt": "Basic is €0: 10 videos per user, 300 minutes of recording in total rather than per month, calendar and conference-call sync, basic AI summary, the Chrome recorder extension, a collaborative workspace…",
      "source_url": "https://www.claap.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "usage_metered",
@@ -1779,7 +1779,7 @@
      "evidence_excerpt": "Pro is €24 or $32 per license a month billed yearly, €30 or $40 monthly: unlimited recordings, 1,000 minutes a month, 500 AI credits per license pooled across the workspace, advanced AI summaries, me…",
      "source_url": "https://www.claap.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "addons_extra",
@@ -1787,7 +1787,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.claap.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
@@ -1795,7 +1795,7 @@
      "evidence_excerpt": "Everything Claap actually markets itself on: CRM auto-complete, AI coaching, deal insights, asking Claap AI a question across all your meetings: starts at Business, €48 per license a month on annual …",
      "source_url": "https://www.claap.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -1803,11 +1803,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.claap.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-17",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-10-17"
   },
   {
@@ -2273,7 +2273,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.doba.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-22"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
@@ -2281,11 +2281,11 @@
      "evidence_excerpt": "Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month); Enterprise is sold monthly or …",
      "source_url": "https://www.doba.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-22"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-22",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-10-22"
   },
   {
@@ -6222,7 +6222,7 @@
    "entry_price": "$20",
    "entry_price_terms": "per month billed annually ($25 monthly), 10,000 visitors",
    "pricing_status": "public",
-   "price_note": "(re-verified 10 October 2026 in a live browser on poptin.com/pricing, in both product modes; first read 18 September 2026, with the in-app billing page at app.popt.in checked alongside it) The page opens with a question — “What are you looking for?” — and the answer changes the whole ladder.\n\nPick Poptins, the popup product, and the ladder is priced by visitors. Free is $0 forever with 1,000 unique visitors a month, one domain and unlimited poptins. Basic is $20 a month billed annually ($240 a year) or $25 billed monthly, for 10,000 visitors and one domain. Pro, marked Most Popular, is $47 annually ($564) or $59 monthly, for 50,000 visitors and four domains. Agency is $95 annually ($1,140) or $119 monthly, starting at 150,000 visitors with a dropdown that climbs through 300,000, 500,000, 750,000, one million and two million, plus unlimited domains and premium support. The stated 20% annual saving checks out at all three paid rungs ($60, $144 and $288 a year).\n\nPick Emails & Poptins, the combined product, and the ladder is priced by the size of your email list. Free is $0 for 250 active contacts, 500 emails and 1,000 visitors. Growth, the tier the page marks RECOMMENDED, follows a contact selector with eighteen bands: $19 a month for 500 active contacts (with 5,000 visitors a month), $35 for 1,500, $95 for 7,500 (with 75,000 visitors), $269 for 25,000 and $1,279 for 200,000 (with two million visitors). Every Growth band includes unlimited emails, segments, campaigns and automations, unlimited domains and poptins, no Poptin branding, account and user management, the Poptin API and premium support. Enterprise is quote-only in both modes.\n\nA correction: our first reading on 18 September recorded no amount on the Growth card. That was wrong. The figure renders on the live page, as Poptin pointed out to us, and this section now carries the amounts as read on 10 October 2026.\n\nThe meter is unique monthly visitors, and their FAQ defines it: anyone who loads a page carrying the snippet in the last 30 days, counted once however many sessions or pages they open — unless they clear cookies or switch device or browser, in which case they count again.",
+   "price_note": "(re-verified 2026-12-04 on poptin.com/pricing, served HTML, every amount we could read unchanged; earlier reading: re-verified 10 October 2026 in a live browser on poptin.com/pricing, in both product modes; first read 18 September 2026, with the in-app billing page at app.popt.in checked alongside it) The page opens with a question — “What are you looking for?” — and the answer changes the whole ladder.\n\nPick Poptins, the popup product, and the ladder is priced by visitors. Free is $0 forever with 1,000 unique visitors a month, one domain and unlimited poptins. Basic is $20 a month billed annually ($240 a year) or $25 billed monthly, for 10,000 visitors and one domain. Pro, marked Most Popular, is $47 annually ($564) or $59 monthly, for 50,000 visitors and four domains. Agency is $95 annually ($1,140) or $119 monthly, starting at 150,000 visitors with a dropdown that climbs through 300,000, 500,000, 750,000, one million and two million, plus unlimited domains and premium support. The stated 20% annual saving checks out at all three paid rungs ($60, $144 and $288 a year).\n\nPick Emails & Poptins, the combined product, and the ladder is priced by the size of your email list. Free is $0 for 250 active contacts, 500 emails and 1,000 visitors. Growth, the tier the page marks RECOMMENDED, follows a contact selector with eighteen bands: $19 a month for 500 active contacts (with 5,000 visitors a month), $35 for 1,500, $95 for 7,500 (with 75,000 visitors), $269 for 25,000 and $1,279 for 200,000 (with two million visitors). Every Growth band includes unlimited emails, segments, campaigns and automations, unlimited domains and poptins, no Poptin branding, account and user management, the Poptin API and premium support. Enterprise is quote-only in both modes.\n\nA correction: our first reading on 18 September recorded no amount on the Growth card. That was wrong. The figure renders on the live page, as Poptin pointed out to us, and this section now carries the amounts as read on 10 October 2026.\n\nThe meter is unique monthly visitors, and their FAQ defines it: anyone who loads a page carrying the snippet in the last 30 days, counted once however many sessions or pages they open — unless they clear cookies or switch device or browser, in which case they count again. Re-read on 4 December 2026 from the served page (no browser): the Poptins ladder is unchanged, Basic $240, Pro $564 and Agency $1,140 billed annually, or $25, $59 and $119 a month billed monthly, with 10,000 visitors and one domain on Basic and a stated 20% annual saving ($60, $144 and $288). The Emails & Poptins Growth bands are drawn by a selector that does not render in the served HTML, so they were not re-read on that date. The plan list now also names \"Poptin API & MCP\" among the features.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6230,7 +6230,7 @@
      "evidence_excerpt": "The meter is unique monthly visitors, and their FAQ defines it: anyone who loads a page carrying the snippet in the last 30 days, counted once however many sessions or pages they open — unless they c…",
      "source_url": "https://www.poptin.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "free_tier",
@@ -6238,12 +6238,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.poptin.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
-   "first_observed_at": null
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Positive User",
@@ -8353,7 +8353,7 @@
    "entry_price": "$23",
    "entry_price_terms": "per month at the 200-order volume step (the free plan shows no reviews)",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store. The page now shows two product cards, Repeat and Reviews. Reviews is $23 a month at 200 orders, $99 at 1,000, $199 at 5,000, $399 at 20,000, $599 at 50,000 and $799 on Unlimited. Repeat shows no price at 200 or 1,000 orders and costs $299 at 5,000, $499 at 20,000, $999 at 50,000 and $1,999 on Unlimited. On 12 September 2026 the 5,000 step listed Repeat at $499 and Loyalty at $299 with a Multi-Product Bundle at $798, and every step from 20,000 up read \"Custom plan — Talk to Sales\". On 16 November there is no Loyalty card and no bundle card, while the FAQ on the same page still says plans start at $199 a month for a single product and $798 a month for multi-product access, and that all plans include unlimited orders. A pop-up offers 50% off a Stamped plan until the end of 2026, for new customers only and only after a call with the sales team. Plans include up to two domains, each additional store gets its first month free, and additional domains are $100/month each. Stamped's terms say fees exclude taxes. The page says nothing about overage charges. The Shopify listing, read 17 November 2026, shows four Reviews steps only: $23 for up to 200 orders a month, $99 for 1,000, $199 for 5,000 and $399 for 20,000. In our own test on 17 November 2026, a new install of the app started on a free plan, “Reviews (Lite)” at $0, with a banner saying “Upgrade your plan to process platform data and display reviews on site”: no products synced and no reviews could be shown. The app's plan screen sells Reviews from $23 up to $799 on Unlimited, and Loyalty on its own tab at $299 a month for up to 5,000 orders, $499 for 20,000, $699 for 50,000 and $899 on Unlimited. Shopify's approval screen for the $23 plan added an app spending limit of up to $56 per 30 days for charges based on use, and asked for a payment method; the plan screen says “Contact us to cancel”.",
+   "price_note": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store. The page now shows two product cards, Repeat and Reviews. Reviews is $23 a month at 200 orders, $99 at 1,000, $199 at 5,000, $399 at 20,000, $599 at 50,000 and $799 on Unlimited. Repeat shows no price at 200 or 1,000 orders and costs $299 at 5,000, $499 at 20,000, $999 at 50,000 and $1,999 on Unlimited. On 12 September 2026 the 5,000 step listed Repeat at $499 and Loyalty at $299 with a Multi-Product Bundle at $798, and every step from 20,000 up read \"Custom plan — Talk to Sales\". On 16 November there is no Loyalty card and no bundle card, while the FAQ on the same page still says plans start at $199 a month for a single product and $798 a month for multi-product access, and that all plans include unlimited orders. A pop-up offers 50% off a Stamped plan until the end of 2026, for new customers only and only after a call with the sales team. Plans include up to two domains, each additional store gets its first month free, and additional domains are $100/month each. Stamped's terms say fees exclude taxes. The page says nothing about overage charges. The Shopify listing, read 17 November 2026, shows four Reviews steps only: $23 for up to 200 orders a month, $99 for 1,000, $199 for 5,000 and $399 for 20,000. In our own test on 17 November 2026, a new install of the app started on a free plan, “Reviews (Lite)” at $0, with a banner saying “Upgrade your plan to process platform data and display reviews on site”: no products synced and no reviews could be shown. The app's plan screen sells Reviews from $23 up to $799 on Unlimited, and Loyalty on its own tab at $299 a month for up to 5,000 orders, $499 for 20,000, $699 for 50,000 and $899 on Unlimited. Shopify's approval screen for the $23 plan added an app spending limit of up to $56 per 30 days for charges based on use, and asked for a payment method; the plan screen says “Contact us to cancel”.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -8361,28 +8361,28 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "addons_extra",
-     "evidence": "(read 2026-11-17 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store.",
-     "evidence_excerpt": "(read 2026-11-17 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order …",
+     "evidence": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store.",
+     "evidence_excerpt": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each ord…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-17 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store.",
-     "evidence_excerpt": "(read 2026-11-17 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order …",
+     "evidence": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and the free plan a new install starts on does not show reviews on your store.",
+     "evidence_excerpt": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each ord…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
-   "first_observed_at": "2026-11-17"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Stampezee",
@@ -8448,7 +8448,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/storista-stories",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -8456,11 +8456,11 @@
      "evidence_excerpt": "Free lists unlimited videos and views, Shop app integration and manual import from Instagram and TikTok, and keeps Storista branding on the widget; Storista's pricing FAQ also says the Free plan incl…",
      "source_url": "https://apps.shopify.com/storista-stories",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-10"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-10",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-10-10"
   },
   {
@@ -8600,11 +8600,11 @@
    "entry_price": "$29",
    "entry_price_terms": "per month ($278/yr)",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/supaeasy and in our own test that day; earlier: verified 2026-08-28 on apps.shopify.com/supaeasy and supaeasy.com/pricing; re-verified 2026-10-22 on both) A free plan plus four paid monthly tiers. The catch is in the free plan: it works only on a development store, not a live one. Starter is $29 a month ($278 a year), Premium is $49 a month ($470 a year) and Advanced is $99 a month ($950 a year), each with a 7-day trial on the App Store listing, which bills in USD; Ultimate is $399 a month ($3,830 a year) on the vendor's own pricing page and is not on the listing. Starter is new since our 16 October check: it covers the flow interface for conditional discounts, payment-gateway and delivery-rate rules, validation functions and import/export between stores. The headline feature — the AI Functions Generator, which writes a function from a plain-language description — does not appear until Advanced at $99, alongside the Scripts Editor and the Functions Wizard, and the App Store listing prices AI credits for it separately: $25 per 50, $40 per 100 or $149 per 500. So using SupaEasy the way it markets itself, on a live store, realistically starts at $99 a month. Read again on 17 November 2026: the listing (now 239 reviews at 5.0) still carries the FREE DEV STORE plan, with unlimited payment, delivery and discount customizations for testing and API access, and the paid plans at the amounts above, with the AI credit packs. In our own test the same day on a Shopify development store the app did not show that free plan: it opened with “No active plan” and a setup list asking us to subscribe, its billing screen offered only Starter $29, Premium $49 and Advanced $99 a month, each with a 7 day trial, with a monthly and an annual tab (annual marked as a 20% saving) and a coupon field, and the Flow and Wizard options did nothing until a plan was chosen. Shopify's approval screen for Starter read $29 every 30 days after a 7 day trial ending 24 November, with an Add payment method row and Approve greyed out; it did not carry the line saying the charge would not be billed, so we did not approve it. So on our development store the listing's free dev store plan was not available inside the app.",
+   "price_note": "(re-read 2026-12-03 on apps.shopify.com/supaeasy and in our own test that day; earlier: verified 2026-08-28 on apps.shopify.com/supaeasy and supaeasy.com/pricing; re-verified 2026-10-22 on both) A free plan plus four paid monthly tiers. The catch is in the free plan: it works only on a development store, not a live one. Starter is $29 a month ($278 a year), Premium is $49 a month ($470 a year) and Advanced is $99 a month ($950 a year), each with a 7-day trial on the App Store listing, which bills in USD; Ultimate is $399 a month ($3,830 a year) on the vendor's own pricing page and is not on the listing. Starter is new since our 16 October check: it covers the flow interface for conditional discounts, payment-gateway and delivery-rate rules, validation functions and import/export between stores. The headline feature — the AI Functions Generator, which writes a function from a plain-language description — does not appear until Advanced at $99, alongside the Scripts Editor and the Functions Wizard, and the App Store listing prices AI credits for it separately: $25 per 50, $40 per 100 or $149 per 500. So using SupaEasy the way it markets itself, on a live store, realistically starts at $99 a month. Read again on 17 November 2026: the listing (now 239 reviews at 5.0) still carries the FREE DEV STORE plan, with unlimited payment, delivery and discount customizations for testing and API access, and the paid plans at the amounts above, with the AI credit packs. In our own test the same day on a Shopify development store the app did not show that free plan: it opened with “No active plan” and a setup list asking us to subscribe, its billing screen offered only Starter $29, Premium $49 and Advanced $99 a month, each with a 7 day trial, with a monthly and an annual tab (annual marked as a 20% saving) and a coupon field, and the Flow and Wizard options did nothing until a plan was chosen. Shopify's approval screen for Starter read $29 every 30 days after a 7 day trial ending 24 November, with an Add payment method row and Approve greyed out; it did not carry the line saying the charge would not be billed, so we did not approve it. So on our development store the listing's free dev store plan was not available inside the app.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
-   "first_observed_at": "2026-11-17"
+   "price_verified_at": "2026-12-03",
+   "first_observed_at": "2026-12-03"
   },
   {
    "name": "Super",
@@ -9192,11 +9192,11 @@
      "evidence_excerpt": "Premium includes five locations; more are sold per location per month, $39 each for the first ten extra, then $35, $32 and $29 from the 31st, and add-on locations are billed monthly even when the pla…",
      "source_url": "https://www.truereview.co/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-15"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-15",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-10-15"
   },
   {
