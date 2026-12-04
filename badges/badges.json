@@ -2287,6 +2287,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/pumper-bundles-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/pumper-bundles.svg\" width=\"340\" height=\"115\" alt=\"Pumper Bundles hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 6; 5 confirmed · 1 contradicted; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "pushowl",
+  "name": "PushOwl",
+  "review_url": "https://marketingandsalessoftware.com/pushowl-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/pushowl.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#pushowl",
+  "tested_on": "2026-11-17",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 10",
+   "6 confirmed · 2 not testable · 2 out of date",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "PushOwl hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 10; 6 confirmed · 2 not testable · 2 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/pushowl-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/pushowl.svg\" width=\"340\" height=\"115\" alt=\"PushOwl hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 10; 6 confirmed · 2 not testable · 2 out of date; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "rank-math",
   "name": "Rank Math",
   "review_url": "https://marketingandsalessoftware.com/rank-math-review.html",
