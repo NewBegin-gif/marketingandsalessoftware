@@ -557,7 +557,7 @@
   "category": "Sales & CRM",
   "domain": "buzz.ai",
   "desc": "AI-powered outbound platform: prompt it and it finds intent-ready buyers, writes multichannel sequences and books the meetings. Per-seat plans with monthly credit allowances and a free start.",
-  "link": "https://aibuildermarketplace.com/b2b/buzz-ai-review/"
+  "link": "https://marketingandsalessoftware.com/buzz-ai-review.html"
  },
  {
   "name": "Bybit",
@@ -2223,7 +2223,7 @@
   "category": "Growth & Revenue",
   "domain": "pushowl.com",
   "desc": "Shopify web-push and omnichannel marketing, now part of Brevo. One-click push lets stores re-engage shoppers who never leave an email, recovering abandoned carts and browsing sessions, then add email, SMS and WhatsApp on Brevo's deliverability stack. Usage-based pricing: you pay for what you send, not list size.",
-  "link": "https://aibuildermarketplace.com/b2b/pushowl-review/",
+  "link": "https://marketingandsalessoftware.com/pushowl-review.html",
   "replaces": null,
   "platform": "shopify"
  },
@@ -2530,7 +2530,7 @@
  {
   "name": "SEO Space",
   "domain": "seospace.co",
-  "link": "https://aibuildermarketplace.com/b2b/seo-space-review/",
+  "link": "https://marketingandsalessoftware.com/seo-space-review.html",
   "category": "Marketing",
   "desc": "SEO tool built exclusively for Squarespace, delivered as a Chrome extension paired with a web dashboard. The extension runs inside the Squarespace editor and on live pages, scoring each page and saying in plain language what to change and where the setting lives; the dashboard adds site-wide audits, keyword rank tracking, backlink and competitor data, local SEO tools and scheduled white-label PDF client reports. Pricing is keyed to the number of websites rather than seats, which is why it suits freelancers and studios managing client sites."
  },
@@ -2658,7 +2658,7 @@
   "category": "Growth & Revenue",
   "domain": "smartli.ai",
   "desc": "AI writing suite for e-commerce: product listings, ad copy, SEO text and brand assets. Each of the nine tools is competent rather than deep, so leaning hard on one job means outgrowing it.",
-  "link": "https://aibuildermarketplace.com/b2b/smartli-review/"
+  "link": "https://marketingandsalessoftware.com/smartli-review.html"
  },
  {
   "name": "SmartSuite",
@@ -3211,7 +3211,7 @@
   "category": "Growth & Revenue",
   "domain": "vwo.com",
   "desc": "A/B testing and conversion optimization platform. Run experiments, heatmaps and personalization to lift conversions without developers.",
-  "link": "https://aibuildermarketplace.com/b2b/vwo-review/",
+  "link": "https://marketingandsalessoftware.com/vwo-review.html",
   "replaces": "Optimizely"
  },
  {
@@ -3461,7 +3461,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify app that plays a track of your choice in the background of a storefront, with control over the player's colour, size, position, volume, loop and autoplay, and sources ranging from an uploaded MP3 to Spotify, SoundCloud, Apple Music and YouTube formats. Built for Shopify, live since January 2020.",
-  "link": "https://aibuildermarketplace.com/b2b/mx-ai-review/",
+  "link": "https://marketingandsalessoftware.com/mx-ai-review.html",
   "platform": "shopify"
  },
  {
@@ -5326,7 +5326,7 @@
   "name": "Explee",
   "category": "Sales & CRM",
   "domain": "explee.com",
-  "desc": "AI outbound tool that turns a website into campaigns, companies, decision makers and draft cold emails, with a $30 trial credit.",
+  "desc": "AI outbound tool that turns a website into campaigns, companies, decision makers and draft cold emails, with a trial credit.",
   "link": "https://marketingandsalessoftware.com/explee-review.html"
  },
  {
@@ -5335,5 +5335,12 @@
   "domain": "zenfolio.com",
   "desc": "Photo gallery and client delivery platform with proofing, a website, print selling and bookings on higher plans, with a 14-day trial.",
   "link": "https://aibuildermarketplace.com/b2b/zenfolio-review/"
+ },
+ {
+  "name": "HireHawk",
+  "category": "HR & People",
+  "domain": "hirehawk.com",
+  "desc": "Staffing agency that recruits, vets and places remote global staff on a monthly rate or US employees for a one-time fee.",
+  "link": "https://aibuildermarketplace.com/b2b/hirehawk-review/"
  }
 ]
