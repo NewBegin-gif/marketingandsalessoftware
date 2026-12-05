@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 358,
-  "flags": 543,
+  "flags": 544,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1333,7 +1333,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "addons_extra",
@@ -1341,7 +1341,7 @@
      "evidence_excerpt": "Two things the builder now puts on the public page that we previously had to cite the help centre for: the 5,000-email step lists 500 contacts and 1,000 web-push subscribers as included, and removing…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -1349,11 +1349,11 @@
      "evidence_excerpt": "Read on brevo.com/pricing on 6 September 2026 with the currency switched to US dollars and the yearly tab open: Free at $0 with 300 emails a day; Starter from $9 a month for 5,000 emails, or $8.08 on…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-26",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": null
   },
   {
@@ -3615,7 +3615,7 @@
    "price_note": "(read 21 September 2026 on www.gushwork.ai/pricing) Gushwork publishes one number and no ladder. The page states “Pricing starts at $900 /month”, billed monthly, cancel anytime, and the FAQ on the same page repeats it: “$900 is the starting point, with every agent and feature switched on.” Everything above that rung is quoted rather than published — “Talk to us, and we’ll recommend the right plan based on your business, goals, and lead potential” — and the FAQ names the three things that move the figure: how many pages you want published, how fast you want to grow, and how much paid support you add, with the exact number confirmed on a call.\n\nThere are no named tiers, no annual rate, no free plan and no trial. The only button on the pricing page is Book a Demo. What the $900 covers, per that FAQ: setup, page creation, optimisation, tracking and support, with the full agent suite active — Gushwork states it is not sold agent by agent, so there is no cheaper subset to buy.\n\nOne figure on that page is not a price and should not be read as one: the $500K+ in contracts belongs to a named customer (Fraxtional), under the page’s own note that results vary with market, competition and available search demand.\n\nThe contract says something the pricing page does not. Gushwork's Master Services Terms, version 3.0, effective 31 July 2026 and read on 14 October 2026, give an agreement an initial term of twelve months that renews automatically for further twelve-month periods unless either side gives notice at least 30 days before it ends. They also set a minimum lock-in of six months from the start of each term, during which the agreement may not be terminated for convenience; after that you can end it on 30 days' written notice, subject to a joint performance review. The pricing page's “Cancel anytime” and “No contracts” mention none of this. The terms are applied through an Order Form, which sets the term of your own deal, so read that before you sign.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": null
   },
   {
@@ -3675,7 +3675,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.gohighlevel.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-07"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "addons_extra",
@@ -3683,11 +3683,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.gohighlevel.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-07"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-07",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-07"
   },
   {
@@ -4828,7 +4828,7 @@
      "evidence_excerpt": null,
      "source_url": "https://loyalino.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "annual_lock",
@@ -4836,7 +4836,7 @@
      "evidence_excerpt": null,
      "source_url": "https://loyalino.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "free_tier",
@@ -4844,11 +4844,11 @@
      "evidence_excerpt": null,
      "source_url": "https://loyalino.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": null
   },
   {
@@ -7760,15 +7760,23 @@
    "entry_price": "$20",
    "entry_price_terms": "per month or $216/yr (1,000 products, 100 keywords)",
    "pricing_status": "public",
-   "price_note": "(price read 2026-09-12, re-verified 2026-09-15 and again unchanged on 2026-10-14) Two publishers, and they do not publish the same ladder. The Shopify listing, https://apps.shopify.com/seokart, bills in USD and recurs every 30 days through Shopify, with four fixed tiers. Free covers 50 pages of one-click AI optimisation, 10 tracked keywords checked monthly, 50 image optimisations and 50 pages of bulk editing, with limited rich snippets. Pro is $20 a month or $216 a year for 1,000 products with 100 tracked keywords checked weekly, unlimited image and bulk optimisation, full rich snippets, a 404 fixer and Cruise Control auto-SEO. Plus is $30 a month or $324 a year for 5,000 products, Max $40 or $432 for 10,000, and annual billing saves 10% on all three. On those four cards the tracked-keyword line never moves off 100 and the feature lists above Pro are word for word identical.\n\nThe vendor's own page sells the same app as one configurable Pro plan and runs much further. Under the APP tab on https://seokart.com/pricing (read 15 September 2026) the card carries two dropdowns. Catalogue size, priced at the base 100 keywords: 1,000 products $20 a month, 5,000 $30, 10,000 $40, 25,000 $75, 50,000 $100, 100,000 $150, 500,000 $300, 1,000,000 $500 and 2,000,000 $800. Tracked keywords are the second dropdown and run 100, 200, 300, 400, 500. That step is charged, and it costs more the larger the catalogue: on 1,000 products the five choices are $20, $30, $40, $50 and $60 a month, and on 10,000 products they are $40, $60, $80, $100 and $120. So 500 keywords on a 10,000-product store is $120 a month, three times the $40 the Shopify card presents as the top of the range. The first three catalogue rungs match the Shopify tiers exactly; what the listing leaves out is everything above 10,000 products and the keyword dropdown altogether.\n\nThe same vendor page also sells a managed SEO service at $799, $1,299 and $1,949 a month (read 14 September 2026). That is a separate, optional service alongside the app, and it is what the free SEO consultancy in the plan table opens the door to. The app is sold for BigCommerce too: that listing, https://www.bigcommerce.com/apps/seokart/ (read 14 September 2026, last updated there 2 September 2026), publishes a $20 a month recurring fee, no upfront charge and a 10-day free trial.",
+   "price_note": "(price read 2026-09-12, re-verified 2026-09-15 and again unchanged on 2026-10-14, re-read 2026-12-05 with every catalogue, keyword and Shopify tier price unchanged) Two publishers, and they do not publish the same ladder. The Shopify listing, https://apps.shopify.com/seokart, bills in USD and recurs every 30 days through Shopify, with four fixed tiers. Free covers 50 pages of one-click AI optimisation, 10 tracked keywords checked monthly, 50 image optimisations and 50 pages of bulk editing, with limited rich snippets. Pro is $20 a month or $216 a year for 1,000 products with 100 tracked keywords checked weekly, unlimited image and bulk optimisation, full rich snippets, a 404 fixer and Cruise Control auto-SEO. Plus is $30 a month or $324 a year for 5,000 products, Max $40 or $432 for 10,000, and annual billing saves 10% on all three. On those four cards the tracked-keyword line never moves off 100 and the feature lists above Pro are word for word identical.\n\nThe vendor's own page sells the same app as one configurable Pro plan and runs much further. Under the APP tab on https://seokart.com/pricing (read 15 September 2026) the card carries two dropdowns. Catalogue size, priced at the base 100 keywords: 1,000 products $20 a month, 5,000 $30, 10,000 $40, 25,000 $75, 50,000 $100, 100,000 $150, 500,000 $300, 1,000,000 $500 and 2,000,000 $800. Tracked keywords are the second dropdown and run 100, 200, 300, 400, 500. That step is charged, and it costs more the larger the catalogue: on 1,000 products the five choices are $20, $30, $40, $50 and $60 a month, and on 10,000 products they are $40, $60, $80, $100 and $120. So 500 keywords on a 10,000-product store is $120 a month, three times the $40 the Shopify card presents as the top of the range. The first three catalogue rungs match the Shopify tiers exactly; what the listing leaves out is everything above 10,000 products and the keyword dropdown altogether.\n\nThe same vendor page also sells a managed SEO service at $799, $1,299 and $1,949 a month (read 14 September 2026). That is a separate, optional service alongside the app, and it is what the free SEO consultancy in the plan table opens the door to. The app is sold for BigCommerce too: that listing, https://www.bigcommerce.com/apps/seokart/ (read 14 September 2026, last updated there 2 September 2026), publishes a $20 a month recurring fee, no upfront charge and a 10-day free trial.\n\nWhat changed by 5 December 2026 on seokart.com/pricing is the AI part of the plan. The page now sells an AI visibility tracker (checks of the store in Google AI Mode, AI Overviews and ChatGPT, at the frequency the plan includes): 5 prompts a month on Free, 10 prompts on Pro, and a prompt dropdown that adds $10 a month for 25 prompts, $20 for 50 and $30 for 100, on top of whichever catalogue and keyword price you picked. The Free plan now lists 50 AI credits for bulk and 50 for images, and above 10,000 products the Pro card says 10,000 AI credits instead of unlimited ones. The vendor page also says 'Payment is collected via PayPal' without saying for which of its products, while the Shopify listing bills through Shopify. The managed service is now a configurable calculator (pages, links, brand mentions and content pieces per month) with Startup at $799, Growth at $1,299 and Scale at $1,949 a month as the default settings. The Shopify listing (read the same day) still shows only Free, Pro $20, Plus $30 and Max $40, with 100 tracked keywords on each and no mention of prompts.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "meter: usage · products covered by AI optimisation",
+     "evidence": "The Free plan now lists 50 AI credits for bulk and 50 for images, and above 10,000 products the Pro card says 10,000 AI credits instead of unlimited ones.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/seokart",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "The page now sells an AI visibility tracker (checks of the store in Google AI Mode, AI Overviews and ChatGPT, at the frequency the plan includes): 5 prompts a month on Free, 10 prompts on Pro, and a prompt dropdown that adds $10 a month for 25 prompts, $20 for 50 and $30 for 100, on top of whichever catalogue and keyword price you picked.",
+     "evidence_excerpt": "The page now sells an AI visibility tracker (checks of the store in Google AI Mode, AI Overviews and ChatGPT, at the frequency the plan includes): 5 prompts a month on Free, 10 prompts on Pro, and a …",
+     "source_url": "https://apps.shopify.com/seokart",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "annual_lock",
@@ -7776,7 +7784,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/seokart",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "free_tier",
@@ -7784,11 +7792,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/seokart",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": "2026-09-12"
   },
   {
@@ -9719,7 +9727,7 @@
    "price_note": "(prices read 2026-09-20 on apps.shopify.com/product-notes) Billed in USD, every 30 days, and the ladder has three steps rather than the two the app's own summary suggests. Free gives you one textual warning across unlimited products, with the styling, per-product targeting and per-country targeting included. Premium is $6.99 a month or $41.94 a year, and the annual figure really is half of twelve monthly payments. It lifts the cap to unlimited warnings, notes and pop-ups, adds cart and checkout warnings, targeting by product or collection, and US-state geo-targeting on top of country targeting — but the plan is labelled for all stores EXCEPT Shopify Plus. Plus Plan is $12.99 a month or $77.94 a year, again exactly half of twelve monthly payments, and it is the Shopify Plus plan: the same feature list, plus warnings shown on the Checkout itself and the rule that lets a warning block checkout when configured. Both paid plans carry a 7-day free trial.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-05",
    "first_observed_at": "2026-09-20"
   },
   {

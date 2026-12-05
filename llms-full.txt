@@ -1551,8 +1551,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SEOKart
 - Review: https://marketingandsalessoftware.com/seokart-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The plans screen shows a third column Pro AI at $45 a month marked New, with Unlimited AI Credits and 25 prompts, and Pro with 200 AI Credits. Our research lists Free, Pro, Plus and Max and no Pro AI plan,…
-- Verdict: SEOKart: Pro is $20 a month or $216 a year for 1,000 products with 100 tracked keywords checked weekly. Every plan, free included, lists free SEO consultancy.
-- Price: (price read 2026-09-12, re-verified 2026-09-15 and again unchanged on 2026-10-14) Two publishers, and they do not publish the same ladder. The Shopify listing, https://apps.shopify.com/seokart, bills in USD and recurs every 30 days through Shopify, with four fixed tiers.
+- Verdict: SEOKart: The Shopify listing (read the same day) still shows only Free, Pro $20, Plus $30 and Max $40. Every plan, free included, lists free SEO consultancy.
+- Price: (price read 2026-09-12, re-verified 2026-09-15 and again unchanged on 2026-10-14, re-read 2026-12-05 with every catalogue, keyword and Shopify tier price unchanged) Two publishers, and they do not publish the same ladder. The Shopify listing, https://apps.shopify.com/seokart, bills in USD and recurs every 30 days through Shopify, with four fixed tiers.
 
 ## SEOmatic
 - Review: https://marketingandsalessoftware.com/seomatic-review.html
