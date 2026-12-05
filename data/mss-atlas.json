@@ -801,7 +801,7 @@
    "entry_price": "$25",
    "entry_price_terms": "per month billed yearly ($30 monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 20GB/mo image traffic, unlimited users but no roles or permissions. Professional $25/mo billed yearly ($30/mo monthly) — unlimited designs and folders, unlimited reusable blocks, 2 editing users plus 4 view-only, AI writing assistant. Business $134/mo billed yearly ($160/mo monthly) — 2 editing users plus 10 view-only, 2 workspaces, approval workflows, advanced brand controls, QA assistant. Enterprise: custom, quoted by sales. The free trial is 15 days on the Business plan. The embeddable Beefree SDK is a separate product on its own price list (developers.beefree.io) and is not covered by these numbers. Every tier and both billing rates stood unchanged on reallygoodemails.com/pricing between our readings on 21 July, 2 August, 10 September and 13 October 2026.",
+   "price_note": "(re-verified 2026-12-04 on reallygoodemails.com/pricing, both billing toggles; earlier reading: price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 20GB/mo image traffic, unlimited users but no roles or permissions. Professional $25/mo billed yearly ($30/mo monthly) — unlimited designs and folders, unlimited reusable blocks, 2 editing users plus 4 view-only, AI writing assistant. Business $134/mo billed yearly ($160/mo monthly) — 2 editing users plus 10 view-only, 2 workspaces, approval workflows, advanced brand controls, QA assistant. Enterprise: custom, quoted by sales. The free trial is 15 days on the Business plan. The embeddable Beefree SDK is a separate product on its own price list (developers.beefree.io) and is not covered by these numbers. Every tier and both billing rates stood unchanged on reallygoodemails.com/pricing between our readings on 21 July, 2 August, 10 September and 13 October 2026. Re-read on 4 December 2026: Starter $0 (up to 10 designs, 6 exports a month), Professional $30 monthly or $25 a month billed yearly, Business $160 or $134, Enterprise on request and the 15-day trial are unchanged, and the yearly toggle still says 2 months free. The Professional card now says \"make it a duo with 1 other seat\". Seat prices and view-only counts sit outside the cards and were not re-read.",
    "flags": [
     {
      "flag": "free_tier",
@@ -809,12 +809,12 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
-   "first_observed_at": "2026-10-13"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Beehiiv",
@@ -928,15 +928,15 @@
    "entry_price": "$49",
    "entry_price_terms": "a month, up to $10K monthly ad spend (price then scales with spend)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts. Essential steps to $149 at $30K, $299 at $75K and $499 at $150K, where the tier stops; Pro steps to $249, $499, $799, $1,299 and $1,799 against $30K, $75K, $150K, $300K and $500K. Above $500K only Enterprise remains, priced on request with no spend limit. The tier cards read 'No overages apply', but Birch's current help article on additional charges (updated 13 October 2026, and the target of the cards' own 'Overages' link) says monthly Essential and Pro plans pay a percentage of any overspend on the next bill: 0.99% at the $99 Pro tier falling to 0.36% at $1,799, and 0.49% falling to 0.33% across Essential. Yearly plans pay no overage, but once spend passes the limit you cannot edit or create rules and reports until the next month starts. 14-day free trial, no card required. Annual billing is charged as eleven months ($540 Essential, $1,090 Pro at the $10K tier, read 13 October 2026), which the FAQ now states as '12 months for the price of 11'; the toggle's '-20%' label overstates that, since $540 against twelve months of $49 ($588) is about 8% off.",
+   "price_note": "(re-verified 2026-12-04 on bir.ch/pricing; earlier reading: price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts. Essential steps to $149 at $30K, $299 at $75K and $499 at $150K, where the tier stops; Pro steps to $249, $499, $799, $1,299 and $1,799 against $30K, $75K, $150K, $300K and $500K. Above $500K only Enterprise remains, priced on request with no spend limit. The tier cards read 'No overages apply', but Birch's current help article on additional charges (updated 13 October 2026, and the target of the cards' own 'Overages' link) says monthly Essential and Pro plans pay a percentage of any overspend on the next bill: 0.99% at the $99 Pro tier falling to 0.36% at $1,799, and 0.49% falling to 0.33% across Essential. Yearly plans pay no overage, but once spend passes the limit you cannot edit or create rules and reports until the next month starts. 14-day free trial, no card required. Annual billing is charged as eleven months ($540 Essential, $1,090 Pro at the $10K tier, read 13 October 2026), which the FAQ now states as '12 months for the price of 11'; the toggle's '-20%' label overstates that, since $540 against twelve months of $49 ($588) is about 8% off. Re-read on 4 December 2026 from a server connection that the page priced in euros: Essential EUR 49 monthly or EUR 45 a month billed annually (EUR 540 a year) and Pro EUR 99 or EUR 91 (EUR 1,090 a year) at up to 10K of monthly ad spend, the same numbers as the dollar amounts above; the page says the final price and currency are confirmed at checkout, and the higher spend tiers were not stepped through again. The tier cards still read \"No overages apply\", while the FAQ says that going over the plan limit means an additional fee issued by Stripe, based on a percentage of your current tier. The annual toggle now reads \"1 mo free\" and the FAQ \"12 months for the price of 11\", which matches the eleven-month charge. The page also lists Stage, the creative-upload product, on its own scale: Free for 50 uploads a month, then $500, $900 and $1,400 a month billed monthly for 900, 2,000 and unlimited uploads ($450, $750 and $1,000 a month billed annually, or $5,400, $9,000 and $12,000 a year).",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts.",
-     "evidence_excerpt": "(price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spen…",
+     "evidence": "(re-verified 2026-12-04 on bir.ch/pricing; earlier reading: price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts.",
+     "evidence_excerpt": "(re-verified 2026-12-04 on bir.ch/pricing; earlier reading: price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "annual_lock",
@@ -944,12 +944,12 @@
      "evidence_excerpt": "Annual billing is charged as eleven months ($540 Essential, $1,090 Pro at the $10K tier, read 13 October 2026), which the FAQ now states as '12 months for the price of 11'; the toggle's '-20%' label …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
-   "first_observed_at": "2026-10-13"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Bitscale",
@@ -1197,19 +1197,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "Email verification credits, pay-as-you-go and never expiring (re-verified 2026-10-13): $8 per 1,000 credits is the minimum purchase. Volume brings the rate down to $35 per 5,000, $60 per 10,000 and $250 per 50,000. Above that it runs $400 per 100,000, $750 per 250,000, $1,250 per 500,000 and $2,000 per 1,000,000 - about $2 per 1,000 at the top volume, with anything above a million quoted by sales. The same calculator offers a monthly-subscription mode for verification that Bouncer states is discounted against pay-as-you-go; it publishes no fixed monthly tiers, so price it at your own volume. 100 free credits to test; duplicates and 'unknown' results aren't charged. The $25/$125/$250 per month tiers are the separate Deliverability Kit and now carry published allowances - 250, 1,000 and 2,500 test emails and 10, 25 and 50 IPs or domains monitored, with an unlimited Enterprise tier on quote. Shield is a separate real-time product laddered by monthly checks: $2 for 1,000, $20 for 10,000, $300 for 250,000 and $1,050 for 1,000,000.",
+   "price_note": "Email verification credits, pay-as-you-go and never expiring (re-verified 2026-12-04 on usebouncer.com/pricing, every amount unchanged; earlier reading 2026-10-13): $8 per 1,000 credits is the minimum purchase. Volume brings the rate down to $35 per 5,000, $60 per 10,000 and $250 per 50,000. Above that it runs $400 per 100,000, $750 per 250,000, $1,250 per 500,000 and $2,000 per 1,000,000 - about $2 per 1,000 at the top volume, with anything above a million quoted by sales. The same calculator offers a monthly-subscription mode for verification that Bouncer states is discounted against pay-as-you-go; it publishes no fixed monthly tiers, so price it at your own volume. 100 free credits to test; duplicates and 'unknown' results aren't charged. The $25/$125/$250 per month tiers are the separate Deliverability Kit and now carry published allowances - 250, 1,000 and 2,500 test emails and 10, 25 and 50 IPs or domains monitored, with an unlimited Enterprise tier on quote. Shield is a separate real-time product laddered by monthly checks: $2 for 1,000, $20 for 10,000, $300 for 250,000 and $1,050 for 1,000,000. Re-read on 4 December 2026: the verification ladder ($8 per 1,000 credits up to $2,000 per 1,000,000), the Deliverability Kit tiers ($25, $125 and $250 a month for 250, 1,000 and 2,500 test emails and 10, 25 and 50 IPs or domains monitored) and the Shield prices ($2, $20, $300 and $1,050 for 1,000, 10,000, 250,000 and 1,000,000 monthly checks) are unchanged; the Shield calculator also lists 50,000 and 150,000 checks without a price.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Email verification credits, pay-as-you-go and never expiring (re-verified 2026-10-13): $8 per 1,000 credits is the minimum purchase.",
-     "evidence_excerpt": null,
+     "evidence": "Email verification credits, pay-as-you-go and never expiring (re-verified 2026-12-04 on usebouncer.com/pricing, every amount unchanged; earlier reading 2026-10-13): $8 per 1,000 credits is the minimum purchase.",
+     "evidence_excerpt": "Email verification credits, pay-as-you-go and never expiring (re-verified 2026-12-04 on usebouncer.com/pricing, every amount unchanged; earlier reading 2026-10-13): $8 per 1,000 credits is the minimu…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-04",
    "first_observed_at": null
   },
   {
@@ -3571,13 +3571,13 @@
    "review_url": "https://aibuildermarketplace.com/b2b/grapevine-review/",
    "from_price_usd_mo": 25.0,
    "entry_price": "$25",
-   "entry_price_terms": "a month",
+   "entry_price_terms": "per month (up to 5 Shopify POS locations, unlimited responses, no free tier)",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-10 on apps.shopify.com/grapevine) One plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier. There is no response limit and no per-response charge: unlimited post-purchase, NPS, CSAT and attribution responses are included at that price, on every Shopify plan. The single price also covers revenue and AOV reporting per marketing channel, targeting by order value, product, country, payment method and customer, delivery on-site, by email and on Shopify POS, exports to Shopify Flow, Klaviyo and GA4, and querying your survey data with your own AI assistant through the vendor's MCP server.",
+   "price_note": "(re-verified 2026-12-04 on apps.shopify.com/grapevine and grapevine-surveys.com/pages/pricing, see the note at the end for what changed; earlier reading: read 2026-09-10 on apps.shopify.com/grapevine) The self-serve plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier. There is no response limit and no per-response charge: unlimited post-purchase, NPS, CSAT and attribution responses are included at that price, on every Shopify plan. The single price also covers revenue and AOV reporting per marketing channel, targeting by order value, product, country, payment method and customer, delivery on-site, by email and on Shopify POS, exports to Shopify Flow, Klaviyo and GA4, and querying your survey data with your own AI assistant through the vendor's MCP server. Re-read on 4 December 2026: Complete is unchanged at $25 a month with a 14-day free trial and unlimited responses, and the listing now says it covers up to 5 Shopify POS locations. The listing also shows a second plan, Enterprise, at $250 a month with a 30-day free trial and $10 per additional POS location. It includes everything in Complete plus custom dashboards on request, a dedicated survey specialist, a private Slack channel, priority support and onboarding, priority feature requests and custom SLAs upon request. Grapevine's own pricing page still leads with the single $25 plan and points larger businesses to Enterprise without a price.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
-   "first_observed_at": "2026-09-10"
+   "price_verified_at": "2026-12-04",
+   "first_observed_at": "2026-12-04"
   },
   {
    "name": "Guideflow",
@@ -8258,7 +8258,7 @@
    "entry_price": "$15",
    "entry_price_terms": "per user a month billed annually, or $18 monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 13 October 2026 on spiky.ai/en/pricing; unchanged since 31 Jul 2026) Read across both billing toggles. There is a genuine free tier, capped at 3 meetings per user per month. On annual billing Plus is $15, Pro $24 and Premium $40 per user per month; switch to monthly and the same three read $18, $29 and $49. Annual saves up to 18%. Trials need no card and are, per the page's footnote, equivalent to Premium excluding CRM functionality. Meeting allowances: 3 on Free, 30 on both Plus and Pro, unlimited on Premium; Ask Scribe questions 40, 60, 100 and 200 across Free to Premium; Premium includes 5 passive seats. Enterprise is custom-priced.",
+   "price_note": "(re-verified 4 December 2026 on spiky.ai/en/pricing; unchanged since 31 Jul 2026, previously re-verified 13 October 2026) Read across both billing toggles. There is a genuine free tier, capped at 3 meetings per user per month. On annual billing Plus is $15, Pro $24 and Premium $40 per user per month; switch to monthly and the same three read $18, $29 and $49. Annual saves up to 18%. Trials need no card and are, per the page's footnote, equivalent to Premium excluding CRM functionality. Meeting allowances: 3 on Free, 30 on both Plus and Pro, unlimited on Premium; Ask Scribe questions 40, 60, 100 and 200 across Free to Premium; Premium includes 5 passive seats. Enterprise is custom-priced. Re-read on 4 December 2026: Free (3 meetings per user a month), Plus $15, Pro $24 and Premium $40 per user a month billed annually or $18, $29 and $49 monthly, 30 meetings on Plus and Pro, unlimited on Premium, Ask Scribe 40, 60, 100 and 200 questions, 5 passive seats on Premium and the card-free trial equivalent to Premium without CRM functionality are unchanged. The page now presents three products: these plans are Spiky Pulse, while Spiky Whisper (live coaching) and Spiky Signals (revenue intelligence) are quoted by the sales team. Enterprise adds a 1 working day SLA, priority support through Slack, API access and 5+ passive seats.",
    "flags": [
     {
      "flag": "per_seat",
@@ -8266,7 +8266,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "annual_lock",
@@ -8274,7 +8274,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     },
     {
      "flag": "free_tier",
@@ -8282,11 +8282,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-04"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-04",
    "first_observed_at": null
   },
   {

@@ -2848,6 +2848,23 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/sledge-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/sledge.svg\" width=\"340\" height=\"81\" alt=\"Sledge hands-on test by Marketing &amp; Sales Software, 21 Nov 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "smartli",
+  "name": "Smartli",
+  "review_url": "https://marketingandsalessoftware.com/smartli-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/smartli.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#smartli",
+  "tested_on": "2026-11-17",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review",
+   "Vendor claims checked: 4",
+   "1 confirmed · 1 contradicted · 1 not comparable · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Smartli sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 1 confirmed · 1 contradicted · 1 not comparable · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/smartli-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/smartli.svg\" width=\"340\" height=\"132\" alt=\"Smartli sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 4; 1 confirmed · 1 contradicted · 1 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "smarty-discounts",
   "name": "Smarty Discounts",
   "review_url": "https://marketingandsalessoftware.com/smarty-discounts-review.html",
@@ -3358,6 +3375,22 @@
   ],
   "alt": "VoiceDrop hands-on test by Marketing & Sales Software, 19 Nov 2026: Vendor claims checked 5; 2 confirmed · 1 not comparable · 2 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/voicedrop-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/voicedrop.svg\" width=\"340\" height=\"115\" alt=\"VoiceDrop hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 5; 2 confirmed · 1 not comparable · 2 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "vwo",
+  "name": "VWO",
+  "review_url": "https://marketingandsalessoftware.com/vwo-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/vwo.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#vwo",
+  "tested_on": "2026-11-19",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 6",
+   "4 confirmed · 1 contradicted · 1 out of date",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "VWO hands-on test by Marketing & Sales Software, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/vwo-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/vwo.svg\" width=\"340\" height=\"115\" alt=\"VWO hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "vyreel",

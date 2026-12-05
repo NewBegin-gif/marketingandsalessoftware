@@ -1,6 +1,6 @@
 # Marketing & Sales Software — Full Review Catalog
 
-> All 331 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-04.
+> All 334 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-05.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -184,7 +184,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/beefree-review.html
 - Hands-on: tested by us on 2026-10-21. Measured 2026-10-21: Every Starter design carries a fixed 'Designed with RGE Studio' footer; it was already in the blank email when the editor opened.
 - Verdict: Beefree: Professional $25/mo billed yearly ($30/mo monthly). Professional and Business both cap at two full editing seats.
-- Price: (price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 20GB/mo image traffic, unlimited users but no roles or permissions.
+- Price: (re-verified 2026-12-04 on reallygoodemails.com/pricing, both billing toggles; earlier reading: price re-verified 2026-10-13) Sold as RGE Studio since the 14 May 2026 rebrand. Starter free — up to 10 designs, 6 exports/mo, landing-page builder, custom subdomain, 20GB/mo image traffic, unlimited users but no roles or permissions.
 
 ## Beehiiv
 - Review: https://marketingandsalessoftware.com/beehiiv-review.html
@@ -214,7 +214,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/birch-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Birch: (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend. The honest catch is that pricing tracks your ad spend.
-- Price: (price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts. Essential steps to $149 at $30K, $299 at $75K and $499 at $150K, where the tier stops; Pro steps to $249, $499, $799, $1,299 and $1,799 against $30K, $75K, $150K, $300K and $500K.
+- Price: (re-verified 2026-12-04 on bir.ch/pricing; earlier reading: price re-verified 2026-10-13 against the vendor's own pricing page) (2026, formerly Revealbot) Essential is $49/mo and Pro $99/mo up to $10K of monthly ad spend, and the price then tracks total spend across all connected accounts. Essential steps to $149 at $30K, $299 at $75K and $499 at $150K, where the tier stops; Pro steps to $249, $499, $799, $1,299…
 
 ## Bitscale
 - Review: https://marketingandsalessoftware.com/bitscale-review.html
@@ -262,7 +262,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/bouncer-review.html
 - Hands-on: tested by us on 2026-10-31. Measured 2026-10-31: The new account had 100 free credits, with no card.
 - Verdict: Bouncer: Volume brings the rate down to $35 per 5,000, $60 per 10,000 and $250 per 50,000. Not charging for unknowns and duplicates is fair: many rivals do.
-- Price: Email verification credits, pay-as-you-go and never expiring (re-verified 2026-10-13): $8 per 1,000 credits is the minimum purchase. Volume brings the rate down to $35 per 5,000, $60 per 10,000 and $250 per 50,000.
+- Price: Email verification credits, pay-as-you-go and never expiring (re-verified 2026-12-04 on usebouncer.com/pricing, every amount unchanged; earlier reading 2026-10-13): $8 per 1,000 credits is the minimum purchase. Volume brings the rate down to $35 per 5,000, $60 per 10,000 and $250 per 50,000.
 
 ## Brand24
 - Review: https://marketingandsalessoftware.com/brand24-review.html
@@ -723,8 +723,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Grapevine
 - Review: https://marketingandsalessoftware.com/grapevine-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "$25/month. Free trial available". What we saw: The listing says $25/month with a free trial. The Shopify approval screen showed the plan Complete at $25,00 USD every 30 days with a 14-day…
-- Verdict: Grapevine: One plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier.
-- Price: (read 2026-09-10 on apps.shopify.com/grapevine) One plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier. There is no response limit and no per-response charge: unlimited post-purchase, NPS, CSAT and attribution responses are included at that price, on every Shopify plan.
+- Verdict: Grapevine: The self-serve plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier.
+- Price: (re-verified 2026-12-04 on apps.shopify.com/grapevine and grapevine-surveys.com/pages/pricing, see the note at the end for what changed; earlier reading: read 2026-09-10 on apps.shopify.com/grapevine) The self-serve plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier. There is no response limit and no per-response charge: unlimited post-purchase, NPS, CSAT…
 
 ## Guideflow
 - Review: https://marketingandsalessoftware.com/guideflow-review.html
@@ -1536,6 +1536,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Sender: The Free Forever plan costs nothing, needs no card. The cheapest paid price only covers 500 subscribers, fewer than the 2,500 on the free plan.
 - Price: (re-verified 2026-10-20; first read 2026-10-13 in a live browser on sender.net/pricing from a Netherlands connection, which shows euros, in both the annual and the monthly view with the FAQ opened; the US copy of the same page read the same night lists Standard at $108 a year, $75.60 the first year, and Professional at $180 a year, $126 the first year) Sender prices by the size of your list on a slider, and every…
 
+## SEO Space
+- Review: https://marketingandsalessoftware.com/seo-space-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: SEO Space: Three named tiers plus a free plan. Squarespace has been quietly absorbing the job this tool was invented for.
+- Price: (prices read 2026-09-16 and re-read unchanged on 2026-10-04 on seospace.co, where the plan cards and the page's own pricing script both carry the figures) Three named tiers plus a free plan. Billed monthly, which is the toggle's default, Starter is $18.99, Pro $49.99 and Expert $129.99 a month.
+
 ## Seobility
 - Review: https://marketingandsalessoftware.com/seobility-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The checker shows Additional markup as passed with the line No additional page markup was found, while a curl of the page shows 3 application/ld+json blocks (WebSite with a SearchAction, Organization with…
@@ -1614,6 +1620,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Sledge, Pro: $29.99 a month, 10,000 products indexed, 14 day free trial. We tested only the free development store setup.
 - Price: (price re-verified 2026-12-03 on apps.shopify.com/sledge: the free development store plan, Pro $29.99, Scale $89.99 and Accelerate $199 a month unchanged) (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial.
 
+## Smartli
+- Review: https://marketingandsalessoftware.com/smartli-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Smartli: The total due now read $0 with a button saying Claim Your Trial, and the page asked for a card or Google Pay.
+- Price: (read 2026-11-17 on apps.shopify.com/smartli-ai-product-description and in our own test that day; earlier: re-verified 2026-09-11 and re-read 2026-09-27 on smartli.ai/pricing; Monthly and Yearly tabs both unchanged since 5 Aug 2026) Monthly: Starter $39, Pro $59, Empire $99, Unicorn $299, each with a 7-day free trial. Switch to annual billing and Starter disappears from the table; the rest become Pro $24/mo…
+
 ## Smarty Discounts
 - Review: https://marketingandsalessoftware.com/smarty-discounts-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The app shows Free, Pro at $9.99 a month with unlimited discount rules, all discount types and a 7 day trial, and Custom at $99 a month. Our research lists Lite at $9.99 and Pro at $25.99 and says Buy X…
@@ -1654,7 +1666,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/spiky-ai-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Spiky.ai: On annual billing Plus is $15, Pro $24 and Premium $40 per user per month. The number to check first is the meeting cap, not the price.
-- Price: (re-verified 13 October 2026 on spiky.ai/en/pricing; unchanged since 31 Jul 2026) Read across both billing toggles. There is a genuine free tier, capped at 3 meetings per user per month.
+- Price: (re-verified 4 December 2026 on spiky.ai/en/pricing; unchanged since 31 Jul 2026, previously re-verified 13 October 2026) Read across both billing toggles. There is a genuine free tier, capped at 3 meetings per user per month.
 
 ## Spocket
 - Review: https://marketingandsalessoftware.com/spocket-review.html
@@ -1919,6 +1931,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: Text we checked: "$995/mo Billed Monthly". What we saw: The Growth upgrade card shows 15.000 Units for $995/mo Billed Monthly, the same as the recorded Growth plan of $995 for 15,000 units.
 - Verdict: VoiceDrop sells ringless voicemail by usage units. The callback rates on the page are the vendor's own and cannot be checked.
 - Price: (read 2026-11-15 on voicedrop.ai/pricing and the home page FAQ, US dollars a month) VoiceDrop sells ringless voicemail by usage units. Budget costs $95 a month for 500 units and 1,000 static voicemails, with one voice clone seat and no account manager.
+
+## VWO
+- Review: https://marketingandsalessoftware.com/vwo-review.html
+- Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: Start free trial on Web Experimentation & Rollout gave a trial at once, with the bar 30 days remaining; no card, no phone number and no call were asked. My Subscription showed MTU consumed 0 of 10K,…
+- Verdict: VWO: No price is published any more. Some users note the reporting breaks more often than pricier tools (though it doesn't affect the tests themselves).
+- Price: No price is published any more, and the site has moved. Re-read on 20 September 2026: vwo.com now answers HTTP 301 and redirects to wingify.com — vwo.com/pricing/ to wingify.com/pricing/, vwo.com/free-trial/ to wingify.com/free-trial/ — and the pricing page is titled "Pricing & Plans | Wingify Platform", with the products named Wingify Testing, Wingify Personalization and Wingify Insights and a site-wide banner…
 
 ## VyReel
 - Review: https://marketingandsalessoftware.com/vyreel-review.html

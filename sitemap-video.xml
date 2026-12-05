@@ -743,7 +743,7 @@ One practical hazard came out of the outage and has not gone away. While the app
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/e7JlyYfEqqg/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Grapevine Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The flat price is the whole pricing page, which cuts both ways. There is no free tier and no small plan, so from day fifteen the app costs $25 a month whether it collects four responses or forty thousand: a low-volume store pays the same as a high-volume one, and several of the nearest alternatives do publish a free plan. The second thing to weigh is access rather than price: the listing&#x27;s data section asks for customer data including sensitive, device and activity data, plus orders, staff accounts and the online store, which is a lot of reach for a survey tool and worth reading the privacy policy over. The evidence base is otherwise good for a Shopify app: launched 17 August 2017 by Union Works Apps in London, and 232 reviews on 13 October 2026 of which 225 are five-star and none below four.</video:description>
+      <video:description>For most stores the flat $25 Complete plan is the whole price list, which cuts both ways. There is no free tier and no small plan, so from day fifteen the app costs $25 a month whether it collects four responses or forty thousand: a low-volume store pays the same as a high-volume one, and several of the nearest alternatives do publish a free plan. The second thing to weigh is access rather than price: the listing&#x27;s data section asks for customer data including sensitive, device and activity data, plus orders, staff accounts and the online store, which is a lot of reach for a survey tool and worth reading the privacy policy over. The evidence base is otherwise good for a Shopify app: launched 17 August 2017 by Union Works Apps in London, and 232 reviews on 13 October 2026 of which 225 are five-star and none below four.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/e7JlyYfEqqg</video:player_loc>
     <video:publication_date>2026-09-29T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1598,6 +1598,20 @@ And treat the vendor&#x27;s headline claims as claims: the 20% AOV increase and 
       <video:description>We tested only the free development store setup. On a live store the app says customers see none of the tools until you pick a paid plan, so the free plan is a trial bench, not a free tier. The Pro approval screen showed a real $29.99 charge with no test note, so the paid features, AI search, bundles and upsells, stayed untested. The listing shows three paid plans and the app shows a fourth at $399. The app asks for wide store access at install.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/KZMwKVA5kls</video:player_loc>
     <video:publication_date>2026-12-04T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marketingandsalessoftware.com/smartli-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PNYGgE4zNGM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Smartli Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>Smartli bundles nine AI tools (copy, SEO, images, logos) into one suite, and that breadth is also the honest catch: each individual tool is competent rather than the best at its job, so a team that leans hard on one job may outgrow it toward a specialist. And like all AI copy, its product descriptions and ad copy need a human edit and a fact-check: never publish specs or claims it invents about your product. For a store that wants many content jobs handled cheaply in one place, it&#x27;s efficient.
+
+Two places tell different stories about trying it for free. The Shopify App Store listing, read on 27 October 2026, says &#x27;Free plan available&#x27; and shows a Free card that lists only 24/7 chat support, while smartli.ai/pricing shows four paid tiers and no free plan on either tab. A one-star review from an Australian store, edited 24 July 2024, says the advertised free account was not offered after installing and the app would not allow a test without choosing a plan. If a free tier matters to you, note that in our own test of 17 November 2026 the app offered no free route after installing and went to a card checkout on smartli.ai instead of a Shopify charge screen.
+
+The star average hides a split. Of 66 ratings, 53 are five stars and 4 are one star (4.0 overall), and the one- and two-star reviews are nearly all about billing rather than writing quality: a charge after cancelling inside the trial (May 2023), the free-account complaint above, and the November 2025 review about a $152 charge on the install day. Smartli&#x27;s terms add that a failed monthly payment may be retried on the same card until you cancel or change the payment method in your account settings, so an expired card does not end the subscription.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PNYGgE4zNGM</video:player_loc>
+    <video:publication_date>2026-08-24T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
