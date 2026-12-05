@@ -424,7 +424,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/content-raptor-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Content Raptor: Pro is $47 a month per site. The home page's endorsements, including a founder's quote comparing it with a $1,400-a-year Surfer bill.
-- Price: (read 2026-10-14 in a live browser on contentraptor.com/pricing, the home page, the about page and the terms and conditions last updated 15 May 2023) Three options. Hobby is free: a 7-day Pro trial, then your top 25 optimisation opportunities with 5 more each week.
+- Price: (re-verified 2026-12-05 on contentraptor.com/pricing and the home page, unchanged; read 2026-10-14 in a live browser on contentraptor.com/pricing, the home page, the about page and the terms and conditions last updated 15 May 2023) Three options. Hobby is free: a 7-day Pro trial, then your top 25 optimisation opportunities with 5 more each week.
 
 ## Convert
 - Review: https://marketingandsalessoftware.com/convert-review.html

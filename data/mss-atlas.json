@@ -2082,7 +2082,7 @@
    "entry_price": "$47",
    "entry_price_terms": "Pro · per site per month, billed monthly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-14 in a live browser on contentraptor.com/pricing, the home page, the about page and the terms and conditions last updated 15 May 2023) Three options. Hobby is free: a 7-day Pro trial, then your top 25 optimisation opportunities with 5 more each week. Pro is $47 a month per site: unlimited A/B tests, unlimited use of the content optimizer and the AI Rewrite tool, unlimited high-opportunity page recommendations, 150 tracked keywords per site updated daily, 100+ search languages and 300+ regions; the home page adds 3-year data retention, historic SerpRobot import and a WordPress integration. Enterprise is a custom package via sales, and the FAQ points sites beyond 20 to a custom plan. The pricing page advertises annual billing as 2 months free; we did not read an annual amount. The home page says the trial needs no credit card. The terms say all purchases are non-refundable; cancellation takes effect at the end of the paid term.",
+   "price_note": "(re-verified 2026-12-05 on contentraptor.com/pricing and the home page, unchanged; read 2026-10-14 in a live browser on contentraptor.com/pricing, the home page, the about page and the terms and conditions last updated 15 May 2023) Three options. Hobby is free: a 7-day Pro trial, then your top 25 optimisation opportunities with 5 more each week. Pro is $47 a month per site: unlimited A/B tests, unlimited use of the content optimizer and the AI Rewrite tool, unlimited high-opportunity page recommendations, 150 tracked keywords per site updated daily, 100+ search languages and 300+ regions; the home page adds 3-year data retention, historic SerpRobot import and a WordPress integration. Enterprise is a custom package via sales, and the FAQ points sites beyond 20 to a custom plan. The pricing page advertises annual billing as 2 months free; we did not read an annual amount. The home page says the trial needs no credit card. The terms say all purchases are non-refundable; cancellation takes effect at the end of the paid term.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -2090,7 +2090,7 @@
      "evidence_excerpt": null,
      "source_url": "https://contentraptor.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     },
     {
      "flag": "free_tier",
@@ -2098,12 +2098,12 @@
      "evidence_excerpt": null,
      "source_url": "https://contentraptor.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-05"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
-   "first_observed_at": "2026-10-14"
+   "price_verified_at": "2026-12-05",
+   "first_observed_at": "2026-12-05"
   },
   {
    "name": "Convert",
