@@ -2614,6 +2614,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/section-store-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/section-store.svg\" width=\"340\" height=\"81\" alt=\"Section Store hands-on test by Marketing &amp; Sales Software, 22 Nov 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "securify",
+  "name": "Securify",
+  "review_url": "https://marketingandsalessoftware.com/securify-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/securify.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#securify",
+  "tested_on": "2026-11-17",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 11",
+   "3 confirmed · 4 contradicted · 4 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Securify hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 11; 3 confirmed · 4 contradicted · 4 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/securify-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/securify.svg\" width=\"340\" height=\"115\" alt=\"Securify hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 11; 3 confirmed · 4 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "selixer",
   "name": "Selixer",
   "review_url": "https://marketingandsalessoftware.com/selixer-review.html",
