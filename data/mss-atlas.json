@@ -134,11 +134,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-17"
   },
   {
@@ -595,7 +595,7 @@
      "evidence_excerpt": "Core covers 5 seats, 4,000 AI credits a month, 50 brands followed without AI insights, 5 connected ad accounts, $500K of ad spend analysed a month, 5GB of asset storage, 3 brand profiles, 600 MCP cal…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-02"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "annual_lock",
@@ -603,11 +603,11 @@
      "evidence_excerpt": "(read 29 November 2026 on tryatria.com/pricing: the served HTML for annual billing and a browser render with Monthly selected; a Black Friday banner on the page said 'Offer ends Dec 1, 8:00 AM') Team…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-02"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-02",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": null
   },
   {
@@ -1229,11 +1229,11 @@
      "evidence_excerpt": "The pricing FAQ, read 30 November 2026, says subscription fees are generally non-refundable (with exceptions where the law requires it or by individual agreement), that you can cancel at any time, th…",
      "source_url": "https://brand24.com/prices/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-18"
+     "verified_at": "2026-12-06"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-18",
+   "price_verified_at": "2026-12-06",
    "first_observed_at": "2026-10-18"
   },
   {
@@ -2353,7 +2353,7 @@
    "entry_price": "$59",
    "entry_price_terms": "Pro (per user) · per user per month billed annually",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-26 on their own pricing page — note that dripify.io now redirects to dripify.com) Three tiers, priced per user: Pro $59 and Advanced $79 per user per month billed annually, plus an Enterprise tier that is quote-only. The $39 Basic tier we recorded in August is gone from the page as of the 13 November 2026 reading. Month to month the two paid tiers read $79 and $99 per user; both columns sit in the page and the FAQ repeats all four numbers in words. A 7-day free trial runs without a credit card. So the 'up to 35% off' the toggle advertises is real but front-loaded: you pay a year up front to get it, and the discount shrinks as you go up the range — about 25 percent on Pro and 20 on Advanced. What each tier buys is unusually consequential here. On the 10 October reading the page printed the daily quotas (75 connection requests, 100+ messages, 30 Sales Navigator InMails and 200+ profile views a day on Pro and Advanced); the 13 November pricing page no longer prints them. Unlimited drip campaigns start at Pro, which adds a dedicated inbox, CSV export and the webhook and HubSpot integrations, and Advanced adds multi-team management, advanced LinkedIn protection, lead tagging, step analytics and evergreen leads. Every tier includes 100 email-finder credits a month and the top-ups are priced openly: 1,000 credits $29, 2,000 $49, 5,000 $69, 10,000 $99. One seat connects one LinkedIn account, so five reps means five seats, and ten or more seats goes through sales. Re-read 10 October 2026: prices and daily quotas unchanged, and Pro now also lists an Open API and an MCP server. Re-read 13 November 2026: Basic is gone; Pro now lists built-in LinkedIn protection, 24/7 live support, an open API and an MCP server, and Advanced adds team management, advanced LinkedIn protection, lead tagging, step analytics, A/B testing and evergreen leads. A partner mail of 9 November 2026 said Dripify is now available on Pro and Advanced plans only, which matches the page.",
+   "price_note": "(re-verified 2026-08-26 on their own pricing page — note that dripify.io now redirects to dripify.com) Three tiers, priced per user: Pro $59 and Advanced $79 per user per month billed annually, plus an Enterprise tier that is quote-only. The $39 Basic tier we recorded in August is gone from the page as of the 13 November 2026 reading. Month to month the two paid tiers read $79 and $99 per user; both columns sit in the page and the FAQ repeats all four numbers in words. A 7-day free trial runs without a credit card. So the 'up to 35% off' the toggle advertises is real but front-loaded: you pay a year up front to get it, and the discount shrinks as you go up the range — about 25 percent on Pro and 20 on Advanced. What each tier buys is unusually consequential here. On the 10 October reading the page printed the daily quotas (75 connection requests, 100+ messages, 30 Sales Navigator InMails and 200+ profile views a day on Pro and Advanced); the 13 November pricing page no longer prints them. Unlimited drip campaigns start at Pro, which adds a dedicated inbox, CSV export and the webhook and HubSpot integrations, and Advanced adds multi-team management, advanced LinkedIn protection, lead tagging, step analytics and evergreen leads. Every tier includes 100 email-finder credits a month and the top-ups are priced openly: 1,000 credits $29, 2,000 $49, 5,000 $69, 10,000 $99. One seat connects one LinkedIn account, so five reps means five seats, and ten or more seats goes through sales. Re-read 10 October 2026: prices and daily quotas unchanged, and Pro now also lists an Open API and an MCP server. Re-read 13 November 2026: Basic is gone (the Dripify help centre, Product Update: October 2026, read 6 December 2026, says it is no longer available for new subscriptions, while existing Basic subscribers keep it as long as their subscription stays active); Pro now lists built-in LinkedIn protection, 24/7 live support, an open API and an MCP server, and Advanced adds team management, advanced LinkedIn protection, lead tagging, step analytics, A/B testing and evergreen leads. Refunds, per the Dripify terms and conditions read on 6 December 2026: monthly purchases are non-refundable, and an annual plan is refundable within 24 hours after payment if the subscription is unused; we have not tested a refund. A partner mail of 9 November 2026 said Dripify is now available on Pro and Advanced plans only, which matches the page.",
    "flags": [
     {
      "flag": "per_seat",
@@ -2800,7 +2800,7 @@
      "evidence_excerpt": "(re-read 2026-11-22 with a plain fetch of apps.shopify.com/essential-pre-order, which now carries the listing; the essential-preorder address gave a 404 that day: Free and the three paid plans, their…",
      "source_url": "https://apps.shopify.com/essential-pre-order",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-03"
     },
     {
      "flag": "free_tier",
@@ -2808,11 +2808,11 @@
      "evidence_excerpt": "Free covers 25 pre-orders and 300 back-in-stock notifications a month, with unlimited Notify me sign-ups, automated pre-orders and restock alerts, variant-level campaigns, full and partial payments, …",
      "source_url": "https://apps.shopify.com/essential-pre-order",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-22"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-22",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-22"
   },
   {
@@ -3461,11 +3461,11 @@
      "evidence_excerpt": null,
      "source_url": "https://gempages.net/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-19"
+     "verified_at": "2026-12-03"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-19",
+   "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-11-28"
   },
   {
