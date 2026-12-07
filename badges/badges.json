@@ -2366,6 +2366,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/rapid-search-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/rapid-search.svg\" width=\"340\" height=\"115\" alt=\"Rapid Search hands-on test by Marketing &amp; Sales Software, 16 Nov 2026: Vendor claims checked 5; 3 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "replo",
+  "name": "Replo",
+  "review_url": "https://marketingandsalessoftware.com/replo-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/replo.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#replo",
+  "tested_on": "2026-12-07",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Replo hands-on test by Marketing & Sales Software, 7 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/replo-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/replo.svg\" width=\"340\" height=\"81\" alt=\"Replo hands-on test by Marketing &amp; Sales Software, 7 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "reply-io",
   "name": "Reply.io",
   "review_url": "https://marketingandsalessoftware.com/reply-io-review.html",
