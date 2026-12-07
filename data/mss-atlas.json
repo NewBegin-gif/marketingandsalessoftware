@@ -1636,7 +1636,7 @@
    "entry_price": "$16.99",
    "entry_price_terms": "Growth · Growth for up to 100 orders a month, as the in-app pricing table…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-21 in the Cartly app and on apps.shopify.com/cartly-cart-drawer-upsell) Free for the first 20 lifetime orders. Growth is $16.99 a month for up to 100 orders, $24.99 for 101 to 300, $49.99 for 301 to 750, $84.99 for 751 to 1,500, $114.99 for 1,501 to 3,000 and $144.99 for 3,001 to 5,000, then $199.99 above 5,000 orders, with a 14 day free trial. Enterprise is a fixed $199.99 a month with no usage fees. All plans are free on development stores. On our development store Shopify showed Growth as a test charge of $16.99 every 30 days with a spending limit of $199.99 per 30 days, and we paid nothing.",
+   "price_note": "(older rates from the Cartly app, read 2026-11-21) Free for the first 20 lifetime orders. Growth was $16.99 a month for up to 100 orders, $24.99 for 101 to 300, $49.99 for 301 to 750, $84.99 for 751 to 1,500, $114.99 for 1,501 to 3,000 and $144.99 for 3,001 to 5,000, then $199.99 above 5,000 orders, with a 14 day free trial. Enterprise was a fixed $199.99 a month with no usage fees. All plans were free on development stores. On our development store Shopify showed Growth as a test charge of $16.99 every 30 days with a spending limit of $199.99 per 30 days, and we paid nothing. The public Shopify listing showed only “Free” under Pricing on 3 December 2026.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-21",
