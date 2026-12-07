@@ -244,7 +244,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/bold-subscriptions-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Bold Subscriptions: Grow is $49.99 a month plus 1%, and Scale is $74.99 a month plus 0.9%. Bold Subscriptions never stops charging a percentage.
-- Price: (read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/bold-subscriptions, prices in USD) Three plans, each a monthly fee plus a transaction fee, and each with a 30-day free trial. Launch is $24.99 a month plus a 2% transaction fee and already includes the working core: subscription maximizers, customizable frequencies, order-based and fixed-date billing, dunning, prepaid subscriptions, unlimited…
+- Price: (read 2026-12-07 on the Shopify App Store listing and the Bold Help Center, prices in USD) The listing shows three plans. First-time installs get a 30-day waiver of the monthly fee on Launch, Grow and Scale.
 
 ## Bold Upsell
 - Review: https://marketingandsalessoftware.com/bold-upsell-review.html
@@ -1150,7 +1150,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/optizen-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Optizen: Extra credits are $2 each, sold in bundles of $2, $10, $20 and $40. In our own test on 17 November 2026 the app installed but would not open.
-- Price: (prices read 2026-08-31 on apps.shopify.com/optizen-video-upsell; re-read 2026-09-17 and 2026-10-05, every amount unchanged) Three tiers, billed in USD. Free gives one active video upsell campaign, up to 5 conversions and bundles, YouTube or Vimeo videos only and all available placements, with a 7-day free trial.
+- Price: (prices read 2026-08-31 on apps.shopify.com/optizen-video-upsell; re-read 2026-09-17, 2026-10-05 and 2026-12-07, every listed amount unchanged) Three tiers, billed in USD. Free gives one active video upsell campaign, up to 5 conversions and bundles, YouTube or Vimeo videos only and all available placements, with a 7-day free trial.
 
 ## Outgrow
 - Review: https://marketingandsalessoftware.com/outgrow-review.html
@@ -1534,7 +1534,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/seller-snap-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Seller Snap: Starter is $100 a month on annual billing only. Read the caps before you read the prices, because the caps are what you are actually buying.
-- Price: (re-verified 2026-10-07 on their own pricing page, both the monthly and the annual column; unchanged on 2026-10-15) There are four tiers, and the axis that sets your price is capacity, not features. Starter is $100 a month on annual billing only: 1,000 SKUs, one marketplace, one user and up to $15K a month in revenue.
+- Price: (re-verified 2026-10-07 on their own pricing page, both the monthly and the annual column; amounts checked again on 2026-10-15 and 2026-12-07) There are four tiers, and the axis that sets your price is capacity, not features. Starter is $100 a month on annual billing only: 1,000 SKUs, one marketplace, one user and up to $15K a month in revenue.
 
 ## Sellfy
 - Review: https://marketingandsalessoftware.com/sellfy-review.html
