@@ -1702,7 +1702,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/squatio-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Squatio: Pro is $49 a month billed yearly or $59 monthly, with up to two extra seats at $19 each, 1,500 credits. Our test left the accuracy of the data open.
-- Price: (read 2026-12-07 in a browser on squatio.com/amazon-seller-software-pricing.php, prices in US dollars as shown) Squatio has four plans. Starter is $24 a month billed yearly or $29 monthly, with one seat, 600 research credits a month, keyword search, niche research, a product database, ASIN lookups, reverse ASIN, CSV exports and a Chrome extension.
+- Price: (price re-verified 2026-12-08 on squatio.com/amazon-seller-software-pricing.php, in US dollars) Squatio has four plans. Starter is $24 a month billed yearly or $29 monthly, with one seat, 600 research credits a month, keyword search, niche research, a product database, ASIN lookups, reverse ASIN, CSV exports and a Chrome extension.
 
 ## Stackable
 - Review: https://marketingandsalessoftware.com/stackable-review.html
