@@ -2226,6 +2226,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/post-purchase-upsell-hero-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/post-purchase-upsell-hero.svg\" width=\"340\" height=\"115\" alt=\"Post Purchase Upsell Hero hands-on test by Marketing &amp; Sales Software, 16 Nov 2026: Vendor claims checked 6; 2 confirmed · 1 contradicted · 3 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "postplanify",
+  "name": "Postplanify",
+  "review_url": "https://marketingandsalessoftware.com/postplanify-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/postplanify.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#postplanify",
+  "tested_on": "2026-12-08",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Postplanify hands-on test by Marketing & Sales Software, 8 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/postplanify-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/postplanify.svg\" width=\"340\" height=\"81\" alt=\"Postplanify hands-on test by Marketing &amp; Sales Software, 8 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "postscript",
   "name": "Postscript",
   "review_url": "https://marketingandsalessoftware.com/postscript-review.html",
