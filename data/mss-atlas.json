@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 360 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 361 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 360,
-  "flags": 547,
+  "tools": 361,
+  "flags": 549,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1891,7 +1891,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Solo, per user · per month, billed month to month",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits. Re-read 30 November 2026: the twelve amounts are unchanged and each plan now states the annual saving ('Save $120/yr' on Solo, $168 per user on Essentials, $120 per user on Growth and Scale, which matches the monthly and annual prices). New on the page: every plan includes 'AI connections via MCP' to connect ChatGPT, Claude and other compatible AI tools to the CRM, and Close offers 'free migration help for standard moves from HubSpot, Salesforce, Pipedrive, and other CRMs', while 'Complex migrations, such as multiple systems, heavy cleanup, or custom requirements, may include professional services fees.' New seats are prorated.",
+   "price_note": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits. Re-read 30 November 2026: the twelve amounts are unchanged and each plan now states the annual saving ('Save $120/yr' on Solo, $168 per user on Essentials, $120 per user on Growth and Scale, which matches the monthly and annual prices). New on the page: every plan includes 'AI connections via MCP' to connect ChatGPT, Claude and other compatible AI tools to the CRM, and Close offers 'free migration help for standard moves from HubSpot, Salesforce, Pipedrive, and other CRMs', while 'Complex migrations, such as multiple systems, heavy cleanup, or custom requirements, may include professional services fees.' New seats are prorated. Re-read 8 December 2026 on close.com/pricing.md: the twelve amounts are unchanged (Solo $19 monthly or $9 annual, Essentials $49 or $35, Growth $109 or $99, Scale $149 or $139 per user a month), with 500, 1,000, 1,500 and 2,000 included AI credits per user a month, the 14-day trial without a card and the 30-day money-back guarantee.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1899,7 +1899,7 @@
      "evidence_excerpt": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9,…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     },
     {
      "flag": "usage_metered",
@@ -1907,7 +1907,7 @@
      "evidence_excerpt": "No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the pa…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     },
     {
      "flag": "addons_extra",
@@ -1915,11 +1915,11 @@
      "evidence_excerpt": null,
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-08",
    "first_observed_at": "2026-11-19"
   },
   {
@@ -6342,6 +6342,30 @@
    "first_observed_at": "2026-11-25"
   },
   {
+   "name": "Postplanify",
+   "category": "Marketing",
+   "domain": "postplanify.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/postplanify-review/",
+   "from_price_usd_mo": 99.0,
+   "entry_price": "$99",
+   "entry_price_terms": "Growth · per month billed monthly for 3 client workspaces and 15 social profiles…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-08 on postplanify.com/pricing, USD) Priced per client workspace, with unlimited users and unlimited scheduled posts on every plan. Monthly: Growth $99 for 3 workspaces and 15 social profiles, Premium $199 for 5 workspaces and 30 profiles, Scale $399 for 10 workspaces and 80 profiles. The yearly view (save 20%) showed $79, $159 and $319 a month, billed $948, $1,908 and $3,828 a year. Each extra workspace starts at $29, and social accounts per workspace are 5, 6 and 8. Every plan has a free 14-day trial; the homepage FAQ says a credit card is required. AI image credits are 200, 400 and 800 a month. Premium adds approvals, advanced analytics, client reports and DM automations; white label is Scale only. In the app, Growth with 5 workspaces showed $157 a month. The homepage says refunds within 14 days; the terms say fees are non-refundable without a separate refund policy.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "AI image credits are 200, 400 and 800 a month.",
+     "evidence_excerpt": null,
+     "source_url": "https://postplanify.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-08"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
+  },
+  {
    "name": "Postscript",
    "category": "SEO & Marketing",
    "domain": "postscript.io",
@@ -8386,7 +8410,7 @@
    "entry_price": "$24",
    "entry_price_terms": "Starter (billed yearly) · billed yearly, $29 billed monthly, 1 seat, 600 research credits",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-07 in a browser on squatio.com/amazon-seller-software-pricing.php, prices in US dollars as shown) Squatio has four plans. Starter is $24 a month billed yearly or $29 monthly, with one seat, 600 research credits a month, keyword search, niche research, a product database, ASIN lookups, reverse ASIN, CSV exports and a Chrome extension. Pro is $49 a month billed yearly or $59 monthly, with up to two extra seats at $19 each, 1,500 credits, AI PPC optimisation, Elite Intelligence and a Chrome and Firefox extension. Elite is $99 billed yearly or $119 monthly, with up to four extra seats at $29, 4,000 credits, unlimited ASIN lookups and priority support. Agency is $199 billed yearly or $249 monthly, with up to nine extra seats at $39, 10,000 credits, a dedicated account manager and custom onboarding. Every signup starts with a 7-day free trial with full access and no credit card.",
+   "price_note": "(price re-verified 2026-12-08 on squatio.com/amazon-seller-software-pricing.php, in US dollars) Squatio has four plans. Starter is $24 a month billed yearly or $29 monthly, with one seat, 600 research credits a month, keyword search, niche research, a product database, ASIN lookups, reverse ASIN, CSV exports and a Chrome extension. Pro is $49 a month billed yearly or $59 monthly, with up to two extra seats at $19 each, 1,500 credits, AI PPC optimisation, Elite Intelligence and a Chrome and Firefox extension. Elite is $99 billed yearly or $119 monthly, with up to four extra seats at $29, 4,000 credits, unlimited ASIN lookups and priority support. Agency is $199 billed yearly or $249 monthly, with up to nine extra seats at $39, 10,000 credits, a dedicated account manager and custom onboarding. Every signup starts with a 7-day free trial with full access and no credit card.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -8394,12 +8418,12 @@
      "evidence_excerpt": "Starter is $24 a month billed yearly or $29 monthly, with one seat, 600 research credits a month, keyword search, niche research, a product database, ASIN lookups, reverse ASIN, CSV exports and a Chr…",
      "source_url": "https://www.squatio.com/amazon-seller-software-pricing.php",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-07"
+     "verified_at": "2026-12-08"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-07",
-   "first_observed_at": "2026-12-07"
+   "price_verified_at": "2026-12-08",
+   "first_observed_at": "2026-12-08"
   },
   {
    "name": "Stackable",
