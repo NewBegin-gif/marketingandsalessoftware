@@ -285,8 +285,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Brandye
 - Review: https://marketingandsalessoftware.com/brandye-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Generate Quiz with AI". What we saw: The first Generate gave an error (Couldn't generate your quiz); the second try with our own goal worked in about 10 seconds and gave a flow of 7…
-- Verdict: Brandye: Every plan includes the product quiz, the AI shopping assistant and AI product questions. Read the free plan as a trial, not a tier.
-- Price: (read 2026-10-02 and re-verified unchanged 2026-11-12 on brandye.com/pricing and on apps.shopify.com/brandye-quiz-ai-recommendation) Every plan includes the product quiz, the AI shopping assistant and AI product questions; the tiers differ in how many quiz submissions and chats you get and how long your data is kept. Free covers up to 100 quiz submissions and 100 chats in total, lifetime rather than per month,…
+- Verdict: Brandye: Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000. Read the free plan as a trial, not a tier.
+- Price: (plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month and how long data is kept. One activation is one full chat…
 
 ## Bread & Butter
 - Review: https://marketingandsalessoftware.com/bread-butter-review.html
