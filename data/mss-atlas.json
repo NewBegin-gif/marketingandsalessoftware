@@ -1259,22 +1259,22 @@
    "review_url": "https://aibuildermarketplace.com/b2b/brandye-review/",
    "from_price_usd_mo": 19.0,
    "entry_price": "$19",
-   "entry_price_terms": "Starter · per month for 200 quiz submissions and 500 chats a month, 30 days…",
+   "entry_price_terms": "Starter · per month for 400 activations a month…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-02 and re-verified unchanged 2026-11-12 on brandye.com/pricing and on apps.shopify.com/brandye-quiz-ai-recommendation) Every plan includes the product quiz, the AI shopping assistant and AI product questions; the tiers differ in how many quiz submissions and chats you get and how long your data is kept. Free covers up to 100 quiz submissions and 100 chats in total, lifetime rather than per month, with 15 days of data. Starter is $19 a month for 200 submissions and 500 chats a month with 30 days of data. Booster is $49 a month for 500 submissions and 1,500 chats with 60 days. Growth is $129 a month for 1,000 submissions and 3,000 chats with 90 days. Those four are the only plans on the Shopify listing, which shows yearly prices of $190 for Starter, $470.40 for Booster and $1,238.40 for Growth, and a 14-day free trial on each paid plan. The vendor's own pricing page adds two higher tiers the listing does not show: Scale at $249 a month for 2,500 submissions and 6,000 chats, and Brand at $599 a month for 6,000 submissions and 15,000 chats, both with 90 days of data, plus Enterprise on request; it advertises 20% off for yearly billing. We could not tell from either page whether Scale and Brand are billed through Shopify like the listed plans; Brandye's help centre (article published 12 August 2026, read 12 November 2026) says only that Brandye is billed through Shopify, without singling out those two. Listed charges are in USD, billed through Shopify every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 12 reviews, none of them critical (13, all five stars, on 12 November 2026).",
+   "price_note": "(plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month and how long data is kept. One activation is one full chat conversation, however many messages, or one quiz submission, and chats and quizzes draw on the same allowance. Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing). Starter is $19 a month for 400 activations with 30 days of data. Growth is $49 for 1,000 with 60 days. Pro is $89 for 2,000 with 90 days. Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000, all with unlimited data history; Enterprise is custom above 11,000. Paid plans have a 14-day free trial, and yearly billing is 20% off (the Shopify listing shows $182.40, $470.40 and $854.40 a year for Starter, Growth and Pro). On paid plans you can switch on extra activations at $0.10 each, capped at the plan's monthly price. The Shopify listing shows only Free, Starter, Growth and Pro; the vendor's pricing page adds Advanced, Business, Scale and Enterprise. Brandye is billed through Shopify, in USD every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 13 reviews, all five stars (read 9 Dec 2026).",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "Free covers up to 100 quiz submissions and 100 chats in total, lifetime rather than per month, with 15 days of data.",
+     "evidence": "Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing).",
      "evidence_excerpt": null,
      "source_url": "https://brandye.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-12"
+     "verified_at": "2026-12-09"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-12",
-   "first_observed_at": "2026-10-02"
+   "price_verified_at": "2026-12-09",
+   "first_observed_at": null
   },
   {
    "name": "Bread & Butter",
