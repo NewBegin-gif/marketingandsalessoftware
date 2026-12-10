@@ -2896,7 +2896,7 @@
    "entry_price": "$6.99",
    "entry_price_terms": "Starter · per month for up to 10,000 timer views, or $67.08 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/essential-countdown-timer and in our own test the same day; read 2026-09-28 and 2026-10-21 there, on essential-apps.com/countdown-timer and in the vendor's help article on timer views) Four plans priced on monthly timer views. Free covers up to 1,000 views a month with unlimited product-page and top-bar timers. Starter is $6.99 a month, or $67.08 a year at a stated 20% saving, for up to 10,000 views, and adds landing-page timers and scheduled and recurring timers. Essential is $9.99 a month or $95.88 a year for up to 50,000 views, and adds cart timers, email timers, placing timers by product tag and geo-targeting. Professional is $29.99 a month or $287.88 a year for unlimited views and every premium feature. Paid plans carry a 7-day free trial, and the vendor's own site adds a 30-day money-back guarantee. A view is counted every time a timer loads, not once per visitor. There is no overage charge: past the limit you get an email, and if you do not upgrade within 3 days every published timer is unpublished until views reset on the 1st of the month. All charges are in USD, billed through Shopify every 30 days. Developer Essential Apps, with an address in Vilnius, Lithuania; the listing gives a launch date of 10 February 2022 and showed 1,721 reviews on 21 October 2026 and 1,736 at 5.0 on 17 November 2026. In our own test that day the app's plan page showed the same amounts, monthly and yearly, and Shopify's approval screen for Starter asked for a payment method.",
+   "price_note": "(read 2026-11-17 on apps.shopify.com/essential-countdown-timer and in our own test the same day; read 2026-09-28 and 2026-10-21 there, on essential-apps.com/countdown-timer and in the vendor's help article on timer views) Four plans priced on monthly timer views. Free covers up to 1,000 views a month with unlimited product-page and top-bar timers. Starter is $6.99 a month, or $67.08 a year at a stated 20% saving, for up to 10,000 views, and adds landing-page timers and scheduled and recurring timers. Essential is $9.99 a month or $95.88 a year for up to 50,000 views, and adds cart timers, email timers, placing timers by product tag and geo-targeting. Professional is $29.99 a month or $287.88 a year for unlimited views and every premium feature. Paid plans carry a 7-day free trial, and the vendor's own site adds a 30-day money-back guarantee. A view is counted every time a timer loads, not once per visitor. There is no overage charge: past the limit you get an email, and if you do not upgrade within 3 days every published timer is unpublished until views reset on the 1st of the month. All charges are in USD, billed through Shopify every 30 days. Developer Essential Apps, with an address in Vilnius, Lithuania; the listing gives a launch date of 10 February 2022 and showed 1,721 reviews on 21 October 2026 and 1,736 at 5.0 on 17 November 2026. In our own test that day the app's plan page showed the same amounts, monthly and yearly, and Shopify's approval screen for Starter asked for a payment method. The Shopify listing was checked again on 10 December 2026. Monthly and annual prices, view limits and the 7 day trials were unchanged.",
    "flags": [
     {
      "flag": "free_tier",
@@ -2904,11 +2904,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/essential-countdown-timer",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-10",
    "first_observed_at": "2026-11-17"
   },
   {
@@ -9193,7 +9193,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Growth · per month for 300 synced orders, $0.05 per extra order, with Shopify's…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/track123 and in our own test the same day; read 2026-09-27 and 2026-10-21 there and in the vendor's pricing article on intercom.help/track123, dated 14 July 2026) Three published plans plus Enterprise, priced on synced orders a month; customer lookups are unlimited on every plan. Starter is free for 50 orders a month, and orders past that do not sync until the next billing cycle. Growth starts at $9 a month or $84 a year for 300 orders, with 700 orders at $19 ($180 a year) and 1,000 at $29 ($276 a year). Advanced starts at $49 a month or $468 a year for 2,000 orders and climbs through 3,000 ($69), 5,000 ($99), 7,000 ($129), 10,000 ($179), 15,000 ($249) and 20,000 ($299), then 25,000 ($349), 30,000 ($399), 35,000 ($449), 40,000 ($499) and 45,000 ($549), up to $599 a month, or $5,748 a year, for 50,000 orders. Above 50,000 orders Enterprise is quoted on request. The pricing article says every order past the allowance costs $0.05 on monthly billing, while on annual billing there is no overage and new orders stop syncing until you upgrade. The listing and the app's billing page (17 November 2026) print “$0.05 per extra order” on Growth and Advanced without separating monthly from annual billing, so confirm which applies before you pay yearly. The Shopify listing shows only the first rung of Growth and of Advanced; the full ladder is in the pricing article. Growth and Advanced carry a 7 day free trial, once per store. In our own test on 17 November 2026 Shopify's approval screen for Growth showed $9 every 30 days and, beside it, an app spending limit of up to $30 per 30 days for charges based on use, room for 600 extra orders, and asked for a payment method; the app's billing page listed Enterprise as custom for 100,000+ orders a month. All charges are in USD through Shopify's billing, every 30 days.",
+   "price_note": "(read 2026-11-17 on apps.shopify.com/track123 and in our own test the same day; read 2026-09-27 and 2026-10-21 there and in the vendor's pricing article on intercom.help/track123, dated 14 July 2026) Three published plans plus Enterprise, priced on synced orders a month; customer lookups are unlimited on every plan. Starter is free for 50 orders a month, and orders past that do not sync until the next billing cycle. Growth starts at $9 a month or $84 a year for 300 orders, with 700 orders at $19 ($180 a year) and 1,000 at $29 ($276 a year). Advanced starts at $49 a month or $468 a year for 2,000 orders and climbs through 3,000 ($69), 5,000 ($99), 7,000 ($129), 10,000 ($179), 15,000 ($249) and 20,000 ($299), then 25,000 ($349), 30,000 ($399), 35,000 ($449), 40,000 ($499) and 45,000 ($549), up to $599 a month, or $5,748 a year, for 50,000 orders. Advanced continues at 60,000 orders ($699 a month or $6,708 a year), 70,000 ($799 or $7,668), 80,000 ($899 or $8,628), 90,000 ($999 or $9,588) and 100,000 ($1,099 or $10,548). For a larger plan, Track123 asks buyers to contact support. The pricing article says every order past the allowance costs $0.05 on monthly billing, while on annual billing there is no overage and new orders stop syncing until you upgrade. The listing and the app's billing page (17 November 2026) print “$0.05 per extra order” on Growth and Advanced without separating monthly from annual billing, so confirm which applies before you pay yearly. The Shopify listing shows only the first rung of Growth and of Advanced; the full ladder is in the pricing article. Growth and Advanced carry a 7 day free trial, once per store. In our own test on 17 November 2026 Shopify's approval screen for Growth showed $9 every 30 days and, beside it, an app spending limit of up to $30 per 30 days for charges based on use, room for 600 extra orders, and asked for a payment method; the app's billing page listed Enterprise as custom for 100,000+ orders a month. All charges are in USD through Shopify's billing, every 30 days. Rechecked on 10 December 2026. The Shopify listing and Track123 Help agree on the Growth and Advanced starting prices. The help article lists fixed prices up to 100,000 monthly orders.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -9201,7 +9201,7 @@
      "evidence_excerpt": null,
      "source_url": "https://intercom.help/track123/en/articles/5920187-track123-pricing-plan",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "annual_lock",
@@ -9209,7 +9209,7 @@
      "evidence_excerpt": null,
      "source_url": "https://intercom.help/track123/en/articles/5920187-track123-pricing-plan",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "free_tier",
@@ -9217,11 +9217,11 @@
      "evidence_excerpt": "The pricing article says annual plans have no overage, though the listing and the app's billing page print the 5 cent rate on both cycles without that distinction: once the allowance is used up, new …",
      "source_url": "https://intercom.help/track123/en/articles/5920187-track123-pricing-plan",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-10",
    "first_observed_at": "2026-11-17"
   },
   {
