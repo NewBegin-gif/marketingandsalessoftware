@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 361 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 362 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 361,
-  "flags": 547,
+  "tools": 362,
+  "flags": 548,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1237,19 +1237,19 @@
    "entry_price": "$479",
    "entry_price_terms": "Starter · flat monthly service fee for one website and one primary business…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-24 on brandify.io/aeo/pricing/, brandify.io/brandify-reveal/pricing/, brandify.io/pricing/ and brandify.io/aeo/faq/) Brandify sells a service, not software you log in to and run. The SEO + AEO + GEO plans are monthly and month-to-month: Starter $479 improves one existing page a month, tracks up to 10 AI-search prompts and does up to 10 directory and citation listings; Growth $799 adds four new or substantially rewritten pages or blog posts a month, up to 50 prompts and up to 50 listings, and website redesign when needed within an agreed scope (redesign pages count toward the four); Dominance $1,599 raises that to eight pieces a month and 100 prompts and includes ChatGPT ads setup and management. Every plan includes Google Business Profile management for one primary profile, Google Analytics setup and review, social post concepts (4, 8 or 12 a month), a review-request kit and review replies (up to 5, 10 or 20 a month). Pricing assumes one website and one primary business entity; multi-location, franchise, ecommerce or enterprise sites may need a custom scope. Google Search management is $250 a month plus $250 setup on every plan, ChatGPT ads management the same on Starter and Growth, and ad spend is paid separately to the platform. Brandify Reveal, a visitor-attribution and identity-resolution platform, is $499 (Starter), $799 (Growth) or $1,199 (Pro) a month, with custom pricing for Enterprise and agencies; the page says it is priced as a platform, not per lead. Audience-first advertising (CTV, display, search, social, audio, geofencing) is quoted per campaign. Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799, Dominance $1,599, the $250 ads add-ons and Reveal at $499, $799 and $1,199 a month are unchanged. The comparison table adds that every plan starts with up to 3 priority pages optimized, that Dominance keeps the Growth allowance of up to 50 directory and citation listings a month, that Starter gets redesign only as separately scoped work, and that one separately bought ads platform costs $500 in the first month and $250 a month after that.",
+   "price_note": "(read 2026-10-24 on brandify.io/aeo/pricing/, brandify.io/brandify-reveal/pricing/, brandify.io/pricing/ and brandify.io/aeo/faq/) Brandify sells a service, not software you log in to and run. The SEO + AEO + GEO plans are monthly and month-to-month: Starter $479 improves one existing page a month, tracks up to 10 AI-search prompts and does up to 10 directory and citation listings; Growth $999 adds four new or substantially rewritten pages or blog posts a month, up to 50 prompts and up to 50 listings, and website redesign when needed within an agreed scope (redesign pages count toward the four); Dominance $1,599 raises that to eight pieces a month and 100 prompts and includes ChatGPT ads setup and management. Every plan includes Google Business Profile management for one primary profile, Google Analytics setup and review, social post concepts (4, 8 or 12 a month), a review-request kit and review replies (up to 5, 10 or 20 a month). Pricing assumes one website and one primary business entity; multi-location, franchise, ecommerce or enterprise sites may need a custom scope. Google Search management is $250 a month plus $250 setup on every plan, ChatGPT ads management the same on Starter and Growth, and ad spend is paid separately to the platform. Brandify Reveal, a visitor-attribution and identity-resolution platform, is $499 (Starter), $799 (Growth) or $1,199 (Pro) a month, with custom pricing for Enterprise and agencies; the page says it is priced as a platform, not per lead. Audience-first advertising (CTV, display, search, social, audio, geofencing) is quoted per campaign. Re-read on 10 December 2026 with a plain fetch of brandify.io/aeo/pricing/ and brandify.io/pricing/: Growth is now $999 a month (it was $799 when we read it on 13 November 2026); Starter $479 and Dominance $1,599 are unchanged, and Growth still lists four new or substantially rewritten pages, up to 50 tracked AI prompts and up to 50 directory listings a month. Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799 (then), Dominance $1,599, the $250 ads add-ons and Reveal at $499, $799 and $1,199 a month are unchanged. The comparison table adds that every plan starts with up to 3 priority pages optimized, that Dominance keeps the Growth allowance of up to 50 directory and citation listings a month, that Starter gets redesign only as separately scoped work, and that one separately bought ads platform costs $500 in the first month and $250 a month after that.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799, Dominance $1,599, the $250 ads add-ons and Reveal at $499, $799 and $1,199 a month are unchanged.",
-     "evidence_excerpt": "Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799, Dominance $1,599, the $250 ads add-ons and Reveal at $4…",
+     "evidence": "Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799 (then), Dominance $1,599, the $250 ads add-ons and Reveal at $499, $799 and $1,199 a month are unchanged.",
+     "evidence_excerpt": "Re-read on 13 November 2026 with a plain fetch of brandify.io/aeo/pricing/, the Reveal pricing page and the AEO FAQ: Starter $479, Growth $799 (then), Dominance $1,599, the $250 ads add-ons and Revea…",
      "source_url": "https://brandify.io/aeo/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-13"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-13",
+   "price_verified_at": "2026-12-10",
    "first_observed_at": "2026-10-24"
   },
   {
@@ -2176,6 +2176,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-18",
    "first_observed_at": "2026-10-10"
+  },
+  {
+   "name": "DataForSEO",
+   "category": "Developer Tools",
+   "domain": "dataforseo.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/dataforseo-review/",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "see_details",
+   "price_note": "(read 2026-12-09 on dataforseo.com/pricing and dataforseo.com/pricing/serp/google-organic-serp-api, USD) Pay as you go, no subscriptions, funds do not expire, minimum account top-up $50, $1 trial credit for new accounts. Google Organic SERP: Standard queue $0.0006 per SERP ($0.60 per 1,000, about 5 minutes, target 45 minutes), Priority queue $0.0012 ($1.20 per 1,000, up to 1 minute), Live $0.002 ($2.00 per 1,000, up to 6 seconds). Each extra 10 results of depth adds one more base price, and depth rounds up to the next ten. The overview page lists SERP API from $0.0006 per SERP and Keywords Data API from $0.0012 per task. Example: 1,000 Live SERPs of 10 results cost $2.00; at 100 results each, $20.00. Terms of service (updated 12 June 2026): 30-day refund on first-time API credit purchases only. Our test call on 9 December 2026 was billed 0.002 USD.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "Terms of service (updated 12 June 2026): 30-day refund on first-time API credit purchases only.",
+     "evidence_excerpt": null,
+     "source_url": "https://dataforseo.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-09"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-09",
+   "first_observed_at": "2026-12-09"
   },
   {
    "name": "DataHawk",
@@ -6282,11 +6306,11 @@
    "category": "Growth & Revenue",
    "domain": "postpurchaseupsellhero.com",
    "review_url": "https://aibuildermarketplace.com/b2b/post-purchase-upsell-hero-review/",
-   "from_price_usd_mo": 19.0,
-   "entry_price": "$19",
-   "entry_price_terms": "Pay on Extra Sales · per month, plus 2.5% of the first $20,000 of monthly upsell revenue",
+   "from_price_usd_mo": 19.99,
+   "entry_price": "$19.99",
+   "entry_price_terms": "Minimal · per month, plus 2.5% of the first $20,000 of monthly upsell revenue",
    "pricing_status": "public",
-   "price_note": "(Shopify listing, read 16 Nov 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) One plan, Pay on Extra Sales, at $19 a month plus usage charges, with a 14 day free trial. The usage table, read from the listing's own pricing-estimator data, has two tiers: 2.5% on the first $20,000 of upsell revenue in a month, and $0 from $20,001 up. In practice that is a flat fee plus a commission with a ceiling: usage charges are capped at $500 per cycle, so the most a cycle can cost is $519, and a cycle in which the app sells nothing costs the $19. In the app on 16 Nov 2026 the plan screen showed one plan, Pay on Extra Sales, with $19 struck through and $0 on a development store with 14 trial days, plus the note that regular pricing applies when the store goes live. There is no paid tier above it: unlimited funnels and offers, one-click upsell and downsell, AI product recommendations, analytics and A/B testing and market translations all sit on that single plan. Charges are billed in USD every 30 days. As of 19 Sep 2026 the vendor's own site published no prices at all — its pricing link leads to the same single-plan listing — so the listing is the only place the meter is stated. Neither page defined how 'upsell revenue' is measured, so we asked, and the vendor answered in writing on 21 September 2026 with permission to quote it. The figure is net: the amount the customer is actually charged for the accepted upsell item, after any discount set on that offer, and nothing from the original cart is included. Refunds and cancellations of an accepted upsell are reversed automatically through Shopify — proportionally for partial refunds, with the 2.5% coming off alongside, and no support ticket needed — while refunds of original cart items never move the figure, because they were never billed. There is no multi-day attribution window either: the offer exists only on the Shopify post-purchase page between payment and the order confirmation, and the merchant sets how long that moment stays open, with a default of 20 minutes, any value from 1 to 59 minutes, or Shopify's own 60-minute default. The vendor says the full rule now sits in its help center under Pricing and billing. That is the vendor's account of its own meter, dated and on the record, but it is not something we have audited against a live bill.",
+   "price_note": "(Shopify listing and upsellhero.com/en/pricing, read 10 Dec 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) On 10 Dec 2026 the listing and the vendor's own pricing page (upsellhero.com/en/pricing) show two plans, both with a 14 day free trial: Minimal at $19.99 a month plus 2.5% of the first $20,000 of upsell revenue in a month (usage fees capped at $500, so at most $519.99), and Premium at $34.99 plus 2.5% of the first $40,000 (usage fees capped at $1,000, so at most $1,034.99), which adds upsells on the thank-you page. Above the cap no commission applies. A cycle in which the app sells nothing costs the base fee. In our own test on 16 Nov 2026 the app's plan screen showed one plan, Pay on Extra Sales, with $19 struck through and $0 on a development store with 14 trial days, plus the note that regular pricing applies when the store goes live. Both plans carry unlimited funnels and offers, one-click upsell and downsell, AI product recommendations, analytics and A/B testing and market translations. Charges are billed in USD every 30 days. As of 19 Sep 2026 the vendor's own site published no prices at all — its pricing link leads to the same single-plan listing — so the listing is the only place the meter is stated. Neither page defined how 'upsell revenue' is measured, so we asked, and the vendor answered in writing on 21 September 2026 with permission to quote it. The figure is net: the amount the customer is actually charged for the accepted upsell item, after any discount set on that offer, and nothing from the original cart is included. Refunds and cancellations of an accepted upsell are reversed automatically through Shopify — proportionally for partial refunds, with the 2.5% coming off alongside, and no support ticket needed — while refunds of original cart items never move the figure, because they were never billed. There is no multi-day attribution window either: the offer exists only on the Shopify post-purchase page between payment and the order confirmation, and the merchant sets how long that moment stays open, with a default of 20 minutes, any value from 1 to 59 minutes, or Shopify's own 60-minute default. The vendor says the full rule now sits in its help center under Pricing and billing. That is the vendor's account of its own meter, dated and on the record, but it is not something we have audited against a live bill.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6294,19 +6318,19 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/post-purchase-upsell-hero",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2026-12-10"
     },
     {
      "flag": "free_tier",
-     "evidence": "(Shopify listing, read 16 Nov 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) One plan, Pay on Extra Sales, at $19 a month plus usage charges, with a 14 day free trial.",
-     "evidence_excerpt": "(Shopify listing, read 16 Nov 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) One plan, Pay on Extra Sales, at $19 a month plus…",
+     "evidence": "(Shopify listing and upsellhero.com/en/pricing, read 10 Dec 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) On 10 Dec 2026 the listing and the vendor's own pricing page (upsellhero.com/en/pricing) show two plans, both with a 14 day free trial: Minimal at $19.99 a month plus 2.5% of the first $20,000 of upsell revenue in a month (usage fees capped at $500, so at most $519.99), and Premium at $34.99 plus 2.5% of the first $40,000 (usage fees capped at $1,000, so at most $1,034.99), which adds upsells on the thank-you page.",
+     "evidence_excerpt": "(Shopify listing and upsellhero.com/en/pricing, read 10 Dec 2026, USD; our reads of 31 August and 19 September 2026 showed $0 a month, so the monthly fee differs from those reads) On 10 Dec 2026 the …",
      "source_url": "https://apps.shopify.com/post-purchase-upsell-hero",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2026-12-10"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-16",
+   "price_verified_at": "2026-12-10",
    "first_observed_at": null
   },
   {
