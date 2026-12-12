@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 362,
-  "flags": 548,
+  "flags": 550,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1851,12 +1851,20 @@
    "entry_price": "$30",
    "entry_price_terms": "Lite · per month for 37,500 credits",
    "pricing_status": "public",
-   "price_note": "(prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mode) Credit-metered, and the credit table matters more than the plan price. Free is $0 for 500 credits a month, one concurrent job and one seat. Paid runs Lite $30 (37,500 credits, $0.80 per 1k, 10 concurrent jobs), Hobby $100 (250,000, $0.40, 20 jobs) and Starter $250 (650,000, $0.39, 50 jobs). Above that come Growth $500 (1,350,000, $0.37, 75 jobs) and Business $1,000 (2,800,000, $0.36, 100 jobs). Four self-serve Enterprise steps follow: $2,000 for 5,871,025 credits at $0.34, $3,000 for 9,306,606 at $0.32, $4,000 for 12,756,261 at $0.31 and $5,000 for 16,391,783 at $0.31, where concurrency reaches 255. Seats are unlimited from Lite up. What a request costs varies by engine. ChatGPT full response is 7 credits, ChatGPT web search 5, and AI Overview including the SERP 5. AI Mode, Bing AI Mode and Gemini are 4, and Google Search and Google News 3 plus 2 per extra page. The page states that “sync requests add a +2 credit surcharge” on top of all of those. Engines come and go: Perplexity (3 credits on 17 August 2026, 4 from September) and Copilot (5) are no longer in the table as read on 9 November 2026, after cloro wrote to customers on 7 November that it would discontinue the Copilot endpoint and that Bing AI Mode costs 4 credits. Grok left the table by 19 October 2026. Credits do not roll over: unused credits expire at the end of the billing cycle, and at zero the API returns 403 until you upgrade or the cycle resets.",
+   "price_note": "(prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mode) Credit-metered, and the credit table matters more than the plan price. Free is $0 for 500 credits a month, one concurrent job and one seat. Paid runs Lite $30 (37,500 credits, $0.80 per 1k, 10 concurrent jobs), Hobby $100 (250,000, $0.40, 20 jobs) and Starter $250 (650,000, $0.39, 50 jobs). Above that come Growth $500 (1,350,000, $0.37, 75 jobs) and Business $1,000 (2,800,000, $0.36, 100 jobs). Four self-serve Enterprise steps follow: $2,000 for 5,871,025 credits at $0.34, $3,000 for 9,306,606 at $0.32, $4,000 for 12,756,261 at $0.31 and $5,000 for 16,391,783 at $0.31, where concurrency reaches 255. Seats are unlimited from Lite up. What a request costs varies by engine. the Cloro provider guide, checked 11 December 2026, lists ChatGPT at 5 credits for async and batch or 7 credits for a base sync request. AI Overview including the SERP costs 5 credits. AI Mode, Bing AI Mode and Gemini are 4, and Google Search and Google News 3 plus 2 per extra page. The page states that “sync requests add a +2 credit surcharge” on top of all of those. Engines come and go: Perplexity (3 credits on 17 August 2026, 4 from September) and Copilot (5) are no longer in the table as read on 9 November 2026, after cloro wrote to customers on 7 November that it would discontinue the Copilot endpoint and that Bing AI Mode costs 4 credits. Grok left the table by 19 October 2026. Credits do not roll over: unused credits expire at the end of the billing cycle, and at zero the API returns 403 until you upgrade or the cycle resets.",
    "flags": [
     {
      "flag": "usage_metered",
      "evidence": "(prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mode) Credit-metered, and the credit table matters more than the plan price.",
      "evidence_excerpt": "(prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mo…",
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-11-19"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "A daily visibility check across 100 keywords uses 500 base credits before any add-ons.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-11-19"
@@ -6965,7 +6973,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Email Volume… · per user per month billed annually, by active contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the Black Friday code BF26REPLY still showing $29, $53 and $375. Re-read 1 December 2026 in a rendered browser: the $49 and $89 annual starting prices, $59 and $99 month to month in the comparison table, $500 for AI SDR and the $69 and $29 add-ons are unchanged; the BF26REPLY code and the $29, $53 and $375 offer prices no longer appear on the page.",
+   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the Black Friday code BF26REPLY still showing $29, $53 and $375. Re-read 1 December 2026 in a rendered browser: the $49 and $89 annual starting prices, $59 and $99 month to month in the comparison table, $500 for AI SDR and the $69 and $29 add-ons are unchanged; the BF26REPLY code and the $29, $53 and $375 offer prices no longer appear on the page. Re-read 11 December 2026. The regular entry rates for Email Volume are $49 per user a month with annual billing or $59 with monthly billing. Multichannel is $89 or $99 on the same billing cycles. Jason AI SDR Starter still starts at $500 a month billed annually or $800 month to month. The holiday page advertises 30% off the first year of Email Volume and Multichannel with MERRY30 and displays $35 and $63 at entry. Applying 30% to the list rates gives $34.30 and $62.30, so check the invoice total before buying.",
    "flags": [
     {
      "flag": "per_seat",
@@ -6973,7 +6981,7 @@
      "evidence_excerpt": "Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "usage_metered",
@@ -6981,7 +6989,7 @@
      "evidence_excerpt": "Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "addons_extra",
@@ -6989,19 +6997,19 @@
      "evidence_excerpt": "On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 an…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "annual_lock",
-     "evidence": "The $89 is the Multichannel track on annual billing, and it does include LinkedIn, calls, SMS and WhatsApp: $99 month to month.",
+     "evidence": "The regular entry rates for Email Volume are $49 per user a month with annual billing or $59 with monthly billing.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
+   "price_verified_at": "2026-12-11",
    "first_observed_at": "2026-10-09"
   },
   {
@@ -7640,7 +7648,7 @@
    "entry_price": "$29",
    "entry_price_terms": "Starter, up to $10k… · billed monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-07, 2026-09-30 and 2026-11-21) Starter is $29/mo billed monthly or $22/mo billed yearly, for up to $10k of sales a year; Business $79 or $59, up to $50k; Premium $159 or $119, up to $200k; above that Sellfy quotes you. Yearly billing saves 25%, there is a 14-day trial, a 30-day money-back guarantee and no free tier. 0% transaction fees on every plan, though PayPal or Stripe still take roughly 2.9% + 30c per transaction. The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may instead charge a 2% overage fee on revenue above the limit. Read in US dollars from a Netherlands connection. Re-read on 21 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md: Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits are unchanged. The pricing.md file (still dated 5 August 2026) now states both halves in one place: the limits are soft caps measured per billing year, the store stays live, and Sellfy may charge a 2% overage fee on revenue above the limit if you have not upgraded. It also lists the per-plan file-size caps (10, 15 and 20 GB) and free email credits (2,000, 10,000 and 50,000 a month). Re-read 24 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md (still dated 5 August 2026): Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits, the 2% overage fee, the 10/15/20 GB file caps and the 2,000/10,000/50,000 email credits are all unchanged.",
+   "price_note": "(re-verified 2026-09-07, 2026-09-30 and 2026-11-21) Starter is $29/mo billed monthly or $22/mo billed yearly, for up to $10k of sales a year; Business $79 or $59, up to $50k; Premium $159 or $119, up to $200k; above that Sellfy quotes you. Sellfy advertises a 25% saving for yearly billing, there is a 14-day trial, a 30-day money-back guarantee and no free tier. 0% transaction fees on every plan, though Stripe or PayPal charge their own rates, which vary by processor and country per transaction. The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may instead charge a 2% overage fee on revenue above the limit. Read in US dollars from a Netherlands connection. Re-read on 21 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md: Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits are unchanged. The pricing.md file (still dated 5 August 2026) now states both halves in one place: the limits are soft caps measured per billing year, the store stays live, and Sellfy may charge a 2% overage fee on revenue above the limit if you have not upgraded. It also lists the per-plan file-size caps (10, 15 and 20 GB) and free email credits (2,000, 10,000 and 50,000 a month). Re-read 24 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md (still dated 5 August 2026): Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits, the 2% overage fee, the 10/15/20 GB file caps and the 2,000/10,000/50,000 email credits are all unchanged. Re-read 11 December 2026. Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119. The annual sales limits remain $10,000, $50,000 and $200,000. The vendor may charge 2% only on sales above the limit while you stay on the same plan. The page advertises 25% off yearly billing. The displayed monthly rates imply savings of 24.14% on Starter, 25.32% on Business and 25.16% on Premium.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -7648,11 +7656,11 @@
      "evidence_excerpt": "The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
+   "price_verified_at": "2026-12-11",
    "first_observed_at": "2026-09-07"
   },
   {
@@ -8616,23 +8624,23 @@
    "entry_price": "$49",
    "entry_price_terms": "Pro, per user · per user per month billed annually ($59 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount. CORRECTION 22 Sep 2026: Enterprise is NOT annual-only and carries no published seat minimum. The FAQ 'Can I pay monthly instead of annually?' answers yes and prices all three plans monthly, Enterprise at $159; the words minimum, ten seats and 10+ do not occur on the page. Everyone on a team must be on the same plan (FAQ: 'Can team members be on different Streak plans? No'), and there is no view-only or read-only seat price, so every user on the team is billed a full seat. AI credits are a second meter: 20 per user per month on Pro, 150 on Pro+, 500 on Enterprise, pooled across the team, spent only on successful operations and expiring each period with no roll-over. Credit costs published 22 Sep 2026: deal summary 1, deal Q&A 1, autofill from the deal timeline 1, autofill with web research 2, meeting agenda 1, automated AI actions 1 credit per 10 runs. Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 a credit. The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all three paid plans; the free plan has no CRM pipelines. Pro+ has a 14-day free trial that includes 1,000 AI credits.",
+   "price_note": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 December reading) (price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount. CORRECTION 22 Sep 2026: Enterprise is NOT annual-only and carries no published seat minimum. The FAQ 'Can I pay monthly instead of annually?' answers yes and prices all three plans monthly, Enterprise at $159; the words minimum, ten seats and 10+ do not occur on the page. Everyone on a team must be on the same plan (FAQ: 'Can team members be on different Streak plans? No'), and there is no view-only or read-only seat price, so every user on the team is billed a full seat. AI credits are a second meter: 20 per user per month on Pro, 150 on Pro+, 500 on Enterprise, pooled across the team, spent only on successful operations and expiring each period with no roll-over. Credit costs published 22 Sep 2026: deal summary 1, deal Q&A 1, autofill from the deal timeline 1, autofill with web research 2, meeting agenda 1, automated AI actions 1 credit per 10 runs. Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 a credit. The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all three paid plans; the free plan has no CRM pipelines. Pro+ has a 14-day free trial that includes 1,000 AI credits.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount.",
-     "evidence_excerpt": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all un…",
+     "evidence": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 December reading) (price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount.",
+     "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "usage_metered",
-     "evidence": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount.",
-     "evidence_excerpt": "(price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all un…",
+     "evidence": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 December reading) (price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - a flat 20% annual discount.",
+     "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "addons_extra",
@@ -8640,7 +8648,7 @@
      "evidence_excerpt": "Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "free_tier",
@@ -8648,12 +8656,12 @@
      "evidence_excerpt": "The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
-   "first_observed_at": "2026-11-21"
+   "price_verified_at": "2026-12-11",
+   "first_observed_at": "2026-12-11"
   },
   {
    "name": "Success.co",
@@ -9804,10 +9812,19 @@
    "entry_price": "$19",
    "entry_price_terms": "a month per inbox (billed monthly), or $15/mo billed yearly",
    "pricing_status": "public",
-   "price_note": "(re-read 25 September 2026 on warmupinbox.com/pricing/, plan cards plus the page's schema.org price list) Three tiers, priced per inbox. At one inbox, billed monthly: Basic $19 a month for 75 warmup messages a day, Pro $59 for 250 a day, Max $99 for 1,000 a day. Billed yearly the same three read $15, $49 and $79 a month ($180, $588 and $948 a year), which is the 20% saving the page advertises. The page now publishes a volume ladder up to fifty inboxes: on yearly billing Basic falls to $14 an inbox from 5 inboxes, $12.50 from 10, $11 from 15, $9 from 25 and $7.50 at 50; Pro to $45, $40, $35, $29 and $23.50; Max to $73, $65, $56, $47 and $38 (monthly billing: Basic $18 to $9.50, Pro $54 to $28.50, Max $92 to $47.50). Past fifty inboxes the price is quoted. The tiers also differ on the reply rate to your warmup mail — up to 25% on Basic, 45% on Pro and 50% on Max — and Pro adds your own templates, chosen warmup topics, language warmup and scheduled warmup. The trial is 7 days with no credit card, and the vendor states more than 30,000 real inboxes in the network.",
-   "flags": [],
+   "price_note": "(re-read 11 December 2026 on warmupinbox.com/pricing/, plan cards, FAQ and the page's schema.org price list; previously read 25 September 2026) Three paid tiers priced per inbox, plus a free Freemium tier. At one inbox, billed monthly: Basic $19 a month for 75 warmup messages a day, Pro $59 for 250 a day, Max $99 for 1,000 a day. Billed yearly the same three read $15, $49 and $79 a month ($180, $588 and $948 a year), the 20% saving the page advertises; annual plans bill once at signup for 12 months. The volume ladder changed after our September reading: the page now says 'The volume discount starts at 6 inboxes', where in September it started at 5. On yearly billing Basic falls to $13.50 an inbox from 6 inboxes, $12.50 from 10, $11 from 15, $9 from 25 and $7.50 at 50; Pro to $43.35, $40, $35, $29 and $23.50; Max to $70.35, $65, $56, $47 and $38. On monthly billing Basic runs $17.35, $16, $14, $12 and $9.50 at the same steps, Pro $52, $48, $42, $35 and $28.50, and Max $88.65, $82, $70, $59 and $47.50. The page says 'Every inbox you add brings the rate down on all of them.' Past fifty inboxes the price is quoted. Freemium is '$0 forever' with no card: unlimited inboxes, 15 warmup emails a week, receiving from the network and basic reports. The paid tiers also differ on the reply rate to your warmup mail (up to 25% on Basic, 45% on Pro and 50% on Max), and Pro adds your own templates, chosen warmup topics, language warmup and scheduled warmup. The trial is 7 days with no credit card, and the vendor states more than 30,000 real inboxes in the network.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "Freemium is '$0 forever' with no card: unlimited inboxes, 15 warmup emails a week, receiving from the network and basic reports.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-11"
+    }
+   ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-25",
+   "price_verified_at": "2026-12-11",
    "first_observed_at": null
   },
   {
@@ -9866,7 +9883,7 @@
    "entry_price": "€99",
    "entry_price_terms": "Premium (75 viewers) · billed monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming €29.50 (€49.50), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026.",
+   "price_note": "(price re-verified 2026-12-11 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, with the 8-hour and 12-hour session limits unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming €29.50 (€49.50), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -9874,7 +9891,7 @@
      "evidence_excerpt": "Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise stil…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     },
     {
      "flag": "annual_lock",
@@ -9882,12 +9899,12 @@
      "evidence_excerpt": "Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-ma…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-01"
+     "verified_at": "2026-12-11"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-01",
-   "first_observed_at": "2026-12-01"
+   "price_verified_at": "2026-12-11",
+   "first_observed_at": "2026-12-11"
   },
   {
    "name": "WhatConverts",
