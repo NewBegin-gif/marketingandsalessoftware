@@ -1381,11 +1381,11 @@
    "entry_price": "$19",
    "entry_price_terms": "Growth · per month, Growth $19 / month, or $194.40/year, on the Shopify App Store listing…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-28 on the Shopify App Store listing, USD; limits read 2026-11-24 on the BSS plan details page) Growth: $19/mo, or $194.40/yr (save 15%), up to 5 quote logics, 5 custom form fields and 5 Quick Order pages, 14-day free trial. Business: $39/mo, or $398.40/yr (save 15%), unlimited quote requests and logics, custom form fields and Quick Order pages, 14-day free trial. Enterprise: $79/mo, or $806.40/yr (save 15%), all Business features plus quote logic per company customer, 14-day free trial. All plans are free on development and test stores. File uploads are capped at 10MB on Growth and 20MB on Business and Enterprise. We found no usage fees; the pages do not say whether any apply.",
+   "price_note": "(read 2026-12-12 on the Shopify App Store listing, USD; limits read 2026-11-24 on the BSS plan details page) Starter: free, unlimited quote requests, 1 quote logic, 2 custom form fields. Growth: $19/mo, or $194.40/yr (save 15%), up to 5 quote logics, 5 custom form fields and 5 Quick Order pages, 14-day free trial. Business: $39/mo, or $398.40/yr (save 15%), unlimited quote requests and logics, custom form fields and Quick Order pages, 14-day free trial. Enterprise: $79/mo, or $806.40/yr (save 15%), all Business features plus quote logic per company customer, 14-day free trial. All plans are free on development and test stores. File uploads are capped at 10MB on Growth and 20MB on Business and Enterprise. We found no usage fees; the pages do not say whether any apply.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-28",
-   "first_observed_at": "2026-11-28"
+   "price_verified_at": "2026-12-12",
+   "first_observed_at": "2026-12-12"
   },
   {
    "name": "BSS B2B Solution",
@@ -1552,11 +1552,11 @@
    "category": "Growth & Revenue",
    "domain": "capsulecrm.com",
    "review_url": "https://aibuildermarketplace.com/b2b/capsule-review/",
-   "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "see_details",
-   "price_note": "(price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card. Read over a US connection on 26 August the annual figures were US$18 for Starter, US$36 for Growth and US$54 for Advanced, with contacts as the rungs: 250, 30,000, 60,000 and 120,000. The reading on 11 September was taken from the Netherlands, where those same four cards render in euros at €15, €28 and €49 on annual billing. Capsule prices through a third-party geo lookup, so read that as a regional difference rather than a cut, and take your own figure from the live page. On 17 October 2026 the same Dutch reading gave the same three figures and a fourth: Ultimate, for teams of five or more, at €68 per user a month billed annually with 240,000 contacts and the same 14-day no-card trial. That card had carried US$75 monthly and US$72 annual on 31 July and no amount at all on 11 September, so the top of the ladder is published again. The US and monthly-billing figures were not re-read on 17 October. A Marketing add-on is sold beside the CRM, and the AI features can be switched off in your account.",
+   "from_price_usd_mo": 18.0,
+   "entry_price": "$18",
+   "entry_price_terms": "Starter · per user a month billed annually ($22 billed monthly)",
+   "pricing_status": "public",
+   "price_note": "(re-verified 2026-12-12 on capsulecrm.com/pricing/, which now opens capsulecrm.com/signup/, fetched without a location in US dollars; price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card. Read over a US connection on 26 August the annual figures were US$18 for Starter, US$36 for Growth and US$54 for Advanced, with contacts as the rungs: 250, 30,000, 60,000 and 120,000. The reading on 11 September was taken from the Netherlands, where those same four cards render in euros at €15, €28 and €49 on annual billing. Capsule prices through a third-party geo lookup, so read that as a regional difference rather than a cut, and take your own figure from the live page. On 17 October 2026 the same Dutch reading gave the same three figures and a fourth: Ultimate, for teams of five or more, at €68 per user a month billed annually with 240,000 contacts and the same 14-day no-card trial. That card had carried US$75 monthly and US$72 annual on 31 July and no amount at all on 11 September, so the top of the ladder is published again. The US and monthly-billing figures were not re-read on 17 October. A Marketing add-on is sold beside the CRM, and the AI features can be switched off in your account. On 12 December 2026 the page in US dollars listed, in its own FAQ, Starter $18, Growth $36, Advanced $54 and Ultimate $72 per user a month billed annually, or $22, $40, $60 and $75 billed monthly, with the toggle saying annual billing saves up to 18%; the free plan is still 2 users and 250 contacts, and every paid plan still starts with a 14-day trial with no card. The euro figures were not re-read that day.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1564,7 +1564,7 @@
      "evidence_excerpt": "On 17 October 2026 the same Dutch reading gave the same three figures and a fourth: Ultimate, for teams of five or more, at €68 per user a month billed annually with 240,000 contacts and the same 14-…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "addons_extra",
@@ -1572,28 +1572,28 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card.",
-     "evidence_excerpt": "(price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with …",
+     "evidence": "(re-verified 2026-12-12 on capsulecrm.com/pricing/, which now opens capsulecrm.com/signup/, fetched without a location in US dollars; price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card.",
+     "evidence_excerpt": "(re-verified 2026-12-12 on capsulecrm.com/pricing/, which now opens capsulecrm.com/signup/, fetched without a location in US dollars; price page re-read 2026-10-17 from the Netherlands, annual billin…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "free_tier",
-     "evidence": "(price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card.",
-     "evidence_excerpt": "(price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with …",
+     "evidence": "(re-verified 2026-12-12 on capsulecrm.com/pricing/, which now opens capsulecrm.com/signup/, fetched without a location in US dollars; price page re-read 2026-10-17 from the Netherlands, annual billing; first US reading 2026-08-26) The free tier covers two users and 250 contacts, and every paid card is quoted per user a month with a 14-day trial that needs no card.",
+     "evidence_excerpt": "(re-verified 2026-12-12 on capsulecrm.com/pricing/, which now opens capsulecrm.com/signup/, fetched without a location in US dollars; price page re-read 2026-10-17 from the Netherlands, annual billin…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-17"
+     "verified_at": "2026-12-12"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-17",
-   "first_observed_at": "2026-10-17"
+   "price_verified_at": "2026-12-12",
+   "first_observed_at": "2026-12-12"
   },
   {
    "name": "CarouselBot",
@@ -4733,7 +4733,7 @@
    "entry_price": "$199",
    "entry_price_terms": "Earth Bundle · per year, first year with the 50% introductory price, 1 active site",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-11-22 on lifterlms.com/pricing: the normal prices of $398, $598 and $1,598 a year are unchanged. Through November the page runs a Black Friday sale in place of the usual first-year offer: 60% off the first year with the code BLACKFRIDAY26, so year one shows $159.20 for Earth, $239.20 for Universe and $639.20 for Infinity, and renewals stay at full price. The FAQ still describes the standing 50% first-year discount. The sale is temporary and not the list price.) (read 2026-10-10 on lifterlms.com/pricing, USD) The LifterLMS core plugin for WordPress is free and open source, with unlimited courses, memberships, students and teachers. Paid bundles are annual subscriptions, shown at an introductory 50% off the first year with the code FIRSTYEAR50, and the page states that all renewals are at full price. Earth is $199 for the first year, normally $398: 1 active site, support for 1 user, the Stripe, PayPal and WooCommerce e-commerce add-ons, cart abandonment recovery and name-your-price. Universe, marked most popular, is $299 for the first year, normally $598: 5 active sites, support for 2 users, the Sky Pilot theme, 4 e-commerce add-ons, email marketing and CRM add-ons (including Mailchimp and Kit), form integrations (Gravity Forms, Ninja Forms, Formidable Forms, WPForms) and a weekly mastermind with a private Facebook group. Infinity is $799 for the first year, normally $1,598: unlimited sites, support for 3 users and 15 advanced add-ons such as advanced quizzes and videos, assignments, groups, private areas, a private site and social learning. A lifetime Infinity licence is offered on a separate page. A 30-day demo site with every add-on costs $1, and purchases carry a 30-day, 100% money-back guarantee with no setup fees. Licences renew automatically; you can cancel the renewal at any time.",
+   "price_note": "(re-read 2026-11-22 on lifterlms.com/pricing: the normal prices of $398, $598 and $1,598 a year are unchanged. Through November the page ran a Black Friday sale in place of the usual first-year offer: 60% off the first year with the since-ended code BLACKFRIDAY26, so year one showed $159.20 for Earth, $239.20 for Universe and $639.20 for Infinity, and renewals stay at full price. The FAQ still describes the standing 50% first-year discount. The sale is temporary and not the list price.) (read 2026-10-10 on lifterlms.com/pricing, USD) The LifterLMS core plugin for WordPress is free and open source, with unlimited courses, memberships, students and teachers. Paid bundles are annual subscriptions, shown at an introductory 50% off the first year with the code FIRSTYEAR50, and the page states that all renewals are at full price. Earth is $199 for the first year, normally $398: 1 active site, support for 1 user, the Stripe, PayPal and WooCommerce e-commerce add-ons, cart abandonment recovery and name-your-price. Universe, marked most popular, is $299 for the first year, normally $598: 5 active sites, support for 2 users, the Sky Pilot theme, 4 e-commerce add-ons, email marketing and CRM add-ons (including Mailchimp and Kit), form integrations (Gravity Forms, Ninja Forms, Formidable Forms, WPForms) and a weekly mastermind with a private Facebook group. Infinity is $799 for the first year, normally $1,598: unlimited sites, support for 3 users and 15 advanced add-ons such as advanced quizzes and videos, assignments, groups, private areas, a private site and social learning. A lifetime Infinity licence is offered on a separate page. A 30-day demo site with every add-on costs $1, and purchases carry a 30-day, 100% money-back guarantee with no setup fees. Licences renew automatically; you can cancel the renewal at any time.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -5498,15 +5498,15 @@
    "entry_price": "$13",
    "entry_price_terms": "per user a month on annual billing ($19 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89. The page's 'Save 15%' badge fits Pro alone: on its own figures annual billing saves 31.6% on Foundation ($6 of $19), 21.9% on Growth, 14.3% on Pro, 11.9% on Business and 11.2% on Enterprise. Unlimited contacts and full API access come with every tier, which is the unusual part — most CRMs ration one or both — though Foundation is capped at 100 open leads. Two paid extensions sit alongside: Marketing from $49 a month and Engagement from $16 per user a month. The trial is 14 days without a card, and plan changes and cancellations take effect at the next billing cycle.",
+   "price_note": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89. The page's 'Save 15%' badge fits Pro alone: on its own figures annual billing saves 31.6% on Foundation ($6 of $19), 21.9% on Growth, 14.3% on Pro, 11.9% on Business and 11.2% on Enterprise. Unlimited contacts and full API access come with every tier, which is the unusual part — most CRMs ration one or both — though Foundation is capped at 100 open leads. Two paid extensions sit alongside: Marketing from $49 a month and Engagement from $16 per user a month. The trial is 14 days without a card, and plan changes and cancellations take effect at the next billing cycle.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89.",
-     "evidence_excerpt": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Bus…",
+     "evidence": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89.",
+     "evidence_excerpt": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Grow…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "addons_extra",
@@ -5514,19 +5514,19 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89.",
-     "evidence_excerpt": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Bus…",
+     "evidence": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, and Enterprise $79 or $89.",
+     "evidence_excerpt": "(re-verified 2026-10-16 on nutshell.com/pricing, both billing toggles; re-verified unchanged 2026-12-12) Five CRM tiers, per user a month: Foundation $13 on annual billing or $19 billed monthly, Grow…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
+   "price_verified_at": "2026-12-12",
    "first_observed_at": "2026-10-16"
   },
   {
@@ -5945,10 +5945,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-08-26 on partnerstack.com/pricing) There is no public price at any tier. PartnerStack publishes three plans — Launch, Growth and Enterprise — and every one of them carries a Book your demo button where the number would be; /plans is a 404. What the page does publish is what moves between tiers, and it is unusually specific. Launch gives you affiliate link tracking OR lead and deal registration — you pick one — plus marketplace access, partner payments built for B2B sales cycles, onboarding and enablement tooling, CRM integrations and their AI and MCP connector. Growth adds deeper integration support, a learning-management solution, partner challenges and incentives, MDF management and payments, and segmentation by performance or strategy. Enterprise is the only tier with full access to link tracking AND both registration motions at once, and adds custom workflows, a designated CSM with semi-annual business reviews, partner introductions and priority support. So the ladder the page shows is a ladder of partner motions rather than seats — its FAQ says you can invite as many internal users as you need — and the choice between tracking and registration on the entry tier is the line worth reading twice. The same FAQ adds that the quote itself is based on your partner program size, feature needs and level of support, and is confirmed during the demo.\n\nRe-read on 16 October 2026, together with PartnerStack's standard SaaS Agreement (partnerstack.com/legal/saas-agreement), which says what the pricing page does not. The fee has two parts: an annual Subscription Fee set out in the Order Form and due when you sign, plus a monthly fee calculated as a share of the commissions your partners earn that month, at one rate for partners you bring yourself and another for partners PartnerStack refers to you. Neither rate is published. Unless the Order Form says otherwise, fees are paid in advance in US dollars and cannot be cancelled or refunded, and you also cover the payment provider's transaction costs. The term renews automatically for another year unless either side gives written notice at least 60 days before it ends, and the annual Subscription Fees for a renewal term increase by 7% over the previous period. When the agreement ends you have 30 days to log in and download your data before the account goes inactive. A signed Order Form or addendum overrides these default terms, and the agreement also lets an Order Form set user or usage limits despite the unlimited-users line in the FAQ, so the renewal uplift, the notice window and the commission rates are the three things to get in writing in your own order.",
+   "price_note": "(read 2026-08-26 on partnerstack.com/pricing; re-verified unchanged 2026-12-12 together with the SaaS Agreement) There is no public price at any tier. PartnerStack publishes three plans — Launch, Growth and Enterprise — and every one of them carries a Book your demo button where the number would be; /plans is a 404. What the page does publish is what moves between tiers, and it is unusually specific. Launch gives you affiliate link tracking OR lead and deal registration — you pick one — plus marketplace access, partner payments built for B2B sales cycles, onboarding and enablement tooling, CRM integrations and their AI and MCP connector. Growth adds deeper integration support, a learning-management solution, partner challenges and incentives, MDF management and payments, and segmentation by performance or strategy. Enterprise is the only tier with full access to link tracking AND both registration motions at once, and adds custom workflows, a designated CSM with semi-annual business reviews, partner introductions and priority support. So the ladder the page shows is a ladder of partner motions rather than seats — its FAQ says you can invite as many internal users as you need — and the choice between tracking and registration on the entry tier is the line worth reading twice. The same FAQ adds that the quote itself is based on your partner program size, feature needs and level of support, and is confirmed during the demo.\n\nRe-read on 16 October 2026, together with PartnerStack's standard SaaS Agreement (partnerstack.com/legal/saas-agreement), which says what the pricing page does not. The fee has two parts: an annual Subscription Fee set out in the Order Form and due when you sign, plus a monthly fee calculated as a share of the commissions your partners earn that month, at one rate for partners you bring yourself and another for partners PartnerStack refers to you. Neither rate is published. Unless the Order Form says otherwise, fees are paid in advance in US dollars and cannot be cancelled or refunded, and you also cover the payment provider's transaction costs. The term renews automatically for another year unless either side gives written notice at least 60 days before it ends, and the annual Subscription Fees for a renewal term increase by 7% over the previous period. When the agreement ends you have 30 days to log in and download your data before the account goes inactive. A signed Order Form or addendum overrides these default terms, and the agreement also lets an Order Form set user or usage limits despite the unlimited-users line in the FAQ, so the renewal uplift, the notice window and the commission rates are the three things to get in writing in your own order.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
+   "price_verified_at": "2026-12-12",
    "first_observed_at": "2026-08-26"
   },
   {
@@ -6710,7 +6710,7 @@
    "entry_price": "€7.99",
    "entry_price_terms": "a month billed annually, excl",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and Agency €54.99, each billed annually and excluding VAT, renewing at €8.99, €27.99 and €64.99 a month plus taxes; the higher figure is the renewal rate, not a comparison price. Pro covers unlimited personal sites and 500 keywords; Business 100 client sites and 10,000 keywords; Agency 500 sites and 50,000. The 30-day refund policy covers new purchases only, not renewals, and the 15-day Content AI trial that comes with each plan turns into a paid plan unless you cancel it before it ends. The euros are not a European quirk of our reading: we checked from a US connection and the storefront still priced in euros, so an American pays in euros too and carries whatever their card charges to convert.",
+   "price_note": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ and again unchanged on 2026-12-12, after the Black Friday sale had ended; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and Agency €54.99, each billed annually and excluding VAT, renewing at €8.99, €27.99 and €64.99 a month plus taxes; the higher figure is the renewal rate, not a comparison price. Pro covers unlimited personal sites and 500 keywords; Business 100 client sites and 10,000 keywords; Agency 500 sites and 50,000. The 30-day refund policy covers new purchases only, not renewals, and the 15-day Content AI trial that comes with each plan turns into a paid plan unless you cancel it before it ends. The euros are not a European quirk of our reading: we checked from a US connection and the storefront still priced in euros, so an American pays in euros too and carries whatever their card charges to convert.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6718,15 +6718,15 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "renewal_jump",
-     "evidence": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and Agency €54.99, each billed annually and excluding VAT, renewing at €8.99, €27.99 and €64.99 a month plus taxes; the higher figure is the renewal rate, not a comparison price.",
-     "evidence_excerpt": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and Agency €54.99, each billed annually and excluding VAT, renewing at €8.99…",
+     "evidence": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ and again unchanged on 2026-12-12, after the Black Friday sale had ended; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and Agency €54.99, each billed annually and excluding VAT, renewing at €8.99, €27.99 and €64.99 a month plus taxes; the higher figure is the renewal rate, not a comparison price.",
+     "evidence_excerpt": "(re-verified 2026-10-16 on rankmath.com/pricing with its FAQ and again unchanged on 2026-12-12, after the Black Friday sale had ended; first read 2026-08-26) Pro is €7.99 a month, Business €24.99 and…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "free_tier",
@@ -6734,11 +6734,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
+   "price_verified_at": "2026-12-12",
    "first_observed_at": "2026-10-16"
   },
   {
@@ -6973,7 +6973,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Email Volume… · per user per month billed annually, by active contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the Black Friday code BF26REPLY still showing $29, $53 and $375. Re-read 1 December 2026 in a rendered browser: the $49 and $89 annual starting prices, $59 and $99 month to month in the comparison table, $500 for AI SDR and the $69 and $29 add-ons are unchanged; the BF26REPLY code and the $29, $53 and $375 offer prices no longer appear on the page. Re-read 11 December 2026. The regular entry rates for Email Volume are $49 per user a month with annual billing or $59 with monthly billing. Multichannel is $89 or $99 on the same billing cycles. Jason AI SDR Starter still starts at $500 a month billed annually or $800 month to month. The holiday page advertises 30% off the first year of Email Volume and Multichannel with MERRY30 and displays $35 and $63 at entry. Applying 30% to the list rates gives $34.30 and $62.30, so check the invoice total before buying.",
+   "price_note": "(re-verified 2026-10-09 in a browser on reply.io/pricing/ and in Reply's own machine-readable pricing file; starting prices re-read 2026-11-21 in a rendered browser) Three separate tracks, and the one you pick changes the arithmetic completely. Email Volume is priced by active contacts. Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,000, with 200,000 and up quoted; month to month the same tiers are $59, $69, $79, $99, $179, $299, $499 and $999. Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and WhatsApp, 10 mailboxes (5 on monthly) and 50 live data credits. AI SDR (Jason) runs $500, $800 or $1,000 a month billed annually at Starter (1,000, 2,000 or 3,000 contacts) and $1,500 or $3,000 at Growth (5,000 or 10,000), $800 to $5,000 month to month, with Enterprise quoted. Agency Core starts at $210/month and Agency AI SDR at $500 per client. Add-ons on top of the Email track: LinkedIn automation $69/month per account, calls and SMS $29/month per account, AI/live-data credits from $39/month and email validation from $20/month. Each mailbox beyond the number a plan includes also needs a $29/month email account seat on top of the mailbox price. On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 and $99 month to month in the comparison table, and the same add-ons ($69 LinkedIn, $29 calls and SMS, $29 per extra email account, live data from $39, validation from $20). The higher contact tiers were not re-read. The page also ran a Black Friday offer: code BF26REPLY takes 40% off an annual Email Volume or Multichannel plan, shown as $29 and $53 per user a month at the starting tier (40% off $49 and $89 is $29.40 and $53.40), and Jason AI SDR showed 25% off, $375 against $500. The page frames the saving as year one, so the list prices above are what a renewal is measured against. Re-read 24 November 2026 in a headless browser on the VPS (reply.io blocks plain requests): the same $49, $89 and $500 starting prices, $59 and $99 month to month, the same add-ons, and the since-ended Black Friday code BF26REPLY still showing $29, $53 and $375 at that time. Re-read 1 December 2026 in a rendered browser: the $49 and $89 annual starting prices, $59 and $99 month to month in the comparison table, $500 for AI SDR and the $69 and $29 add-ons are unchanged; the BF26REPLY code and the $29, $53 and $375 offer prices no longer appear on the page. Re-read 11 December 2026. The regular entry rates for Email Volume are $49 per user a month with annual billing or $59 with monthly billing. Multichannel is $89 or $99 on the same billing cycles. Jason AI SDR Starter still starts at $500 a month billed annually or $800 month to month. The holiday page advertises 30% off the first year of Email Volume and Multichannel with MERRY30 and displays $35 and $63 at entry. Applying 30% to the list rates gives $34.30 and $62.30, so check the invoice total before buying.",
    "flags": [
     {
      "flag": "per_seat",
@@ -8134,7 +8134,7 @@
    "entry_price": "$125",
    "entry_price_terms": "per month on annual billing ($199 monthly) for one user",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-16 on their own pricing page; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billing for Competitive Intelligence, $333 for Competitive Intel & SEO & AEO, and $542 for Competitive Intel, SEO & AEO & Ads — or $199, $399 and $649 respectively on monthly billing, each for a single user. Included history differs by plan and is easy to miss: 3 months on the entry plan, 6 months on the two above it. What is not published is the business and enterprise tab: it carries no figure at all and routes every tier to 'Talk to sales' for a custom package, and the FAQ repeats that premium features require one. A free trial is offered without a stated length. Up to 37 months of data history is sold as an add-on rather than an inclusion, and API access is either standalone or inside a custom package.",
+   "price_note": "(re-verified 2026-10-16 on their own pricing page and unchanged on 2026-12-12 in the page's own offer data; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billing for Competitive Intelligence, $333 for Competitive Intel & SEO & AEO, and $542 for Competitive Intel, SEO & AEO & Ads — or $199, $399 and $649 respectively on monthly billing, each for a single user. Included history differs by plan and is easy to miss: 3 months on the entry plan, 6 months on the two above it. What is not published is the business and enterprise tab: it carries no figure at all and routes every tier to 'Talk to sales' for a custom package, and the FAQ repeats that premium features require one. A free trial is offered; the pricing page gives no length, while Similarweb's own llms.txt (read 2026-12-12) lists the Web Intelligence plans with a 7-day free trial. Up to 37 months of data history is sold as an add-on rather than an inclusion, and API access is either standalone or inside a custom package.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -8142,19 +8142,19 @@
      "evidence_excerpt": null,
      "source_url": "https://www.similarweb.com/packages/web/?type=Individuals",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(re-verified 2026-10-16 on their own pricing page; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billing for Competitive Intelligence, $333 for Competitive Intel & SEO & AEO, and $542 for Competitive Intel, SEO & AEO & Ads — or $199, $399 and $649 respectively on monthly billing, each for a single user.",
-     "evidence_excerpt": "(re-verified 2026-10-16 on their own pricing page; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billing for Competitive Intelligence, $333 for Competitive Int…",
+     "evidence": "(re-verified 2026-10-16 on their own pricing page and unchanged on 2026-12-12 in the page's own offer data; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billing for Competitive Intelligence, $333 for Competitive Intel & SEO & AEO, and $542 for Competitive Intel, SEO & AEO & Ads — or $199, $399 and $649 respectively on monthly billing, each for a single user.",
+     "evidence_excerpt": "(re-verified 2026-10-16 on their own pricing page and unchanged on 2026-12-12 in the page's own offer data; first read 2026-08-25) The entrepreneur plans are published: $125 per month on annual billi…",
      "source_url": "https://www.similarweb.com/packages/web/?type=Individuals",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-16"
+     "verified_at": "2026-12-12"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-16",
+   "price_verified_at": "2026-12-12",
    "first_observed_at": "2026-10-16"
   },
   {
@@ -8528,7 +8528,7 @@
    "entry_price": "$19.99",
    "entry_price_terms": "Lite · per month for 100 products",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-19 on apps.shopify.com/storeseo, re-verified 2026-09-28 and 2026-11-12; Lite was repriced in between) Free Forever covers 25 products with SEO scoring, 200 AI credits, 25 image optimisations, up to 5 tracked keywords, an LLMs.txt generator and Agents.md editor, an SEO migrator, alt-text optimisation and 24/7 chat support. Paid tiers are Lite $19.99, Essential $39.99 and Advanced $249.99 a month, each with a 7-day free trial. Lite was $14.99 a month in our readings from 19 August to 28 September 2026; on 12 November the listing and the plan cards on storeseo.com both show $19.99, while the comparison table lower on storeseo.com still prints $14.99. Until 1 December 2026 a Black Friday offer takes 80% off the first month of every paid plan: $3.99 for Lite, $7.99 for Essential, $19.99 for Growth and $49.99 for Advanced, then the regular price. Lite covers 100 products, 500 image optimisations and 1,000 AI credits and adds one-click schema markup, instant indexing requests, Google Analytics and Search Console and automatic sitemap submission. Essential covers 250 products, 2,000 images and 5,000 credits. Advanced covers 10,000 products, 50,000 images, 50,000 credits and adds multilingual SEO. All charges are billed in USD and recur every 30 days. Worth knowing: storeseo.com sells a Growth plan at $99.99 a month (1,000 products, 5,000 images, 12,500 AI credits, 200 keywords) that does not appear on the App Store listing at all, and also sells credit top-ups from $10 for 5,000 credits, $50 for 25,000 and $100 for 50,000. Rating 5.0 from 773 App Store reviews on 12 November 2026 (753 on 28 September, 674 on 19 August). Developer Storeware, Milton, Delaware; the app launched 19 October 2021 and carries Shopify's “Built for Shopify” badge.",
+   "price_note": "(read 2026-08-19 on apps.shopify.com/storeseo, re-verified 2026-09-28 and 2026-11-12; Lite was repriced in between) Free Forever covers 25 products with SEO scoring, 200 AI credits, 25 image optimisations, up to 5 tracked keywords, an LLMs.txt generator and Agents.md editor, an SEO migrator, alt-text optimisation and 24/7 chat support. Paid tiers are Lite $19.99, Essential $39.99 and Advanced $249.99 a month, each with a 7-day free trial. Lite was $14.99 a month in our readings from 19 August to 28 September 2026; on 12 November the listing and the plan cards on storeseo.com both show $19.99, while the comparison table lower on storeseo.com still prints $14.99. A Black Friday offer that ended on 1 December 2026 took 80% off the first month of every paid plan: $3.99 for Lite, $7.99 for Essential, $19.99 for Growth and $49.99 for Advanced, then the regular price. Lite covers 100 products, 500 image optimisations and 1,000 AI credits and adds one-click schema markup, instant indexing requests, Google Analytics and Search Console and automatic sitemap submission. Essential covers 250 products, 2,000 images and 5,000 credits. Advanced covers 10,000 products, 50,000 images, 50,000 credits and adds multilingual SEO. All charges are billed in USD and recur every 30 days. Worth knowing: storeseo.com sells a Growth plan at $99.99 a month (1,000 products, 5,000 images, 12,500 AI credits, 200 keywords) that does not appear on the App Store listing at all, and also sells credit top-ups from $10 for 5,000 credits, $50 for 25,000 and $100 for 50,000. Rating 5.0 from 773 App Store reviews on 12 November 2026 (753 on 28 September, 674 on 19 August). Developer Storeware, Milton, Delaware; the app launched 19 October 2021 and carries Shopify's “Built for Shopify” badge.",
    "flags": [
     {
      "flag": "usage_metered",

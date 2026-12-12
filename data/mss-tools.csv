@@ -51,13 +51,13 @@ Brandye,E-commerce,brandye.com,19.0,free_tier,https://aibuildermarketplace.com/b
 Bread & Butter,Marketing,breadbutter.io,49.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/bread-butter-review/,2026-07,$49,"a month per website (5,000 lead profiles)",public,2026-11-26
 Brevo,Growth & Revenue,brevo.com,,per_seat|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/brevo-review/,2026-07,€7,a month or €6.33 billed yearly,public,2026-12-03
 BSS B2B Lock,E-commerce,apps.shopify.com,9.99,free_tier,https://aibuildermarketplace.com/b2b/bss-b2b-lock-review/,2026-07,$9.99,"Basic Shopify · per month, Basic Shopify, the first paid plan, as listed on the Shopify App Store…",public,2026-11-22
-BSS B2B Request a Quote,E-commerce,apps.shopify.com,,,https://aibuildermarketplace.com/b2b/bss-b2b-request-a-quote-review/,2026-07,$19,"Growth · per month, Growth $19 / month, or $194.40/year, on the Shopify App Store listing…",public,2026-11-28
+BSS B2B Request a Quote,E-commerce,apps.shopify.com,,,https://aibuildermarketplace.com/b2b/bss-b2b-request-a-quote-review/,2026-07,$19,"Growth · per month, Growth $19 / month, or $194.40/year, on the Shopify App Store listing…",public,2026-12-12
 BSS B2B Solution,E-commerce,apps.shopify.com,29.0,addons_extra|free_tier,https://aibuildermarketplace.com/b2b/bss-b2b-solution-review/,2026-07,$29,"Essential · per month, Essential, the first paid plan, as listed on the Shopify App Store…",public,2026-11-21
 Buzz.ai,Sales & CRM,buzz.ai,79.0,per_seat|usage_metered,https://aibuildermarketplace.com/b2b/buzz-ai-review/,2026-07,$79,"per seat a month (500 credits/mo, billed monthly)",public,2026-11-07
 CallRail,Growth & Revenue,callrail.com,55.0,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/callrail-review/,2026-07,$55,"a month (plus usage), or $50 a month billed yearly",public,2026-10-13
 Campaign Monitor,Growth & Revenue,campaignmonitor.com,,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/campaign-monitor-review/,2026-07,€12.30,per month (€10.80 billed annually) up to 500 contacts,public,2026-10-09
 Campaigner,Growth & Revenue,campaigner.com,14.0,usage_metered|addons_extra,https://aibuildermarketplace.com/b2b/campaigner-review/,2026-07,$14,"per month at 1,000 contacts, but automation starts on Advanced at $35/mo",public,2026-10-15
-Capsule,Growth & Revenue,capsulecrm.com,,per_seat|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/capsule-review/,2026-07,,,see_details,2026-10-17
+Capsule,Growth & Revenue,capsulecrm.com,18.0,per_seat|addons_extra|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/capsule-review/,2026-07,$18,Starter · per user a month billed annually ($22 billed monthly),public,2026-12-12
 CarouselBot,Marketing,carouselbot.app,10.0,annual_lock,https://aibuildermarketplace.com/b2b/carouselbot-review/,2026-07,$10,Creator · billed monthly,public,2026-11-25
 Cartly,E-commerce,apps.shopify.com,16.99,,https://aibuildermarketplace.com/b2b/cartly-review/,2026-07,$16.99,"Growth · Growth for up to 100 orders a month, as the in-app pricing table…",public,2026-11-21
 ChatGPT AI Product Description,E-commerce,profitoniumapps.com,19.0,usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/chatgpt-ai-product-description-review/,2026-07,$19,"Basic · per month for 2,000 credits, billed in USD every 30 days",public,2026-11-17
@@ -193,7 +193,7 @@ Nextify.ai,Marketing,nextify.ai,29.0,usage_metered|addons_extra|free_tier,https:
 NiceJob,Growth & Revenue,nicejob.com,75.0,addons_extra,https://aibuildermarketplace.com/b2b/nicejob-review/,2026-07,$75,per month,public,2026-10-13
 noCRM,Sales & CRM,nocrm.io,,per_seat|annual_lock,https://aibuildermarketplace.com/b2b/nocrm-review/,2026-07,€11,Starter · per user per month on annual billing,public,2026-10-14
 Notify Me,Growth & Revenue,notify-me.io,9.9,usage_metered,https://aibuildermarketplace.com/b2b/notify-me-review/,2026-07,$9.90,per month or $79.21/yr,public,2026-11-17
-Nutshell,Growth & Revenue,nutshell.com,13.0,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/nutshell-review/,2026-07,$13,per user a month on annual billing ($19 billed monthly),public,2026-10-16
+Nutshell,Growth & Revenue,nutshell.com,13.0,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/nutshell-review/,2026-07,$13,per user a month on annual billing ($19 billed monthly),public,2026-12-12
 Omneky,Marketing,omneky.com,29.0,usage_metered,https://aibuildermarketplace.com/b2b/omneky-review/,2026-07,$29,Lite · billed monthly,public,2026-10-24
 Omniseo,Growth & Revenue,omniseo.com,45.0,annual_lock,https://aibuildermarketplace.com/b2b/omniseo-review/,2026-07,$45,"per month (25 saved prompts, 5 seats, all 10 AI platforms)",public,2026-11-16
 Oneflow,Sales & CRM,oneflow.com,,per_seat|addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/oneflow-review/,2026-07,€50,"per user a month billed annually, 5-user minimum (floor €250/month)",public,2026-10-05
@@ -207,7 +207,7 @@ PageFly,E-commerce,pagefly.io,24.0,usage_metered,https://aibuildermarketplace.co
 PagePulse,Marketing,getpagepulse.io,29.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/pagepulse-review/,2026-07,$29,a month billed annually ($36 billed monthly) for two pages,public,2026-10-16
 Pangram,Operations & Workflow,pangram.com,20.0,per_seat|usage_metered|free_tier,https://aibuildermarketplace.com/b2b/pangram-review/,2026-07,$20,per month ($15 billed yearly),public,2026-11-28
 Parallel AI,Growth & Revenue,parallellabs.app,29.0,usage_metered|addons_extra|free_tier,https://aibuildermarketplace.com/b2b/parallel-ai-review/,2026-07,$29,"Starter · Starter billed monthly, unlimited AI work and leads under fair use…",public,2026-11-03
-PartnerStack,Marketing,partnerstack.com,,,https://aibuildermarketplace.com/b2b/partnerstack-review/,2026-07,,,see_details,2026-10-16
+PartnerStack,Marketing,partnerstack.com,,,https://aibuildermarketplace.com/b2b/partnerstack-review/,2026-07,,,see_details,2026-12-12
 Pecan AI,Growth & Revenue,pecan.ai,,quote_only,https://aibuildermarketplace.com/b2b/pecan-ai-review/,2026-07,,,quote_only,2026-09-29
 Pickeasy,E-commerce,logbase.io,9.99,,https://aibuildermarketplace.com/b2b/pickeasy-review/,2026-07,$9.99,"Starter · a month for one location with delivery, pickup and shipping slots…",public,2026-11-17
 Piktochart,Design & Content,piktochart.com,10.0,per_seat|usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/piktochart-review/,2026-07,$10,per member per month billed yearly ($15 monthly),public,2026-11-17
@@ -234,7 +234,7 @@ Pumper Bundles,Growth & Revenue,pumper.run,,usage_metered|free_tier,https://aibu
 PushOwl,Growth & Revenue,pushowl.com,19.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/pushowl-review/,2026-07,$19,"per month ($180/yr) for 10,000 web push messages",public,2026-11-17
 Pythago,E-commerce,pythago.io,59.0,usage_metered,https://aibuildermarketplace.com/b2b/pythago-review/,2026-07,$59,a month,public,2026-09-22
 Quartile,E-commerce,quartile.com,,quote_only,https://aibuildermarketplace.com/b2b/quartile-review/,2026-07,,,quote_only,2026-11-21
-Rank Math,Growth & Revenue,rankmath.com,,usage_metered|renewal_jump|free_tier,https://aibuildermarketplace.com/b2b/rank-math-review/,2026-07,€7.99,"a month billed annually, excl",public,2026-10-16
+Rank Math,Growth & Revenue,rankmath.com,,usage_metered|renewal_jump|free_tier,https://aibuildermarketplace.com/b2b/rank-math-review/,2026-07,€7.99,"a month billed annually, excl",public,2026-12-12
 RankBolt,SEO & Marketing,rankbolt.ai,,addons_extra,https://aibuildermarketplace.com/b2b/rankbolt-review/,2026-07,,,see_details,2026-11-06
 RankSlide,SEO & Marketing,rankslide.com,,,https://aibuildermarketplace.com/b2b/rankslide-review/,2026-07,$48,Starter yearly · Starter is $48 a year for 1 site,public,2026-11-11
 Rapid Search,E-commerce,rapidsearch.app,14.0,usage_metered|annual_lock|free_tier,https://aibuildermarketplace.com/b2b/rapid-search-review/,2026-07,$14,"Basic 1 · per month for 5,000 monthly sessions and 100,000 products, unbranded…",public,2026-11-16
@@ -284,7 +284,7 @@ ShipProtect ShippingProtection,E-commerce,apps.shopify.com,9.99,,https://aibuild
 ShopTrueProfit,E-commerce,shoptrueprofit.com,7.0,usage_metered|free_tier,https://aibuildermarketplace.com/b2b/shoptrueprofit-review/,2026-07,$7,Monthly · Monthly $7 a month with cancel anytime,public,2026-11-13
 Shorby,Growth & Revenue,shorby.com,15.0,,https://aibuildermarketplace.com/b2b/shorby-review/,2026-07,$15,"per month, or $12/mo billed annually",public,2026-09-25
 Signitic,Marketing,signitic.com,,per_seat,https://aibuildermarketplace.com/b2b/signitic-review/,2026-07,€1,"Standard · per user per month, minimum 20 licences",public,2026-10-19
-Similarweb,SEO & Marketing,similarweb.com,125.0,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/similarweb-review/,2026-07,$125,per month on annual billing ($199 monthly) for one user,public,2026-10-16
+Similarweb,SEO & Marketing,similarweb.com,125.0,addons_extra|annual_lock,https://aibuildermarketplace.com/b2b/similarweb-review/,2026-07,$125,per month on annual billing ($199 monthly) for one user,public,2026-12-12
 Skip To Checkout,E-commerce,effectify.io,,,https://aibuildermarketplace.com/b2b/skip-to-checkout-review/,2026-07,,,see_details,2026-10-19
 Sledge,E-commerce,apps.shopify.com,29.99,free_tier,https://aibuildermarketplace.com/b2b/sledge-review/,2026-07,$29.99,"Pro · Pro $29.99 a month on the Shopify App Store listing, read 3 December…",public,2026-12-03
 Smartli,Growth & Revenue,smartli.ai,39.0,annual_lock,https://aibuildermarketplace.com/b2b/smartli-review/,2026-07,$39,"per month, monthly only (drops on annual billing)",public,2026-11-17

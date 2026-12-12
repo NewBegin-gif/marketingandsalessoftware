@@ -373,7 +373,7 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/xA9Wnr5jNfM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Cloro Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The free tier is a sampler, not a trial of the real thing: 500 credits is about 100 async ChatGPT answers at the 5-credit rate we were actually charged, and their table lists 7 for a full response. Fewer, if you call it synchronously -- and one concurrent job means you queue. Anyone running a daily visibility check across a hundred keywords burns through it in about two days. Read the credit table before the price table -- the same $100 buys 250,000 credits, which is 35,700 full ChatGPT calls or 62,500 Gemini ones, so your engine mix decides your bill more than your plan does. And nothing carries: their FAQ, read 17 September 2026, states that unused credits expire at the end of every cycle, so a quiet month is money gone rather than headroom for a busy one.</video:description>
+      <video:description>The 500-credit base allocation covers up to 100 basic async ChatGPT requests. Cloro lists 5 credits for a basic async or batch request and 7 for a basic sync request, as of 11 December 2026. Fewer, if you call it synchronously -- and one concurrent job means you queue. A daily visibility check across 100 keywords uses 500 base credits before any add-ons. Read the credit table before the price table -- the same $100 buys 250,000 credits, which is 50,000 basic async ChatGPT requests or 62,500 basic async Gemini requests, so your engine mix decides your bill more than your plan does. And nothing carries: their FAQ, read 17 September 2026, states that unused credits expire at the end of every cycle, so a quiet month is money gone rather than headroom for a busy one.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/xA9Wnr5jNfM</video:player_loc>
     <video:publication_date>2026-09-13T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1061,16 +1061,6 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
     </video:video>
   </url>
   <url>
-    <loc>https://marketingandsalessoftware.com/leadpages-review.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/8pQcCdyMKOI/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Leadpages Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>It&#x27;s the value pick, not the optimisation pick, if you&#x27;re spending big on ads, Unbounce&#x27;s Smart Traffic and Instapage&#x27;s 1:1 personalisation go deeper.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/8pQcCdyMKOI</video:player_loc>
-    <video:publication_date>2026-07-15T00:00:00+00:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
     <loc>https://marketingandsalessoftware.com/learnworlds-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/7vXk8Gh2Ivc/hqdefault.jpg</video:thumbnail_loc>
@@ -1491,6 +1481,16 @@ The two pricing pages tell different stories. The Shopify listing stops at Basic
     </video:video>
   </url>
   <url>
+    <loc>https://marketingandsalessoftware.com/replo-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WWJJOFa3EOw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Replo Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>On the free plan we got one-time usage only, 1,000 credits, and the agent had not finished a landing page after about 12 minutes. The pricing page does not say how many pages an amount of usage builds, and a custom domain needs a paid plan. A weekly business report email was switched on by default at sign-up and again in the project settings.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/WWJJOFa3EOw</video:player_loc>
+    <video:publication_date>2026-12-12T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://marketingandsalessoftware.com/reply-io-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/bOOssMVnRDI/hqdefault.jpg</video:thumbnail_loc>
@@ -1806,6 +1806,16 @@ On Pro the monthly allowances are 1,000 campaign emails and 1,000 AI chats per u
 Month-to-month billing costs about a third more than yearly: $39 against $29 on Pro, $79 against $59 on Business. There is no free plan, and the pricing page does not state a trial length; it says the checkout shows any trial terms. SoftSync&#x27;s own home page says it has no integrations directory and instead gives your AI agent a way in through the API and MCP access; if your stack depends on ready-made connectors, check the specific ones on the integrations page before you commit. We found no independent buyer reviews we could read, so the only voices on the site are the testimonials SoftSync chose, most of them from founders and investors rather than daily users.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/9d4bHRCeCk8</video:player_loc>
     <video:publication_date>2026-10-07T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marketingandsalessoftware.com/squatio-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/THLMl1ir5Xg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Squatio Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>Our test left the accuracy of the data open: every result row showed the same +5% trend, one row read Low Comp 0/10 next to a Strong score, a yoga mat strap sat under Electronics, and a new account already showed tracked keywords and ASINs that look like sample data. The page itself says deep competitor metrics are still being finalised.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/THLMl1ir5Xg</video:player_loc>
+    <video:publication_date>2026-12-12T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
