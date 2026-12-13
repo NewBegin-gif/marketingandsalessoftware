@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 362,
-  "flags": 550,
+  "flags": 549,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -3378,11 +3378,11 @@
    "category": "Growth & Revenue",
    "domain": "frase.io",
    "review_url": "https://aibuildermarketplace.com/b2b/frase-review/",
-   "from_price_usd_mo": 39.0,
-   "entry_price": "$39",
-   "entry_price_terms": "per month billed yearly ($49 monthly), 1 seat, 1 site",
+   "from_price_usd_mo": 55.0,
+   "entry_price": "$55",
+   "entry_price_terms": "Starter · per month billed yearly ($660 a year)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-21 against Frase's own machine-readable pricing file frase.io/pricing.md; every plan price below was unchanged from our 17 August, 14 September and 3 October readings) The headline figure is the yearly rate; paying month to month costs about 25% more, and both are shown on the page. Starter $39/mo billed yearly against $49/mo monthly: 1 seat, 1 site, 10 articles and 50 audit pages a month, Content Guard watching 10 pages. Professional $103/mo yearly against $129/mo monthly: 3 seats, 5 sites, 40 articles and 250 audit pages, extra seats $29/mo. Scale $239/mo yearly against $299/mo monthly: 5 seats, up to 10 domains, 100 articles and 1,000 audit pages, Content Guard watching 300 pages, extra seats $29/mo. The trial is 7 days with no credit card. FraseCMS hosting is included free up to 100,000 page views a month; Basic at $19/mo on top of a paid plan raises that to 250,000, drops the Frase badge and lets the blog sit on your own domain or a subdirectory, and Pro is $99/mo at a million page views, with $1.00 and $0.50 per extra 1,000 page views and a spend cap set at the base price by default. On Starter, Frase stops at the limit rather than billing you extra; on Professional and Scale you can switch on pay-as-you-go capacity, so there the sticker price is a floor rather than a ceiling: Professional adds $5 per extra article, $0.50 per audit page and $0.25 per AI prompt, Scale $4, $0.40 and $0.20. API, MCP and CLI requests are capped at 5,000, 20,000 and 50,000 a month on the three self-serve plans. Every plan also tracks how AI answers mention your brand (Frase calls it AI Visibility), daily and with alerts: Starter covers ChatGPT and Google AI, Professional adds Perplexity, and Scale adds Claude and Gemini (pricing and feature pages read 21 October 2026). How many prompts each plan tracks for this is not stated.",
+   "price_note": "(re-read 2026-12-13 on frase.io/pricing.md and frase.io/pricing in served HTML; every plan price rose since our 21 October reading, when Starter was $39, Professional $103 and Scale $239 a month billed yearly) The headline figure is the yearly rate; paying month to month costs about 25% more, and both are on the page. Starter $55/mo billed yearly ($660 a year) against $69/mo monthly: 1 seat, 1 hosted Agentic CMS site or a connected CMS, 10 AI-researched articles and 50 site audit pages a month, AI Visibility tracking 20 questions a day on ChatGPT and Google AI, Content Guard watching 10 live pages. Professional $127/mo yearly ($1,524) against $159/mo monthly: 3 seats, up to 5 sites, 40 articles and 250 audit pages, 50 tracked questions with Perplexity and AI crawler logs added, Content Guard on 75 pages, plus the content calendar and internal linking. Scale $359/mo yearly ($4,308) against $449/mo monthly: 5 seats, up to 10 sites, 100 articles and 1,000 audit pages, 75 tracked questions with Claude and Gemini added, Content Guard on 300 pages and exportable client-ready reports. Extra seats are $29/mo each on Professional and Scale; Starter is a single seat. Enterprise is custom, with 500 tracked questions, white-label reports, SSO/SAML and an SLA. The trial is 7 days with no credit card and runs Professional's feature set in trial quantities. Starter pauses at its monthly limits; Professional and Scale offer optional pay-as-you-go for content features, off by default with a spend cap you set. The pricing page no longer prints per-unit overage rates or separate FraseCMS hosting tiers: the rates we read on 3 October 2026 ($5 per extra article, $0.50 per audit page and $0.25 per AI prompt on Professional; $4, $0.40 and $0.20 on Scale) and the FraseCMS Basic ($19/mo) and Pro ($99/mo) tiers are historical and not confirmed today. MCP, CLI and REST API use is budgeted at 5,000, 20,000 and 50,000 heavy operations a month on the three self-serve plans; routine reads are free and unbilled. Prices in USD.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -3390,20 +3390,12 @@
      "evidence_excerpt": "The article quotas pinch if you publish at volume (overage docs bill each), and it's a research-and-optimization tool, not a magic ranking button: it speeds up briefs, it doesn't replace the writing …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
-    },
-    {
-     "flag": "addons_extra",
-     "evidence": "FraseCMS hosting is included free up to 100,000 page views a month; Basic at $19/mo on top of a paid plan raises that to 250,000, drops the Frase badge and lets the blog sit on your own domain or a subdirectory, and Pro is $99/mo at a million page views, with $1.00 and $0.50 per extra 1,000 page views and a spend cap set at the base price by default.",
-     "evidence_excerpt": "FraseCMS hosting is included free up to 100,000 page views a month; Basic at $19/mo on top of a paid plan raises that to 250,000, drops the Frase badge and lets the blog sit on your own domain or a s…",
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-21",
-   "first_observed_at": "2026-10-21"
+   "price_verified_at": "2026-12-13",
+   "first_observed_at": "2026-12-13"
   },
   {
    "name": "Froonze",
@@ -7708,40 +7700,40 @@
    "category": "Marketing",
    "domain": "sender.net",
    "review_url": "https://aibuildermarketplace.com/b2b/sender-review/",
-   "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-10-20; first read 2026-10-13 in a live browser on sender.net/pricing from a Netherlands connection, which shows euros, in both the annual and the monthly view with the FAQ opened; the US copy of the same page read the same night lists Standard at $108 a year, $75.60 the first year, and Professional at $180 a year, $126 the first year) Sender prices by the size of your list on a slider, and every figure here is for the lowest step. The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, landing pages, signup forms and popups and transactional emails; your emails and forms carry Sender branding. Standard is 8.01€ a month on monthly billing for up to 500 subscribers and 6,000 emails a month, with 3 seats, no branding, SMS, unlimited templates and landing pages, A/B testing and ecommerce reports. Professional is 13.36€ a month for the same 500 subscribers and 12,000 emails, with 10 seats, a monthly SMS credit, advanced automation and reports, priority support and, on plans of 20,000 subscribers and up, a dedicated IP on request at no extra cost. Annual billing is the monthly price times twelve (96.18€ for Standard, 160.30€ for Professional), with 30% off the first year for first-time users: 67.32€ and 112.21€. Monthly email allowance on paid plans is 12 times your subscriber count on Standard and 24 times on Professional, with no daily sending limits. Enterprise is custom. A pay-as-you-go option sells credits without a subscription: 26€ for 5,000 emails. SMS is bought per message by destination country (0.107€ to the Netherlands on our reading of 20 October 2026). Prices exclude VAT. Every new account gets a 14-day Professional trial with no card, after which it falls back to Free.",
+   "from_price_usd_mo": 9.0,
+   "entry_price": "$9",
+   "entry_price_terms": "Standard · per month billed monthly at the lowest subscriber step, excluding VAT",
+   "pricing_status": "public",
+   "price_note": "(re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection, and the 30% first-year discount we noted then is gone) Sender prices by the size of your list. The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms and popups, up to 10 landing pages and transactional email; emails, forms and landing pages carry Sender branding. Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, resend to non-openers and ecommerce reports. Professional starts at $15 a month for 500 subscribers and 12,000 emails, with 10 seats, SMS automation, free SMS credits each month equal to the plan fee, advanced editor features, advanced automation and reports, and priority support. Annual billing saves 20%, permanently and including renewals, according to the price list: $7.20 a month ($86.40 a year) for Standard and $12 a month ($144 a year) for Professional at 500 subscribers. The price list publishes every step up to 200,000 subscribers; at 2,500 subscribers Standard is $27 a month and Professional $44, at 10,000 they are $69 and $127, all on monthly billing. The monthly email allowance is 12 times the subscriber limit on Standard and 24 times on Professional, with no daily sending limit. At the limit Sender charges no overage and does not upgrade you; you cannot send more until the plan renews. Unsubscribed, bounced and spam-complaint contacts do not count toward the plan. A dedicated IP and the done-for-you migration are included on Professional from 20,000 subscribers. Enterprise is custom. Pay-as-you-go credits are sold without a subscription, from €26 for 5,000 emails on the price list ($29 on the US pricing page). SMS is bought per message by destination country (0.107€ to the Netherlands on our reading of 20 October 2026). Prices exclude VAT. Every new account gets a 14-day Professional trial with no card, after which it stays on Free.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Professional is 13.36€ a month for the same 500 subscribers and 12,000 emails, with 10 seats, a monthly SMS credit, advanced automation and reports, priority support and, on plans of 20,000 subscribers and up, a dedicated IP on request at no extra cost.",
-     "evidence_excerpt": "Professional is 13.36€ a month for the same 500 subscribers and 12,000 emails, with 10 seats, a monthly SMS credit, advanced automation and reports, priority support and, on plans of 20,000 subscribe…",
+     "evidence": "Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, resend to non-openers and ecommerce reports.",
+     "evidence_excerpt": "Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, …",
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-20"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "annual_lock",
-     "evidence": "Annual billing is the monthly price times twelve (96.18€ for Standard, 160.30€ for Professional), with 30% off the first year for first-time users: 67.32€ and 112.21€.",
+     "evidence": "Annual billing saves 20%, permanently and including renewals, according to the price list: $7.20 a month ($86.40 a year) for Standard and $12 a month ($144 a year) for Professional at 500 subscribers.",
      "evidence_excerpt": null,
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-20"
+     "verified_at": "2026-12-13"
     },
     {
      "flag": "free_tier",
-     "evidence": "The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, landing pages, signup forms and popups and transactional emails; your emails and forms carry Sender branding.",
-     "evidence_excerpt": "The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, landing pages, signup forms …",
+     "evidence": "The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms and popups, up to 10 landing pages and transactional email; emails, forms and landing pages carry Sender branding.",
+     "evidence_excerpt": "The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms a…",
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-20"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-20",
-   "first_observed_at": "2026-10-20"
+   "price_verified_at": "2026-12-13",
+   "first_observed_at": "2026-12-13"
   },
   {
    "name": "SendHQ",
@@ -8110,7 +8102,7 @@
    "entry_price": "€1",
    "entry_price_terms": "Standard · per user per month, minimum 20 licences",
    "pricing_status": "public",
-   "price_note": "(price read 2026-09-14; re-verified 2026-10-19 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tiers. Free covers organisations up to 19 employees and gives one signature template, one banner campaign, and a Signitic badge at the bottom of every signature that the plan does not let you remove. The paid tier — the card the page marks Most popular — is €1 per user with a minimum of 20 licences, and it is where the caps come off: unlimited signature templates, unlimited banner campaigns, a custom subdomain for deliverability, multi-entity segmentation, A/B testing with click statistics, and no badge. That card prints the euro and the word user but never a period; the ROI calculator further down the same page settles it, pricing 100 employees at 1 200 € a year, which is twelve euros per user per year — so the euro is monthly, and the 20-licence minimum puts the real floor at twenty euros a month. The third tier is Custom and carries no public figure: advanced permission management, campaign targeting from CRM lists, HRIS/SFTP integration, vCard digital business cards and a dedicated support team all sit behind a quote. Registered non-profits are offered 50% off subject to an eligibility check.",
+   "price_note": "(price read 2026-09-14; re-verified 2026-10-19 and 2026-12-13 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tiers. Free covers organisations up to 19 employees and gives one signature template, one banner campaign, and a Signitic badge at the bottom of every signature that the plan does not let you remove. The paid tier — the card the page marks Most popular — is €1 per user with a minimum of 20 licences, and it is where the caps come off: unlimited signature templates, unlimited banner campaigns, a custom subdomain for deliverability, multi-entity segmentation, A/B testing with click statistics, and no badge. Until our October reading that card printed the euro and the word user but never a period (on 13 December 2026 it reads \"€1 per user/month, excl. VAT\"); the ROI calculator further down the same page settles it, pricing 100 employees at 1 200 € a year, which is twelve euros per user per year — so the euro is monthly, and the 20-licence minimum puts the real floor at twenty euros a month. The third tier is Custom and carries no public figure: advanced permission management, campaign targeting from CRM lists, HRIS/SFTP integration, vCard digital business cards and a dedicated support team all sit behind a quote. Registered non-profits are offered 50% off subject to an eligibility check.",
    "flags": [
     {
      "flag": "per_seat",
@@ -8118,11 +8110,11 @@
      "evidence_excerpt": "The paid tier — the card the page marks Most popular — is €1 per user with a minimum of 20 licences, and it is where the caps come off: unlimited signature templates, unlimited banner campaigns, a cu…",
      "source_url": "https://www.signitic.com/en/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-13"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-19",
+   "price_verified_at": "2026-12-13",
    "first_observed_at": "2026-09-14"
   },
   {
@@ -8166,10 +8158,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-10-19 on apps.shopify.com/cart-auto-update, where the listing now names the app PF: Skip To Checkout/Skip Cart; first read 2026-09-18) Free, and free is the only plan. The listing carries no pricing table at all: no paid tier, no usage meter and no surcharge tied to your Shopify plan. The app has been on the App Store since 29 November 2019 and carries Shopify's Built for Shopify badge, which is the store's own bar for performance, design and integration. One of the 34 reviews on the listing on 18 September (36 on 19 October) alleges being billed twice, which is worth knowing about an app the listing prices at nothing; we cannot verify that claim from the outside, and the listing shows no charge to make.",
+   "price_note": "(re-verified 2026-10-19 and 2026-12-13 on apps.shopify.com/cart-auto-update, where the listing now names the app PF: Skip To Checkout/Skip Cart; first read 2026-09-18) Free, and free is the only plan. The listing carries no pricing table at all: no paid tier, no usage meter and no surcharge tied to your Shopify plan. The app has been on the App Store since 29 November 2019 and carries Shopify's Built for Shopify badge, which is the store's own bar for performance, design and integration. One of the 34 reviews on the listing on 18 September (36 on 19 October, 37 on 13 December) alleges being billed twice, which is worth knowing about an app the listing prices at nothing; we cannot verify that claim from the outside, and the listing shows no charge to make.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-19",
+   "price_verified_at": "2026-12-13",
    "first_observed_at": "2026-10-19"
   },
   {

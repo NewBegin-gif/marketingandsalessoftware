@@ -681,8 +681,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Frase
 - Review: https://marketingandsalessoftware.com/frase-review.html
 - Hands-on: tested by us on 2026-10-20. Measured 2026-10-20: A site is required. Without one Frase said 'No sites configured. Add a site first to create content bound to it.' Adding our domain asked for no verification, and the website analysis could be skipped.
-- Verdict: Frase: Starter $39/mo billed yearly against $49/mo monthly. The article quotas pinch if you publish at volume (overage docs bill each).
-- Price: (re-verified 2026-10-21 against Frase's own machine-readable pricing file frase.io/pricing.md; every plan price below was unchanged from our 17 August, 14 September and 3 October readings) The headline figure is the yearly rate; paying month to month costs about 25% more, and both are shown on the page. Starter $39/mo billed yearly against $49/mo monthly: 1 seat, 1 site, 10 articles and 50 audit pages a month,…
+- Verdict: Frase: Starter $55/mo billed yearly ($660 a year) against $69/mo monthly. The article quotas pinch if you publish at volume (overage docs bill each).
+- Price: (re-read 2026-12-13 on frase.io/pricing.md and frase.io/pricing in served HTML; every plan price rose since our 21 October reading, when Starter was $39, Professional $103 and Scale $239 a month billed yearly) The headline figure is the yearly rate; paying month to month costs about 25% more, and both are on the page. Starter $55/mo billed yearly ($660 a year) against $69/mo monthly: 1 seat, 1 hosted Agentic CMS…
 
 ## Froonze
 - Review: https://marketingandsalessoftware.com/froonze-review.html
@@ -1558,7 +1558,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/sender-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Your contact list is now ready". What we saw: A group Test List and one test contact were made by pasting an address; the message Your contact list is now ready came about 1 minute after…
 - Verdict: Sender: The Free Forever plan costs nothing, needs no card. The cheapest paid price only covers 500 subscribers, fewer than the 2,500 on the free plan.
-- Price: (re-verified 2026-10-20; first read 2026-10-13 in a live browser on sender.net/pricing from a Netherlands connection, which shows euros, in both the annual and the monthly view with the FAQ opened; the US copy of the same page read the same night lists Standard at $108 a year, $75.60 the first year, and Professional at $180 a year, $126 the first year) Sender prices by the size of your list on a slider, and every…
+- Price: (re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection, and the 30% first-year discount we noted then is gone) Sender prices by the size of your list. The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500…
 
 ## SEO Space
 - Review: https://marketingandsalessoftware.com/seo-space-review.html
@@ -1624,7 +1624,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/signitic-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Signitic's own pricing page, read in euros from a European connection, carries three tiers. The homepage sells deployment 'without going through IT'.
-- Price: (price read 2026-09-14; re-verified 2026-10-19 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tiers. Free covers organisations up to 19 employees and gives one signature template, one banner campaign, and a Signitic badge at the bottom of every signature that the plan does not let you remove.
+- Price: (price read 2026-09-14; re-verified 2026-10-19 and 2026-12-13 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tiers. Free covers organisations up to 19 employees and gives one signature template, one banner campaign, and a Signitic badge at the bottom of every signature that the plan does not let you remove.
 
 ## Similarweb
 - Review: https://marketingandsalessoftware.com/similarweb-review.html
@@ -1636,7 +1636,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/skip-to-checkout-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The app shows the label Free Plan and the listing says free; there was no plan page and no Shopify approval screen, nothing was paid and no card was asked.
 - Verdict: Skip To Checkout: Free, and free is the only plan. The cart skip blinds the measurement you would use to judge it.
-- Price: (re-verified 2026-10-19 on apps.shopify.com/cart-auto-update, where the listing now names the app PF: Skip To Checkout/Skip Cart; first read 2026-09-18) Free, and free is the only plan. The listing carries no pricing table at all: no paid tier, no usage meter and no surcharge tied to your Shopify plan.
+- Price: (re-verified 2026-10-19 and 2026-12-13 on apps.shopify.com/cart-auto-update, where the listing now names the app PF: Skip To Checkout/Skip Cart; first read 2026-09-18) Free, and free is the only plan. The listing carries no pricing table at all: no paid tier, no usage meter and no surcharge tied to your Shopify plan.
 
 ## Sledge
 - Review: https://marketingandsalessoftware.com/sledge-review.html
