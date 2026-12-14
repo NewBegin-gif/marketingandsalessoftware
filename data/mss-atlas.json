@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 362,
-  "flags": 549,
+  "flags": 547,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -561,22 +561,22 @@
    "review_url": "https://aibuildermarketplace.com/b2b/atlas-ai-store-builder-review/",
    "from_price_usd_mo": 39.0,
    "entry_price": "$39",
-   "entry_price_terms": "All-in-one · per month, plus usage charges that scale with the revenue your store…",
+   "entry_price_terms": "All-in-one · per month on the Shopify App Store listing, plus usage charges…",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 on apps.shopify.com/dropshipt and helloatlas.io; first read 2026-08-18) The listing says “Free to install”, but that is the development-store tier. A real store runs on the All-in-One plan at $39 a month, billed in USD with a 7-day free trial. What $39 buys is capped rather than unlimited. On 9 October 2026 the vendor's pricing section lists up to 10 published pages (it was 5 on 18 August), up to $1,000 of bundle revenue and up to 250 cart orders; AI photos, listed at 50 in August, no longer appear in that list. Their pricing page states it plainly: “you’ll be charged the base plan fees and given access to features to a limit, any additional uses for those features can be purchased as shown in the per feature pricing”, but the rendered page showed no per-feature prices on 9 October. The App Store listing adds that “additional charges apply as your store generates revenue and impact”, and that recurring and usage-based charges are billed every 30 days.",
+   "price_note": "(re-verified 2026-12-14 on apps.shopify.com/dropshipt and helloatlas.io; first read 2026-08-18) The listing says “Free to install”, but that is the development-store tier. A real store runs on the All-in-One plan at $39 a month, billed in USD with a 7-day free trial. What $39 buys is capped rather than unlimited. On 9 October 2026 the vendor's pricing section lists up to 10 published pages (it was 5 on 18 August), up to $1,000 of bundle revenue and up to 250 cart orders; AI photos, listed at 50 in August, no longer appear in that list. Their pricing page states it plainly: “you’ll be charged the base plan fees and given access to features to a limit, any additional uses for those features can be purchased as shown in the per feature pricing”, but the rendered page showed no per-feature prices on 9 October. The App Store listing adds that “additional charges apply as your store generates revenue and impact”, and that recurring and usage-based charges are billed every 30 days. Read again on 14 December 2026: the App Store listing is unchanged (development stores free, All-in-One $39 a month with a 7-day free trial, “Additional charges apply as your store generates revenue and impact”, billed in USD every 30 days), but helloatlas.io no longer shows the capped list. Its FAQ now says “You start free with 15 credits and no card”, that publishing needs a paid plan, and that “Launch starts at $25/month and Scale at $49/month, from 100 to 1,000 credits a month. Yearly billing gets you 2 months free.” A full store build uses 3 credits, a product page 2 and a pre-sell page 1, and unused plan credits carry over for up to 2 months. Neither page says whether these credit plans replace the $39 Shopify plan or which one bills a store that installs from the App Store.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "meter: unit · published pages, bundle revenue, cart orders",
+     "evidence": "Its FAQ now says “You start free with 15 credits and no card”, that publishing needs a paid plan, and that “Launch starts at $25/month and Scale at $49/month, from 100 to 1,000 credits a month.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/dropshipt",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-09"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-09",
-   "first_observed_at": "2026-10-09"
+   "price_verified_at": "2026-12-14",
+   "first_observed_at": "2026-12-14"
   },
   {
    "name": "Atria",
@@ -8552,7 +8552,7 @@
    "entry_price": "$15",
    "entry_price_terms": "Starter · per month, removing Storista's branding and adding Instagram/TikTok…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-10 on apps.shopify.com/storista-stories, listed as “Storista Shoppable Videos UGC”, and on storista.io/pricing) Four tiers. Free lists unlimited videos and views, Shop app integration and manual import from Instagram and TikTok, and keeps Storista branding on the widget; Storista's pricing FAQ also says the Free plan includes unlimited videos. Starter is $15 a month and adds GEO/SEO optimisation, multiple products per video, manual videos on product pages, removal of the Storista branding, auto-sync from Instagram and TikTok and manual caption uploads. Growth is $49 a month and adds AI Smart Tagging, advanced analytics, auto captions in 40 languages, A/B tests and smart videos on product pages. Scale is $199 a month for Shopify Plus stores and adds VIP support, multiple stores and custom widgets. Every paid tier carries a 14-day free trial, and storista.io says you are not charged if you cancel during it. On annual billing, Starter is $12 a month, Growth is $39, and Scale is $159. Charges are in USD. When we first read the listing on 23 August 2026 the tiers were called Basic and Business, Free stopped at 10 videos and Basic at 50, and storista.io sold a different product, AI-generated UGC video priced per render; read on 10 October 2026, storista.io sells this same widget. Developer Storista LLC, Sheridan, Wyoming; the app launched on 19 February 2021 and had 54 reviews at a 4.9 average on 10 October 2026.",
+   "price_note": "(re-verified 2026-12-14 with no amount changed; first read in this form 2026-10-10 on apps.shopify.com/storista-stories, listed as “Storista Shoppable Videos UGC”, and on storista.io/pricing) Four tiers. Free lists unlimited videos and views, Shop app integration and manual import from Instagram and TikTok, and keeps Storista branding on the widget; Storista's pricing FAQ also says the Free plan includes unlimited videos. Starter is $15 a month and adds GEO/SEO optimisation, multiple products per video, manual videos on product pages, removal of the Storista branding, auto-sync from Instagram and TikTok and manual caption uploads. Growth is $49 a month and adds AI Smart Tagging, advanced analytics, auto captions in 40 languages, A/B tests and smart videos on product pages. Scale is $199 a month for Shopify Plus stores and adds VIP support, multiple stores and custom widgets. Every paid tier carries a 14-day free trial, and storista.io says you are not charged if you cancel during it. On annual billing, Starter is $12 a month, Growth is $39, and Scale is $159. Charges are in USD. When we first read the listing on 23 August 2026 the tiers were called Basic and Business, Free stopped at 10 videos and Basic at 50, and storista.io sold a different product, AI-generated UGC video priced per render; read on 10 October 2026, storista.io sells this same widget. Developer Storista LLC, Sheridan, Wyoming; the app launched on 19 February 2021 and had 54 reviews at a 4.9 average on 10 October 2026.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -8560,7 +8560,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/storista-stories",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-03"
+     "verified_at": "2026-12-14"
     },
     {
      "flag": "free_tier",
@@ -8568,12 +8568,12 @@
      "evidence_excerpt": "Free lists unlimited videos and views, Shop app integration and manual import from Instagram and TikTok, and keeps Storista branding on the widget; Storista's pricing FAQ also says the Free plan incl…",
      "source_url": "https://apps.shopify.com/storista-stories",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-03"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-03",
-   "first_observed_at": "2026-10-10"
+   "price_verified_at": "2026-12-14",
+   "first_observed_at": "2026-12-14"
   },
   {
    "name": "Storylane",
@@ -10063,38 +10063,22 @@
    "domain": "zoominfo.com",
    "review_url": "https://aibuildermarketplace.com/b2b/zoominfo-review/",
    "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "quote_only",
-   "price_note": "Sales-gated, re-verified on 2026-10-08: the pricing page now loads and names the packages (Sales: Professional, Copilot Advanced and Copilot Enterprise; Marketing: Demand with 75K included credits, ABM Lite, and ABM Enterprise with 150K included credits) but prints no amount, only a form to request pricing. There is no free plan; the Sales tiers carry a free-trial sign-up, the Marketing packages a demo. ZoomInfo's licence terms say the agreement is not cancellable and runs until it expires; the term itself is set in your order form. Contracts typically start around $15k and the median runs near $32k a year, climbing once seats, credits and add-ons (intent data, international coverage) stack up — but those are third-party figures, not ZoomInfo's, and every deal is negotiated annually. Expect a multi-year push and price the credits, not just the seats.",
+   "entry_price": "$3,000",
+   "entry_price_terms": "Teams · “Starting at $3K per year” for the GTM One Teams package, unlimited…",
+   "pricing_status": "public",
+   "price_note": "Re-verified on 2026-12-14 on zoominfo.com/pricing and zoominfo.com/llms.txt: ZoomInfo now prints a starting price. The pricing page sells GTM One in two packages. Teams is “Starting at $3K per year”, so $3,000 a year is the published floor. Enterprise is “Talk to sales” and adds auto-provisioning (SCIM), Data Passport Control, a security review, priority onboarding, 3 custom intent topics and a higher API rate limit. Both packages have unlimited users; the FAQ says “GTM One has unlimited users, so seats aren’t what you buy.” You choose how you pay: a credit package (ZoomInfo credits for the data you add, Workflow credits for agents and automation, one shared pool, and “If credits run out, tasks pause”) or unmetered, “Sized to your team” under a fair use policy. A contact or company is paid for once and stays free to view, update and sync for 12 months. The $3K is a floor: the page does not say how many credits it includes, and your actual quote still comes from sales. Teams carries a free trial, Enterprise a demo, and there is no free plan for GTM One. GTM.ai, the API, MCP and CLI layer for developers, is free to start with 1,000 data credits and 1,000 AI credits (llms.txt). The llms.txt also says existing customers stay on their current contract and that ZoomInfo Sales, Marketing, Operations and Chorus are still sold. ZoomInfo's licence terms say the agreement is not cancellable and runs until it expires; the term itself is set in your order form. Historical: on 8 October 2026 the page named Professional, Copilot Advanced and Copilot Enterprise plus the Demand, ABM Lite and ABM Enterprise packages without any amount, and Vendr buyer data from August 2026 put entry contracts under that packaging near $14,995 a year.",
    "flags": [
     {
-     "flag": "quote_only",
-     "evidence": "No published price: sales-gated; the pricing page lists packages without amounts and has no free plan (read 8 Oct 2026)",
-     "evidence_excerpt": null,
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-08"
-    },
-    {
      "flag": "usage_metered",
-     "evidence": "Sales-gated, re-verified on 2026-10-08: the pricing page now loads and names the packages (Sales: Professional, Copilot Advanced and Copilot Enterprise; Marketing: Demand with 75K included credits, ABM Lite, and ABM Enterprise with 150K included credits) but prints no amount, only a form to request pricing.",
-     "evidence_excerpt": "Sales-gated, re-verified on 2026-10-08: the pricing page now loads and names the packages (Sales: Professional, Copilot Advanced and Copilot Enterprise; Marketing: Demand with 75K included credits, A…",
+     "evidence": "Both packages have unlimited users; the FAQ says “GTM One has unlimited users, so seats aren’t what you buy.” You choose how you pay: a credit package (ZoomInfo credits for the data you add, Workflow credits for agents and automation, one shared pool, and “If credits run out, tasks pause”) or unmetered, “Sized to your team” under a fair use policy.",
+     "evidence_excerpt": "Both packages have unlimited users; the FAQ says “GTM One has unlimited users, so seats aren’t what you buy.” You choose how you pay: a credit package (ZoomInfo credits for the data you add, Workflow…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-08"
-    },
-    {
-     "flag": "addons_extra",
-     "evidence": "Contracts typically start around $15k and the median runs near $32k a year, climbing once seats, credits and add-ons (intent data, international coverage) stack up — but those are third-party figures, not ZoomInfo's, and every deal is negotiated annually.",
-     "evidence_excerpt": "Contracts typically start around $15k and the median runs near $32k a year, climbing once seats, credits and add-ons (intent data, international coverage) stack up — but those are third-party figures…",
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-08"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-08",
+   "price_verified_at": "2026-12-14",
    "first_observed_at": null
   },
   {
