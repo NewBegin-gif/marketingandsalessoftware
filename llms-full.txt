@@ -423,8 +423,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Consentmo
 - Review: https://marketingandsalessoftware.com/consentmo-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Shopify approval screen for Standard says You have a 7-day free trial ending on 24 Nov. As our research says for each paid plan, but it asks for a payment method and Approve was greyed out.
-- Verdict: Consentmo: Billed in USD every 30 days, with a 7-day free trial on each paid tier. The top plan is now Max at $99 a month (Shopify listing, 27 Nov 2026).
-- Price: (read 2026-09-08 on apps.shopify.com/gdpr-backpack and on the vendor's own consentmo.com/pricing, which list the same four tiers) Billed in USD every 30 days, with a 7-day free trial on each paid tier. Banner impressions are unlimited on every tier, the free one included, so the ladder gates features rather than traffic.
+- Verdict: Consentmo: Plus is $37 or $370 a year and is where the accessibility side starts. The top plan is now Max at $99 a month (Shopify listing, 27 Nov 2026).
+- Price: (read 2026-09-08 on apps.shopify.com/gdpr-backpack and on the vendor's own consentmo.com/pricing, which list the same four tiers; re-read 14 December 2026 on consentmo.com/pricing: Free $0, Standard $10 or $100 a year, Plus $37 or $370, Max $99 or $990, 7-day trial, unchanged) Billed in USD every 30 days, with a 7-day free trial on each paid tier. Banner impressions are unlimited on every tier, the free one…
 
 ## Content Raptor
 - Review: https://marketingandsalessoftware.com/content-raptor-review.html
@@ -759,8 +759,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## HubSpot
 - Review: https://marketingandsalessoftware.com/hubspot-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The plans page lists credits a month: Starter 5,000, Professional 10,000 and Enterprise 15,000. Our research names a lower number of credits for each paid plan.
-- Verdict: HubSpot: Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit. Three numbers on this pricing page are not what they look like.
-- Price: (re-verified 2026-10-09 in a live browser on their own marketing and CRM pricing pages, USD view; first read 2026-08-18, no amount changed in between) Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit. Starter is advertised at $7 per seat a month against a list price of $20 per seat a month, under a banner reading “Save up to 65% on Starter — new customers only, select offers available…
+- Verdict: HubSpot: Professional starts at $800 a month paid annually, or $890 a month billed monthly. Three numbers on this pricing page are not what they look like.
+- Price: (re-verified 2026-10-09 in a live browser on their own marketing and CRM pricing pages, USD view; first read 2026-08-18, no amount changed in between; Starter re-read 14 December 2026 on hubspot.com/products/marketing/starter, while the Free, Professional, Enterprise and AEO figures below are from the 9 October reading) Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit. Starter is…
 
 ## Iconosquare
 - Review: https://marketingandsalessoftware.com/iconosquare-review.html
@@ -1102,7 +1102,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/nocrm-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: We used the account for leads, next actions and pipeline steps without giving a card. The app offered to extend the trial to 30 days if we entered payment details that day; we declined.
 - Verdict: noCRM: The page opens on annual billing, where Starter is €11, Expert €22 and Dream €33 per user a month. The pitch is that salespeople hate CRMs.
-- Price: (read 9 September 2026 and re-read 14 October 2026 on www.nocrm.io/pricing, in both billing modes; unchanged) Three per-seat tiers and no free plan. The page opens on annual billing, where Starter is €11, Expert €22 and Dream €33 per user a month; switch the toggle to monthly and the same tiers are €19, €29 and €39.
+- Price: (read 9 September 2026, re-read 14 October 2026 on www.nocrm.io/pricing in both billing modes, and re-read 14 December 2026 from the price feed that page loads, German/EUR view; amounts unchanged) Three per-seat tiers and no free plan. The page opens on annual billing, where Starter is €11, Expert €22 and Dream €33 per user a month; switch the toggle to monthly and the same tiers are €19, €29 and €39.
 
 ## Notify Me
 - Review: https://marketingandsalessoftware.com/notify-me-review.html

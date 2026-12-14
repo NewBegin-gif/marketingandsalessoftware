@@ -1683,7 +1683,7 @@
    "entry_price": "$89",
    "entry_price_terms": "Professional · per month billed annually",
    "pricing_status": "public",
-   "price_note": "(2026) Professional about $89/mo billed annually, Business $199/mo annual, Scale $419/mo annual, plus a custom Circle Plus tier for fully branded apps. On top of the subscription Circle takes a commission on every sale you make through the platform (roughly 2% on Professional, 1% on Business and Scale, 0.5% on Plus) plus standard Stripe processing. Email Hub is available as a separate add-on. 14-day free trial, but no always-free option. Re-verified 12 October 2026 on circle.so/pricing and its pricing.md: Professional $89, Business $199 and Scale $419 a month, all marked as annual-billing USD prices excluding tax, Circle Plus on custom pricing; transaction fees 2%, 1%, 1% and 0.5%; Circle AI credits 2,500, 2,500 and 5,000 a month, extra credits $10 per 1,000; Business includes 5,000 Admin API requests a month ($.005 per extra request), Scale 30,000 ($.002). The $129 monthly figure is not printed on the page we read. Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%, 1%, 1% and 0.5%; AI credits 2,500, 2,500 and 5,000 a month with extra credits at $10 per 1,000; unchanged. The monthly-billing price is still not printed on the page. Re-read 24 November 2026 on circle.so/pricing.md and circle.so/llms.txt: the same $89, $199 and $419 annual-billing prices, the same transaction fees, AI credit allowances and $10 per 1,000 extra credits, and the 30-day money-back guarantee; the monthly-billing price is still not printed. Re-read 1 December 2026 on circle.so/pricing and circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month on annual billing excluding tax, the 2%, 1%, 1% and 0.5% transaction fees, the AI credit allowances with extra credits at $10 per 1,000, and the 30-day money-back guarantee are unchanged; the monthly-billing price is still not printed. The optional Email Hub is priced by contact count and charged on top of the community plan, with the first 30 days free. The page showed $0 a month for fewer than 100 contacts; the higher contact steps did not render in our reader, so we quote no price for them.",
+   "price_note": "(2026) Professional about $89/mo billed annually, Business $199/mo annual, Scale $419/mo annual, plus a custom Circle Plus tier for fully branded apps. On top of the subscription Circle takes a commission on every sale you make through the platform (roughly 2% on Professional, 1% on Business and Scale, 0.5% on Plus) plus standard Stripe processing. Email Hub is available as a separate add-on. 14-day free trial, but no always-free option. Re-verified 12 October 2026 on circle.so/pricing and its pricing.md: Professional $89, Business $199 and Scale $419 a month, all marked as annual-billing USD prices excluding tax, Circle Plus on custom pricing; transaction fees 2%, 1%, 1% and 0.5%; Circle AI credits 2,500, 2,500 and 5,000 a month, extra credits $10 per 1,000; Professional includes 1,000 Admin API requests a month ($.02 per extra request), Business 5,000 ($.005), Scale 30,000 ($.002). The $129 monthly figure is not printed on the page we read. Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%, 1%, 1% and 0.5%; AI credits 2,500, 2,500 and 5,000 a month with extra credits at $10 per 1,000; unchanged. The monthly-billing price is still not printed on the page. Re-read 24 November 2026 on circle.so/pricing.md and circle.so/llms.txt: the same $89, $199 and $419 annual-billing prices, the same transaction fees, AI credit allowances and $10 per 1,000 extra credits, and the 30-day money-back guarantee; the monthly-billing price is still not printed. Re-read 1 December 2026 on circle.so/pricing and circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month on annual billing excluding tax, the 2%, 1%, 1% and 0.5% transaction fees, the AI credit allowances with extra credits at $10 per 1,000, and the 30-day money-back guarantee are unchanged; the monthly-billing price is still not printed. The optional Email Hub is priced by contact count and charged on top of the community plan, with the first 30 days free. The page showed $0 a month for fewer than 100 contacts; the higher contact steps did not render in our reader, so we quote no price for them.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -2058,7 +2058,7 @@
    "entry_price": "$10",
    "entry_price_terms": "Standard · a month, or $100 a year, for unlimited cookie scans, multi-region…",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-08 on apps.shopify.com/gdpr-backpack and on the vendor's own consentmo.com/pricing, which list the same four tiers) Billed in USD every 30 days, with a 7-day free trial on each paid tier. Banner impressions are unlimited on every tier, the free one included, so the ladder gates features rather than traffic. Free costs nothing and covers the cookie banner and preferences, the data-request and Do-Not-Sell pages, one banner language and one cookie scan a month, with minimal Consentmo branding on the banner. Standard is $10 a month or $100 a year (17% off) and adds unlimited cookie scans, multi-region compliance (GDPR, CCPA, PIPEDA and others), Google Consent Mode v2 and Meta, Microsoft and TikTok integrations, US opt-out signals, script blocking, multilingual banners with automatic detection, automatic Google Drive backups and removal of the branding. Plus is $37 or $370 a year and is where the accessibility side starts: web accessibility (ADA/WCAG), smart geotargeting, the EU withdrawal page for Directive 2023/2673, automated monitoring, scheduled scans, AI cookie categorisation, advanced analytics and full CSS customisation. The Shopify listing read on 27 November 2026 names the top plan Max at $99 a month or $990 a year, with consent monitoring, proof of consent, banner statistics, a privacy centre, an alt-text manager, IAB TCF 2.4 compliance and bot protection; the earlier top plan, Enterprise at $64 a month, is no longer listed.",
+   "price_note": "(read 2026-09-08 on apps.shopify.com/gdpr-backpack and on the vendor's own consentmo.com/pricing, which list the same four tiers; re-read 14 December 2026 on consentmo.com/pricing: Free $0, Standard $10 or $100 a year, Plus $37 or $370, Max $99 or $990, 7-day trial, unchanged) Billed in USD every 30 days, with a 7-day free trial on each paid tier. Banner impressions are unlimited on every tier, the free one included, so the ladder gates features rather than traffic. Free costs nothing and covers the cookie banner and preferences, the data-request and Do-Not-Sell pages, one banner language and one cookie scan a month, with minimal Consentmo branding on the banner. Standard is $10 a month or $100 a year (17% off) and adds unlimited cookie scans, multi-region compliance (GDPR, CCPA, PIPEDA and others), Google Consent Mode v2 and Meta, Microsoft and TikTok integrations, US opt-out signals, script blocking, multilingual banners with automatic detection, automatic Google Drive backups and removal of the branding. Plus is $37 or $370 a year and is where the accessibility side starts: web accessibility (ADA/WCAG), smart geotargeting, the EU withdrawal page for Directive 2023/2673, automated monitoring, scheduled scans, AI cookie categorisation, advanced analytics and full CSS customisation. The Shopify listing read on 27 November 2026 names the top plan Max at $99 a month or $990 a year, with consent monitoring, proof of consent, banner statistics, a privacy centre, an alt-text manager, IAB TCF 2.4 compliance and bot protection; the earlier top plan, Enterprise at $64 a month, is no longer listed.",
    "flags": [
     {
      "flag": "free_tier",
@@ -2066,11 +2066,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/gdpr-backpack",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-14",
    "first_observed_at": "2026-09-08"
   },
   {
@@ -3715,7 +3715,7 @@
    "entry_price": "$20",
    "entry_price_terms": "Starter, per seat · the list price per seat per month",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-09 in a live browser on their own marketing and CRM pricing pages, USD view; first read 2026-08-18, no amount changed in between) Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit. Starter is advertised at $7 per seat a month against a list price of $20 per seat a month, under a banner reading “Save up to 65% on Starter — new customers only, select offers available for a limited time”. It includes 500 HubSpot Credits and 1,000 marketing contacts. Professional starts at $800 a month paid annually, or $890 a month billed monthly, and includes 3 Core Seats with additional Core Seats from $45 a month, 3,000 credits and 2,000 marketing contacts. On top of that comes a required one-time Professional Onboarding fee of $3,000 that the headline price does not include. Enterprise starts at $3,600 a month with 5 Core Seats, extra seats from $75, 5,000 credits and 10,000 marketing contacts, and a required one-time onboarding fee of $7,000. HubSpot AEO, their answer-engine visibility tracker, is sold separately at $50 a month or $45 annually for 25 prompts across 3 engines, with a 28-day trial; on the 9 October reading the page adds that AEO is also included in Marketing Hub Professional and Enterprise. The Free Tools FAQ caps a free account at 1,000 contacts, 2 users and 1,000 records across the other standard object types.",
+   "price_note": "(re-verified 2026-10-09 in a live browser on their own marketing and CRM pricing pages, USD view; first read 2026-08-18, no amount changed in between. Starter re-read 14 December 2026 on hubspot.com/products/marketing/starter; the Free, Professional, Enterprise and AEO figures below are from the 9 October reading) Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit. Starter is advertised at $7 per seat a month against a list price of $20 per seat a month, under a banner reading “Save up to 65% on Starter — new customers only, select offers available for a limited time”. On the 14 December reading the Starter page splits that offer: $7 a month per seat billed annually, or $10 a month per seat billed monthly, both against the $20 list price and for new customers only. It includes 500 HubSpot Credits and 1,000 marketing contacts. Professional starts at $800 a month paid annually, or $890 a month billed monthly, and includes 3 Core Seats with additional Core Seats from $45 a month, 3,000 credits and 2,000 marketing contacts. On top of that comes a required one-time Professional Onboarding fee of $3,000 that the headline price does not include. Enterprise starts at $3,600 a month with 5 Core Seats, extra seats from $75, 5,000 credits and 10,000 marketing contacts, and a required one-time onboarding fee of $7,000. HubSpot AEO, their answer-engine visibility tracker, is sold separately at $50 a month or $45 annually for 25 prompts across 3 engines, with a 28-day trial; on the 9 October reading the page adds that AEO is also included in Marketing Hub Professional and Enterprise. The Free Tools FAQ caps a free account at 1,000 contacts, 2 users and 1,000 records across the other standard object types.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3759,8 +3759,8 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "The free tier is usable (two users, 1,000 contacts, no expiry) and that is exactly how the ladder is designed to work.",
-     "evidence_excerpt": null,
+     "evidence": "Starter re-read 14 December 2026 on hubspot.com/products/marketing/starter; the Free, Professional, Enterprise and AEO figures below are from the 9 October reading) Free is $0 for up to 2 users and 1,000 marketing contacts, with no time limit.",
+     "evidence_excerpt": "Starter re-read 14 December 2026 on hubspot.com/products/marketing/starter; the Free, Professional, Enterprise and AEO figures below are from the 9 October reading) Free is $0 for up to 2 users and 1…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-10-09"
@@ -5434,7 +5434,7 @@
    "entry_price": "€11",
    "entry_price_terms": "Starter · per user per month on annual billing",
    "pricing_status": "public",
-   "price_note": "(read 9 September 2026 and re-read 14 October 2026 on www.nocrm.io/pricing, in both billing modes; unchanged) Three per-seat tiers and no free plan. The page opens on annual billing, where Starter is €11, Expert €22 and Dream €33 per user a month; switch the toggle to monthly and the same tiers are €19, €29 and €39. That makes the annual saving 42% on Starter, 24% on Expert and 15% on Dream, so the \"save up to 40%\" badge is carried entirely by the cheapest tier. Starter is capped at 500 leads in a single pipeline with at most four custom fields, and it is sold to new customers only. Every tier includes 5,000 emails a month and all users on one account must sit on the same plan. There is no free tier: a 15-day trial runs without a credit card, or 30 days if you add one, and the account is paused rather than downgraded when it ends. Checkout is through Stripe, and 20% VAT is added for French companies and for EU businesses without a valid VAT number. One thing to read twice — in the annual view the Starter card reads €11/user/year while the comparison table directly beneath it reads €11/user/month for the same plan. The month is the correct one: it is what the page's own plan data carries for every other tier and what the monthly figure of €19 is measured against.",
+   "price_note": "(read 9 September 2026, re-read 14 October 2026 on www.nocrm.io/pricing in both billing modes, and re-read 14 December 2026 from the price feed that page loads, German/EUR view; amounts unchanged) Three per-seat tiers and no free plan. The page opens on annual billing, where Starter is €11, Expert €22 and Dream €33 per user a month; switch the toggle to monthly and the same tiers are €19, €29 and €39. That makes the annual saving 42% on Starter, 24% on Expert and 15% on Dream, so the \"save up to 40%\" badge is carried entirely by the cheapest tier. Starter is capped at 500 leads in a single pipeline with at most four custom fields, and it is sold to new customers only. Every tier includes 5,000 emails a month and all users on one account must sit on the same plan. There is no free tier: a 15-day trial runs without a credit card, or 30 days if you add one, and the account is paused rather than downgraded when it ends. Checkout is through Stripe, and 20% VAT is added for French companies and for EU businesses without a valid VAT number. One thing to read twice — in the annual view the Starter card reads €11/user/year while the comparison table directly beneath it reads €11/user/month for the same plan. The month is the correct one: it is what the page's own plan data carries for every other tier and what the monthly figure of €19 is measured against.",
    "flags": [
     {
      "flag": "per_seat",
@@ -5442,7 +5442,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.nocrm.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-14"
     },
     {
      "flag": "annual_lock",
@@ -5450,11 +5450,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.nocrm.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-14"
+     "verified_at": "2026-12-14"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-14",
    "first_observed_at": null
   },
   {
