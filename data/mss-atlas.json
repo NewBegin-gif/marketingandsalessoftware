@@ -1891,7 +1891,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Solo, per user · per month, billed month to month",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits. Re-read 30 November 2026: the twelve amounts are unchanged and each plan now states the annual saving ('Save $120/yr' on Solo, $168 per user on Essentials, $120 per user on Growth and Scale, which matches the monthly and annual prices). New on the page: every plan includes 'AI connections via MCP' to connect ChatGPT, Claude and other compatible AI tools to the CRM, and Close offers 'free migration help for standard moves from HubSpot, Salesforce, Pipedrive, and other CRMs', while 'Complex migrations, such as multiple systems, heavy cleanup, or custom requirements, may include professional services fees.' New seats are prorated. Re-read 8 December 2026 on close.com/pricing.md: the twelve amounts are unchanged (Solo $19 monthly or $9 annual, Essentials $49 or $35, Growth $109 or $99, Scale $149 or $139 per user a month), with 500, 1,000, 1,500 and 2,000 included AI credits per user a month, the 14-day trial without a card and the 30-day money-back guarantee.",
+   "price_note": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9, $35, $99 and $139 billed annually — the same twelve amounts we have now read on 23 July, 3, 11 and 14 August, 12 September, 19 October, 19 November and 23 November 2026. No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the page carries a 30-day money-back guarantee. AI credits are pooled per tier (500 a month on Solo, then 1,000, 1,500 and 2,000 per user up to 10,000, 15,000 and 20,000). Chloe, the AI assistant Close now leads the page with, is included on every plan with a weekly chat allowance that resets every Sunday; beyond that, and for AI Agents, AI Enrichment and AI steps in Workflows, she spends those AI credits (plus telephony on calls), so heavy use is metered rather than included. Call minutes, SMS and dialer credits are billed separately and can meaningfully raise the real cost: outbound calls run about $0.02 a minute and phone lines start at about $1 a month. The Call Assistant add-on is $50 a month per account plus $0.02 per recorded minute, and additional organisations are $50 a month each, with Growth and Scale including one free secondary org. Monthly plans can be changed or cancelled anytime; annual plans can be upgraded during the term, while downgrades and cancellations take effect at the end of the term. The 23 November page adds that AI credits refresh monthly and do not roll over, and that the AI Notetaker, included on every plan, does not use AI credits. Re-read 30 November 2026: the twelve amounts are unchanged and each plan now states the annual saving ('Save $120/yr' on Solo, $168 per user on Essentials, $120 per user on Growth and Scale, which matches the monthly and annual prices). New on the page: every plan includes 'AI connections via MCP' to connect ChatGPT, Claude and other compatible AI tools to the CRM, and Close offers 'free migration help for standard moves from HubSpot, Salesforce, Pipedrive, and other CRMs', while 'Complex migrations, such as multiple systems, heavy cleanup, or custom requirements, may include professional services fees.' New seats are prorated. Re-read 8 December 2026 on close.com/pricing.md: the twelve amounts are unchanged (Solo $19 monthly or $9 annual, Essentials $49 or $35, Growth $109 or $99, Scale $149 or $139 per user a month), with 500, 1,000, 1,500 and 2,000 included AI credits per user a month, the 14-day trial without a card and the 30-day money-back guarantee. Re-read 15 December 2026 on close.com/pricing.md: the twelve amounts are unchanged, the 14-day trial without a card and the 30-day money-back guarantee still stand, and the AI credit allowances are still 500, 1,000, 1,500 and 2,000 per user a month, pooled up to 10,000, 15,000 and 20,000.",
    "flags": [
     {
      "flag": "per_seat",
@@ -1899,7 +1899,7 @@
      "evidence_excerpt": "(re-verified 2026-11-19, 2026-11-23 and 2026-11-30 on close.com/pricing and close.com/pricing.md, amounts unchanged) Per-seat: Solo $19, Essentials $49, Growth $109 and Scale $149 per user/mo, or $9,…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "usage_metered",
@@ -1907,7 +1907,7 @@
      "evidence_excerpt": "No free plan; the trial runs 14 days and close.com states no credit card is required and that the trial includes calling and AI credits (the November page names no dollar amount for them), and the pa…",
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "addons_extra",
@@ -1915,11 +1915,11 @@
      "evidence_excerpt": null,
      "source_url": "https://close.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-08",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-11-19"
   },
   {
@@ -3055,7 +3055,7 @@
    "entry_price": "$99",
    "entry_price_terms": "Solo… · per month, month-to-month per account",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers, and 2026-11-30) 7-day free trial, no free plan. The FAQ read on 30 November 2026 says the trial 'turns into a paid subscription automatically' when the 7 days end, so cancel before then if Expandi is not the right fit; on 23 November it still said you were charged only once you decided to continue. Pricing is per LinkedIn account, one seat each, on two tabs. For teams: Solo, 1 account, $99 a month month-to-month or $79 a month billed annually; Studio, 2 to 10 accounts, $89 or $69 per account a month; above 10 accounts the team tab sends you to sales. For agencies: Launch, 11 to 24 accounts, $79 or $59 per account a month; Growth, 25 to 50 accounts, $69 or $49; Agency+, 50+ accounts, quote only. The billing toggle says \"Save 20%\", which holds exactly only on Solo: $948 a year against $1,188, a $240 saving that the FAQ also calls two months free, closer to two and a half. Checked tier by tier, the annual discount is 22% on Studio, 25% on Launch and 29% on Growth. The page lists the same features in every seat; image and GIF personalisation and video personalisation through Sendspark are paid add-ons. Taxes vary by country and are added on top. Re-read 30 November 2026: every list price above is unchanged. A Black Friday banner reads 'Up to 77% off every LinkedIn account' with the rate 'locked for 12 months', for new subscriptions started before December 4th, 11:59pm CET; the discounted rates themselves are not printed on the page, so we cannot confirm what a given seat count would pay. The same banner says every plan includes a free 48-hour migration plus Expandi Email and MCP, and the feature list now shows Expandi MCP (Beta), for connecting Claude, ChatGPT or another MCP client to the account, and Signals Center (Beta) in every seat. Rechecked 8 December 2026. Solo, Studio, Launch and Growth still list the same monthly and annual rates. The Black Friday banner was still visible, with its published 4 December deadline already past.",
+   "price_note": "(re-verified 2026-08-17 and 2026-10-07; re-read 2026-11-23, when the page had moved to published volume tiers, and 2026-11-30) 7-day free trial, no free plan. The FAQ read on 30 November 2026 says the trial 'turns into a paid subscription automatically' when the 7 days end, so cancel before then if Expandi is not the right fit; on 23 November it still said you were charged only once you decided to continue. Pricing is per LinkedIn account, one seat each, on two tabs. For teams: Solo, 1 account, $99 a month month-to-month or $79 a month billed annually; Studio, 2 to 10 accounts, $89 or $69 per account a month; above 10 accounts the team tab sends you to sales. For agencies: Launch, 11 to 24 accounts, $79 or $59 per account a month; Growth, 25 to 50 accounts, $69 or $49; Agency+, 50+ accounts, quote only. The billing toggle says \"Save 20%\", which holds exactly only on Solo: $948 a year against $1,188, a $240 saving that the FAQ also calls two months free, closer to two and a half. Checked tier by tier, the annual discount is 22% on Studio, 25% on Launch and 29% on Growth. The page lists the same features in every seat; image and GIF personalisation and video personalisation through Sendspark are paid add-ons. Taxes vary by country and are added on top. Re-read 30 November 2026: every list price above is unchanged. A Black Friday banner reads 'Up to 77% off every LinkedIn account' with the rate 'locked for 12 months', for new subscriptions started before December 4th, 11:59pm CET; the discounted rates themselves are not printed on the page, so we cannot confirm what a given seat count would pay. The same banner says every plan includes a free 48-hour migration plus Expandi Email and MCP, and the feature list now shows Expandi MCP (Beta), for connecting Claude, ChatGPT or another MCP client to the account, and Signals Center (Beta) in every seat. Rechecked 8 December 2026. Solo, Studio, Launch and Growth still list the same monthly and annual rates. The Black Friday banner was still visible, with its published 4 December deadline already past. Rechecked 15 December 2026: Solo $99 or $79, Studio $89 or $69, Launch $79 or $59 and Growth $69 or $49 per account a month, unchanged. The Black Friday banner with its 4 December deadline was still on the page.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3063,7 +3063,7 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "addons_extra",
@@ -3071,7 +3071,7 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
@@ -3079,11 +3079,11 @@
      "evidence_excerpt": null,
      "source_url": "https://expandi.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-08",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-08-17"
   },
   {
