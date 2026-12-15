@@ -381,8 +381,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Clay
 - Review: https://marketingandsalessoftware.com/clay-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The account came with 1,000 data credits and 5,000 actions every two weeks, with no card. Setup asks four survey questions and a tool must be picked before you can continue.
-- Verdict: Clay: $205, $290, $450 and $850 a month for 40K to 200K monthly actions, or $185 to $765 a month on the annual ladder.
-- Price: (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two…
+- Verdict: Clay: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged. It's an enrichment engine, not a sender.
+- Price: (price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthly only) (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and…
 
 ## Cloro
 - Review: https://marketingandsalessoftware.com/cloro-review.html

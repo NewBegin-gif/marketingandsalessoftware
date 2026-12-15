@@ -817,7 +817,7 @@
    "entry_price": "$59",
    "entry_price_terms": "Lite… · billed monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-10-05 on beehiiv.com/pricing, prices in USD) Subscriber-based, and you keep 100% of paid subscriptions — beehiiv shows a 0% take rate, against Substack's 10%, leaving only Stripe's 2.9% + $0.30. Free is $0 up to 2,500 subscribers with unlimited sends. At up to 1,000 subscribers Lite is $59/mo billed monthly or $49/mo on yearly billing, Pro $109/mo or $95/mo yearly. At 10,000 subscribers Lite is $139/mo ($119 yearly) and Pro $239/mo ($199 yearly); at 50,000 Lite is $299/mo ($249) and Pro $469/mo ($399); at 100,000 Lite is $469/mo ($399) and Pro $699/mo ($599). Lite stops at 100,000 subscribers; Pro runs on to $999/mo billed monthly at 250,000+. Read again on 9 October 2026 with the slider, step by step (Free shows 'Unavailable' above 2,500 subscribers). Lite billed monthly: $59 at 1,000, $79 at 2,500, $109 at 5,000, $139 at 10,000, $199 at 25,000, $299 at 50,000, $389 at 75,000, $469 at 100,000; billed yearly, per month: $49, $69, $95, $119, $169, $249, $329, $399. Pro billed monthly: $109 at 1,000, $149 at 2,500, $199 at 5,000, $239 at 10,000, $349 at 25,000, $469 at 50,000, $589 at 75,000, $699 at 100,000, $799 at 150,000, $899 at 200,000, $999 at 250,000 (the last step reads '250,000+'); billed yearly, per month: $95, $129, $169, $199, $299, $399, $499, $599, $689, $779, $869. Re-read 19 November 2026 on beehiiv.com/pricing.md, generated from the same plan data as the website: Lite $59 monthly or $49 a month yearly and Pro $109 or $95 at up to 1,000 subscribers; $139 and $239 monthly at 10,000, $299 and $469 at 50,000, $469 and $699 at 100,000, Pro $999 at 250,000+; unchanged. Podcast downloads above the plan allowance cost $1.25 per 1,000 on Lite and Pro (help article updated 13 November 2026). Re-read 21 November 2026 on beehiiv.com/pricing.md: the bucket table is the same, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+; Free stays at $0 up to 2,500 subscribers. Re-read 24 November 2026 on beehiiv.com/pricing.md: the same bucket table, Lite $59 monthly ($49 a month yearly) and Pro $109 ($95) at up to 1,000 subscribers through Pro $999 monthly at 250,000+, Free $0 up to 2,500 subscribers; unchanged. Re-read 1 December 2026 on the redesigned beehiiv.com/pricing and on beehiiv.com/pricing.md: the bucket table is unchanged, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+, with Free at $0 up to 2,500 subscribers. The page FAQ now says yearly billing 'saves up to 20%'. Our own arithmetic on the published table gives at most about 17% (Lite at up to 1,000 subscribers, $588 against $708 paid month to month) and between about 13% and 17% on every other step.",
+   "price_note": "(re-verified 2026-10-05 on beehiiv.com/pricing, prices in USD) Subscriber-based, and you keep 100% of paid subscriptions — beehiiv shows a 0% take rate, against Substack's 10%, leaving only Stripe's 2.9% + $0.30. Free is $0 up to 2,500 subscribers with unlimited sends. At up to 1,000 subscribers Lite is $59/mo billed monthly or $49/mo on yearly billing, Pro $109/mo or $95/mo yearly. At 10,000 subscribers Lite is $139/mo ($119 yearly) and Pro $239/mo ($199 yearly); at 50,000 Lite is $299/mo ($249) and Pro $469/mo ($399); at 100,000 Lite is $469/mo ($399) and Pro $699/mo ($599). Lite stops at 100,000 subscribers; Pro runs on to $999/mo billed monthly at 250,000+. Read again on 9 October 2026 with the slider, step by step (Free shows 'Unavailable' above 2,500 subscribers). Lite billed monthly: $59 at 1,000, $79 at 2,500, $109 at 5,000, $139 at 10,000, $199 at 25,000, $299 at 50,000, $389 at 75,000, $469 at 100,000; billed yearly, per month: $49, $69, $95, $119, $169, $249, $329, $399. Pro billed monthly: $109 at 1,000, $149 at 2,500, $199 at 5,000, $239 at 10,000, $349 at 25,000, $469 at 50,000, $589 at 75,000, $699 at 100,000, $799 at 150,000, $899 at 200,000, $999 at 250,000 (the last step reads '250,000+'); billed yearly, per month: $95, $129, $169, $199, $299, $399, $499, $599, $689, $779, $869. Re-read 19 November 2026 on beehiiv.com/pricing.md, generated from the same plan data as the website: Lite $59 monthly or $49 a month yearly and Pro $109 or $95 at up to 1,000 subscribers; $139 and $239 monthly at 10,000, $299 and $469 at 50,000, $469 and $699 at 100,000, Pro $999 at 250,000+; unchanged. Podcast downloads above the plan allowance cost $1.25 per 1,000 on Lite and Pro (help article updated 13 November 2026). Re-read 21 November 2026 on beehiiv.com/pricing.md: the bucket table is the same, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+; Free stays at $0 up to 2,500 subscribers. Re-read 24 November 2026 on beehiiv.com/pricing.md: the same bucket table, Lite $59 monthly ($49 a month yearly) and Pro $109 ($95) at up to 1,000 subscribers through Pro $999 monthly at 250,000+, Free $0 up to 2,500 subscribers; unchanged. Re-read 1 December 2026 on the redesigned beehiiv.com/pricing and on beehiiv.com/pricing.md: the bucket table is unchanged, from Lite $59 monthly ($588 a year, about $49 a month) and Pro $109 ($1,140, about $95) at up to 1,000 subscribers to Pro $999 monthly at 250,000+, with Free at $0 up to 2,500 subscribers. The page FAQ now says yearly billing 'saves up to 20%'. Our own arithmetic on the published table gives at most about 17% (Lite at up to 1,000 subscribers, $588 against $708 paid month to month) and between about 13% and 17% on every other step. Rechecked 15 December 2026 on beehiiv.com/pricing: Lite from $49 and Pro from $95 a month on yearly billing, and $59 and $109 billed monthly in the page's own price data. Unchanged.",
    "flags": [
     {
      "flag": "free_tier",
@@ -825,11 +825,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-10-05"
   },
   {
@@ -1000,7 +1000,7 @@
      "evidence_excerpt": "The core product is honestly cheap: the cost that grows sits in events, at $500 per Campaign on pay as you go, or $2,999 a year for five events, on top of the Business seats (read 24 November 2026; t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
@@ -1008,7 +1008,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
@@ -1016,11 +1016,11 @@
      "evidence_excerpt": "(corrected 2026-11-21 and again 2026-11-24, read on blinq.me/pricing, Blinq's Event Lead Capture page and two Blinq help-centre articles) Free forever for individuals: two cards, unlimited sharing, u…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-11-21"
   },
   {
@@ -1691,7 +1691,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "addons_extra",
@@ -1699,7 +1699,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
@@ -1707,7 +1707,7 @@
      "evidence_excerpt": "Re-read 21 November 2026 on circle.so/pricing.md: Professional $89, Business $199 and Scale $419 a month, still marked as USD on annual billing excluding tax, Circle Plus custom; transaction fees 2%,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
@@ -1715,11 +1715,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": null
   },
   {
@@ -1807,40 +1807,40 @@
    "category": "Growth & Revenue",
    "domain": "clay.com",
    "review_url": "https://aibuildermarketplace.com/b2b/clay-review/",
-   "from_price_usd_mo": null,
-   "entry_price": "$167",
-   "entry_price_terms": "Launch: smallest action… · per year, billed annually ($54 actions + $113 data credits a month)",
+   "from_price_usd_mo": 446.0,
+   "entry_price": "$446",
+   "entry_price_terms": "per month",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update. The free plan is real: 6,000 actions and 1,200 data credits a year, unlimited seats and tables, multi-provider waterfalls and Claygent, capped at 200 rows per table and with no phone enrichment. Launch is advertised at $167/mo and Growth at $446/mo, and the page's own figures show how those are built: the smallest action step plus the smallest data-credit step on annual billing ($54 + $113 = $167 for Launch, $185 + $261 = $446 for Growth). The plan FAQ's “starting at $185/mo” for Launch and “$495/mo” for Growth are the same pairs billed monthly ($60 + $125 and $205 + $290). The “Starts at $54/mo” and “$185/mo” lines on the cards price the action meter alone. The served page offers no data-credit step below 30,000 a year on Launch or 72,000 on Growth, and it does not say whether a plan can be bought with actions only. Our earlier reading treated $54 as the Launch floor, and that was wrong. Billed monthly the Launch action ladder runs $60, $150, $200, $290 and $540 for 15K, 40K, 60K, 100K and 200K actions a month; billed annually it runs $54, $135, $180, $261 and $486 a month for 180K, 480K, 720K, 1.2M and 2.4M actions a year. Growth starts one rung higher: $205, $290, $450 and $850 a month for 40K to 200K monthly actions, or $185 to $765 a month on the annual ladder. Data credits are a separate meter again — monthly from $125 for 2,500 credits up to $2,125 for 50,000, or annually from $113/mo for 30,000 a year up to $1,913/mo for 600,000. Annual billing saves 10%. Waterfall enrichment spends credits per lookup, so the credit meter rather than the plan is what decides the bill. Actions reset every cycle. Unused credits roll over on Launch and Growth: on 25 November 2026 the plan table gave the limit as “Up to 1 month’s credits” and “15% of annual credits”, the second for annual billing. Top-ups on those plans cost 30% more than plan credits. Enterprise is quote-only.",
+   "price_note": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthly only) (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update. The free plan is real: 6,000 actions and 1,200 data credits a year, unlimited seats and tables, multi-provider waterfalls and Claygent, capped at 200 rows per table and with no phone enrichment. Flex, a plan Clay added in December 2026, sits between Free and Launch at $50/mo, monthly only, with 3,000 actions and 500 data credits a month and email sequences for up to 1,000 active leads; it has no job-change signals, and the Launch card says Launch data credits are 26% cheaper than on Flex. Launch is advertised at $167/mo and Growth at $446/mo, and the page's own figures show how those are built: the smallest action step plus the smallest data-credit step on annual billing ($54 + $113 = $167 for Launch, $185 + $261 = $446 for Growth). The plan FAQ's “starting at $185/mo” for Launch and “$495/mo” for Growth are the same pairs billed monthly ($60 + $125 and $205 + $290). The “Starts at $54/mo” and “$185/mo” lines on the cards price the action meter alone. The served page offers no data-credit step below 30,000 a year on Launch or 72,000 on Growth, and it does not say whether a plan can be bought with actions only. Our earlier reading treated $54 as the Launch floor, and that was wrong. Billed monthly the Launch action ladder runs $60, $150, $200, $290 and $540 for 15K, 40K, 60K, 100K and 200K actions a month; billed annually it runs $54, $135, $180, $261 and $486 a month for 180K, 480K, 720K, 1.2M and 2.4M actions a year. Growth starts one rung higher: $205, $290, $450 and $850 a month for 40K to 200K monthly actions, or $185 to $765 a month on the annual ladder. Data credits are a separate meter again — monthly from $125 for 2,500 credits up to $2,125 for 50,000, or annually from $113/mo for 30,000 a year up to $1,913/mo for 600,000. Annual billing saves 10%. Waterfall enrichment spends credits per lookup, so the credit meter rather than the plan is what decides the bill. Actions reset every cycle. Rollover is stated two ways on the page we read on 15 December 2026. The plan table, which now has a Flex column, gives “Up to 1 month’s credits” for Flex and “15% of annual credits” for Launch and Growth, while the plan FAQ says unused credits on Launch and Growth can accumulate up to 2x the monthly credit amount. Our 25 November note put both table labels on Launch and Growth. Check with Clay before you count on banked credits. Credit top-ups on Flex, Launch and Growth are listed at a 30% premium. Enterprise is quote-only.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
-     "evidence_excerpt": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-…",
+     "evidence": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthly only) (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
+     "evidence_excerpt": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthl…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
-     "evidence": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
-     "evidence_excerpt": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-…",
+     "evidence": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthly only) (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
+     "evidence_excerpt": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthl…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
-     "evidence": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
-     "evidence_excerpt": "(price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-…",
+     "evidence": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthly only) (price re-verified 2026-12-01 on clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing, the full action and data-credit ladders and the free plan unchanged) (re-verified 2026-11-22 and again 2026-11-25 on clay.com/pricing and its markdown version, clay.com/pricing.md; every figure below matches the 19 October 2026 reading, when our reading of the headline prices was corrected) Clay meters two things separately — actions and data credits — and each paid plan is an expandable volume rather than a fixed tier, which is the part most write-ups still get wrong, ours included until the August 2026 update.",
+     "evidence_excerpt": "(price re-read 2026-12-15 on clay.com/pricing and clay.com/pricing.md: Launch $167 and Growth $446 a month on annual billing and both ladders unchanged; the page now also lists Flex at $50/mo, monthl…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
-   "first_observed_at": "2026-12-01"
+   "price_verified_at": "2026-12-15",
+   "first_observed_at": "2026-12-15"
   },
   {
    "name": "Cloro",
@@ -3350,7 +3350,7 @@
    "entry_price": "$30",
    "entry_price_terms": "Standard, per member · billed monthly",
    "pricing_status": "public",
-   "price_note": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23 and 2026-11-30). Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total is printed. On 3 Sep 2026 the same card showed from $100 monthly and from $80 yearly. The euro side: 27€ and 54€ monthly, 22€ and 43€ yearly, for 259€ and 518€ a year, with Enterprise from 67€ a month on annual billing. The free trial is two weeks and needs no credit card; folk's own FAQ says an account that does not upgrade is blocked rather than deleted at the end, and that the trial can be extended by a week on request. The published caps (23 Nov 2026): email enrichment 500 a month on Standard, 1,000 on Premium and custom on Enterprise; AI fields 2,000 and 5,000 a month; Workflow Assistant 1,500 and 10,000 a month; messages 2,000 and 5,000 per member a month; synced email, calendar and WhatsApp accounts one per member and five per member. Sequences and API access are not included on Standard. Re-read 30 November 2026: the dollar and euro amounts in both billing modes, the $80 annual-only Enterprise floor (67€), the 14-day trial without a card and every cap listed above are unchanged; MCP is still ticked on all three plans while the Rest API and Zapier and Make apps start on Premium. Rechecked 8 December 2026. Standard remains $30 per user a month with monthly billing or $24 with annual billing. Premium remains $60 or $48. Enterprise starts at $80 per user a month on annual billing. The euro rates and the 14 day trial are unchanged.",
+   "price_note": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11-23 and 2026-11-30). Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total is printed. On 3 Sep 2026 the same card showed from $100 monthly and from $80 yearly. The euro side: 27€ and 54€ monthly, 22€ and 43€ yearly, for 259€ and 518€ a year, with Enterprise from 67€ a month on annual billing. The free trial is two weeks and needs no credit card; folk's own FAQ says an account that does not upgrade is blocked rather than deleted at the end, and that the trial can be extended by a week on request. The published caps (23 Nov 2026): email enrichment 500 a month on Standard, 1,000 on Premium and custom on Enterprise; AI fields 2,000 and 5,000 a month; Workflow Assistant 1,500 and 10,000 a month; messages 2,000 and 5,000 per member a month; synced email, calendar and WhatsApp accounts one per member and five per member. Sequences and API access are not included on Standard. Re-read 30 November 2026: the dollar and euro amounts in both billing modes, the $80 annual-only Enterprise floor (67€), the 14-day trial without a card and every cap listed above are unchanged; MCP is still ticked on all three plans while the Rest API and Zapier and Make apps start on Premium. Rechecked 8 December 2026. Standard remains $30 per user a month with monthly billing or $24 with annual billing. Premium remains $60 or $48. Enterprise starts at $80 per user a month on annual billing. The euro rates and the 14 day trial are unchanged. Rechecked 15 December 2026 on folk.app/pricing: Standard $30 or $24, Premium $60 or $48 per user a month (monthly or yearly billing), Enterprise from $80 on annual billing only, the euro rates and the 14-day trial without a card are unchanged.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3358,7 +3358,7 @@
      "evidence_excerpt": "$30/member/month on Standard and $60 on Premium when billed monthly; billed yearly those drop to $24 and $48 per member per month (20% off), for $288 and $576 per member per year (re-verified 2026-11…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
@@ -3366,11 +3366,11 @@
      "evidence_excerpt": "Enterprise changed since our September reading: the card now reads $80 per user/month as a \"Starting price, annual billing only\", so there is no monthly Enterprise rate any more and no yearly total i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-08",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": null
   },
   {
@@ -3943,7 +3943,7 @@
    "entry_price": "$29",
    "entry_price_terms": "a month billed annually or $49 billed monthly, including one user",
    "pricing_status": "public",
-   "price_note": "Rechecked 8 December 2026 on the public pricing page. Start costs $49 a month or $29 a month billed annually, Grow $99 or $69, and Scale $199 or $139. Those prices apply to the plan and include 1, 2 and 5 users respectively. Enterprise starts at $499 a month on an annual contract. Customers in Europe pay the same figures in euros, excluding VAT.\n\nFree includes one live funnel, one user and a CRM with unlimited contacts. Its monthly allowance is 500 funnel visits and 25 leads collected through funnels. The public table now lists both limits for the paid plans. Start has 10,000 visits and 300 leads, Grow has 25,000 visits and 1,000 leads, and Scale has 100,000 visits and 3,000 leads. Imported contacts do not count against the funnel lead limit. Packs of visits, leads, emails or AI credits start at $10 a month. Grow allows one additional user at $10 a month. Scale allows up to ten at the same rate per user. Start has one user.\n\nIn the July 2026 price check, Start cost $19 a month on annual billing or $29 billed monthly. The November Black Friday cards showed temporary rates of $34.50 for Grow and $69.50 for Scale. Those rates were absent from the cards on 8 December.",
+   "price_note": "Rechecked 8 December 2026 on the public pricing page. Start costs $49 a month or $29 a month billed annually, Grow $99 or $69, and Scale $199 or $139. Those prices apply to the plan and include 1, 2 and 5 users respectively. Enterprise starts at $499 a month on an annual contract. Customers in Europe pay the same figures in euros, excluding VAT.\n\nFree includes one live funnel, one user and a CRM with unlimited contacts. Its monthly allowance is 500 funnel visits and 25 leads collected through funnels. The public table now lists both limits for the paid plans. Start has 10,000 visits and 300 leads, Grow has 25,000 visits and 1,000 leads, and Scale has 100,000 visits and 3,000 leads. Imported contacts do not count against the funnel lead limit. Packs of visits, leads, emails or AI credits start at $10 a month. Grow allows one additional user at $10 a month. Scale allows up to ten at the same rate per user. Start has one user.\n\nIn the July 2026 price check, Start cost $19 a month on annual billing or $29 billed monthly. The November Black Friday cards showed temporary rates of $34.50 for Grow and $69.50 for Scale. Those rates were absent from the cards on 8 December. Rechecked 15 December 2026: Start $49 or $29, Grow $99 or $69, Scale $199 or $139 a month (monthly or annual billing), and Enterprise from $499 a month, all unchanged.",
    "flags": [
     {
      "flag": "per_seat",
@@ -3951,7 +3951,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "usage_metered",
@@ -3959,7 +3959,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "annual_lock",
@@ -3967,7 +3967,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
@@ -3975,11 +3975,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-08"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-08",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": null
   },
   {
@@ -4126,7 +4126,7 @@
      "evidence_excerpt": "The page carried a 'LIMITED TIME PRO OFFER' banner on that reading; read again on 10 October 2026, the yearly view spells it out as an extra 25% off the first year of Pro billed yearly: $50/mo instea…",
      "source_url": "https://kit.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
@@ -4134,11 +4134,11 @@
      "evidence_excerpt": "(re-verified 2026-09-02) The free plan is $0/mo and covers up to 10,000 email subscribers, with unlimited landing pages and forms, unlimited email broadcasts, audience tagging and segmentation, and d…",
      "source_url": "https://kit.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-09-02"
   },
   {
@@ -6135,7 +6135,7 @@
      "evidence_excerpt": "(re-read 2026-11-23 on pippit.ai/pricing from our EU server, every figure below identical to the 2026-09-19 reading from a Netherlands exit; the page prices in the visitor's currency, so these are eu…",
      "source_url": "https://www.pippit.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     },
     {
      "flag": "free_tier",
@@ -6143,11 +6143,11 @@
      "evidence_excerpt": "Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 …",
      "source_url": "https://www.pippit.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-09"
+     "verified_at": "2026-12-15"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-09",
+   "price_verified_at": "2026-12-15",
    "first_observed_at": "2026-11-23"
   },
   {
