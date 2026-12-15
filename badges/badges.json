@@ -437,6 +437,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/brandye-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/brandye.svg\" width=\"340\" height=\"115\" alt=\"Brandye hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 6; 2 confirmed · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "bread-butter",
+  "name": "Bread & Butter",
+  "review_url": "https://marketingandsalessoftware.com/bread-butter-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/bread-butter.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#bread-butter",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Bread & Butter hands-on test by Marketing & Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/bread-butter-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/bread-butter.svg\" width=\"340\" height=\"115\" alt=\"Bread &amp; Butter hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "bss-b2b-lock",
   "name": "BSS B2B Lock",
   "review_url": "https://marketingandsalessoftware.com/bss-b2b-lock-review.html",
@@ -2987,6 +3003,22 @@
   ],
   "alt": "Spiky.ai hands-on test by Marketing & Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/spiky-ai-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/spiky-ai.svg\" width=\"340\" height=\"115\" alt=\"Spiky.ai hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "spocket",
+  "name": "Spocket",
+  "review_url": "https://marketingandsalessoftware.com/spocket-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/spocket.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#spocket",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Spocket hands-on test by Marketing & Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/spocket-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/spocket.svg\" width=\"340\" height=\"115\" alt=\"Spocket hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "squatio",
