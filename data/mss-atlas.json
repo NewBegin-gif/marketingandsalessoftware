@@ -3787,7 +3787,7 @@
      "evidence_excerpt": "And the per-seat, per-profile tiering means agencies managing many brands climb toward the Custom plan quicker than the headline Starter price suggests: Starter and Launch carry one seat and five pro…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "free_tier",
@@ -3795,11 +3795,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": "2026-10-03"
   },
   {
@@ -4014,7 +4014,7 @@
      "evidence_excerpt": "Re-read 1 December 2026 from the same plan data: $320 a month or $3,195 a year for the base configuration, additional users $39 a month, the contact steps and the text-and-voice tiers ($24 to $279) u…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "usage_metered",
@@ -4022,7 +4022,7 @@
      "evidence_excerpt": "Text marketing is bundled at Tier 1 (500 messages and 100 voice minutes) and steps to $24, $39, $79, $139 and $279 a month above that, with overages at $0.015 a message and $0.01 a voice minute; it i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     },
     {
      "flag": "annual_lock",
@@ -4030,11 +4030,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-10"
+     "verified_at": "2026-12-16"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-10",
+   "price_verified_at": "2026-12-16",
    "first_observed_at": null
   },
   {
