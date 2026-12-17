@@ -3229,6 +3229,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/teachable-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/teachable.svg\" width=\"340\" height=\"115\" alt=\"Teachable hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 5; 2 confirmed · 1 not comparable · 1 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "tickettailor",
+  "name": "TicketTailor",
+  "review_url": "https://marketingandsalessoftware.com/tickettailor-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/tickettailor.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#tickettailor",
+  "tested_on": "2026-11-05",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 6",
+   "5 confirmed · 1 not testable",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "TicketTailor hands-on test by Marketing & Sales Software, 5 Nov 2026: Vendor claims checked 6; 5 confirmed · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/tickettailor-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/tickettailor.svg\" width=\"340\" height=\"115\" alt=\"TicketTailor hands-on test by Marketing &amp; Sales Software, 5 Nov 2026: Vendor claims checked 6; 5 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "timesact-preorder",
   "name": "Timesact Preorder",
   "review_url": "https://marketingandsalessoftware.com/timesact-preorder-review.html",
