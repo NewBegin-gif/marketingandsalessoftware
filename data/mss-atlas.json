@@ -7648,11 +7648,11 @@
      "evidence_excerpt": "The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-11",
+   "price_verified_at": "2026-12-17",
    "first_observed_at": "2026-09-07"
   },
   {
@@ -8624,7 +8624,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "usage_metered",
@@ -8632,7 +8632,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "addons_extra",
@@ -8640,7 +8640,7 @@
      "evidence_excerpt": "Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "free_tier",
@@ -8648,11 +8648,11 @@
      "evidence_excerpt": "The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-11",
+   "price_verified_at": "2026-12-17",
    "first_observed_at": "2026-12-11"
   },
   {
