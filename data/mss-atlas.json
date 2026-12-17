@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 362 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 363 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 362,
-  "flags": 547,
+  "tools": 363,
+  "flags": 550,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -506,38 +506,54 @@
    "review_url": "https://aibuildermarketplace.com/b2b/apollo-review/",
    "from_price_usd_mo": 49.0,
    "entry_price": "$49",
-   "entry_price_terms": "per seat/mo billed annually ($65 monthly)",
+   "entry_price_terms": "per seat/mo billed annually ($65 monthly on our 1 Oct 2026 reading)",
    "pricing_status": "public",
-   "price_note": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%. Organization carries a three-seat minimum, so it starts at $357/mo. Credit-based limits mean the effective cost often runs higher (re-verified 2026-10-01).",
+   "price_note": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
-     "evidence_excerpt": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving t…",
+     "evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
+     "evidence_excerpt": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 cre…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "usage_metered",
-     "evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
-     "evidence_excerpt": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving t…",
+     "evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
+     "evidence_excerpt": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 cre…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-12-17"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-17"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "free_tier",
-     "evidence": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving the page advertises is 24%.",
-     "evidence_excerpt": "A free plan (900 credits per seat per year, 2 sequences); paid Basic $49, Professional $79 and Organization $119 per seat/mo billed annually, or $65, $99 and $149 month to month - the annual saving t…",
+     "evidence": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat.",
+     "evidence_excerpt": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 cre…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-01"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-01",
-   "first_observed_at": null
+   "price_verified_at": "2026-12-17",
+   "first_observed_at": "2026-12-17"
   },
   {
    "name": "Assortion",
@@ -3887,6 +3903,30 @@
    "first_observed_at": null
   },
   {
+   "name": "Insider Club",
+   "category": "E-commerce",
+   "domain": "insider-club.app",
+   "review_url": "https://aibuildermarketplace.com/b2b/insider-club-review/",
+   "from_price_usd_mo": 19.99,
+   "entry_price": "$19.99",
+   "entry_price_terms": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0. Growth $19.99 a month or $199 a year. Pro $29.99 a month or $299 a year. 14 day free trial on Growth and Pro. Plans cannot be selected on a Shopify development store.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0.",
+     "evidence_excerpt": null,
+     "source_url": "https://insider-club.app/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-17"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-17",
+   "first_observed_at": "2026-12-17"
+  },
+  {
    "name": "Instapage",
    "category": "Growth & Revenue",
    "domain": "instapage.com",
@@ -5991,15 +6031,15 @@
    "entry_price": "$10",
    "entry_price_terms": "per member per month billed yearly ($15 monthly)",
    "pricing_status": "public",
-   "price_note": "(re-verified 6 September, 19 September and 17 November 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members. Free stops at 2 PNG downloads — a flat total, not two a month — 1 GB of storage, 60 AI credits and free templates only, and is capped at four members (one owner plus three). Pro adds unlimited PNG downloads, premium templates and icons, 500 AI credits and 100 GB, and the annual rate is what the page calls 33% off. Business, 15% off annually, adds PDF and PowerPoint export on top of PNG, the Brand Kit (unlimited brand colours, fonts and logos), 1,000 AI credits and 250 GB. Enterprise adds SSO/SAML, workspace management, a dedicated account manager and a one-off hour of training. Three further cards on the same page price other audiences, and two of them beat Pro on both price and capability. Education is $39.99 per member billed annually — the card splits the cents into a separate element, which is why a careless reading gives $39; the FAQ prints the full figure — with 250 AI credits, a limited Brand Kit and unlimited PNG, PDF and PowerPoint downloads, and requires a valid educational email address. Campus is quote-only above 3,000 seats. Nonprofit is $60 per member billed annually with the same 250 credits, limited Brand Kit and unlimited PNG, PDF and PPT downloads. The page's own FAQ calls those two 'a 76% discount' and 'a 64% discount' from its annual pricing, which works back to a list of about $167 a year — a figure that appears nowhere on the page, where annual Pro is $120 and monthly Pro annualises to $180. The page can be switched between USD, GBP, EUR, SGD, MXN and INR. No free trial is offered on the paid tiers — the free plan is the trial — and you can cancel anytime, though the FAQ adds that refunds are generally not given under the Terms of Use and are reviewed case by case, and that purchases of $168 or more can be settled by bank deposit.",
+   "price_note": "(re-verified 6 September, 19 September, 17 November and 17 December 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members. Free stops at 2 PNG downloads — a flat total, not two a month — 1 GB of storage, 60 AI credits and free templates only, and is capped at four members (one owner plus three). Pro adds unlimited PNG downloads, premium templates and icons, 500 AI credits and 100 GB, and the annual rate is what the page calls 33% off. Business, 15% off annually, adds PDF and PowerPoint export on top of PNG, the Brand Kit (unlimited brand colours, fonts and logos), 1,000 AI credits and 250 GB. Enterprise adds SSO/SAML, workspace management, a dedicated account manager and a one-off hour of training. Three further cards on the same page price other audiences, and two of them beat Pro on both price and capability. Education is $39.99 per member billed annually — the card splits the cents into a separate element, which is why a careless reading gives $39; the FAQ prints the full figure — with 250 AI credits, a limited Brand Kit and unlimited PNG, PDF and PowerPoint downloads, and requires a valid educational email address. Campus is quote-only above 3,000 seats. Nonprofit is $60 per member billed annually with the same 250 credits, limited Brand Kit and unlimited PNG, PDF and PPT downloads. The page's own FAQ calls those two 'a 76% discount' and 'a 64% discount' from its annual pricing, which works back to a list of about $167 a year — a figure that appears nowhere on the page, where annual Pro is $120 and monthly Pro annualises to $180. The page can be switched between USD, GBP, EUR, SGD, MXN and INR. No free trial is offered on the paid tiers — the free plan is the trial — and you can cancel anytime, though the FAQ adds that refunds are generally not given under the Terms of Use and are reviewed case by case, and that purchases of $168 or more can be settled by bank deposit.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-verified 6 September, 19 September and 17 November 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members.",
-     "evidence_excerpt": "(re-verified 6 September, 19 September and 17 November 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per membe…",
+     "evidence": "(re-verified 6 September, 19 September, 17 November and 17 December 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members.",
+     "evidence_excerpt": "(re-verified 6 September, 19 September, 17 November and 17 December 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "usage_metered",
@@ -6007,7 +6047,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "annual_lock",
@@ -6015,19 +6055,19 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "free_tier",
-     "evidence": "(re-verified 6 September, 19 September and 17 November 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members.",
-     "evidence_excerpt": "(re-verified 6 September, 19 September and 17 November 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per membe…",
+     "evidence": "(re-verified 6 September, 19 September, 17 November and 17 December 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is $15 per member per month billed monthly or $10 billed annually ($120 a year), Business is $20 monthly or $17 billed annually ($204 a year), and Enterprise is quote-only from 101 members.",
+     "evidence_excerpt": "(re-verified 6 September, 19 September, 17 November and 17 December 2026 on piktochart.com/pricing/, US dollar view; the plan amounts are unchanged from our 6 August 2026 reading) Free is $0, Pro is …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2026-12-17",
    "first_observed_at": null
   },
   {
@@ -8584,27 +8624,27 @@
    "entry_price": "$50",
    "entry_price_terms": "per month ($40 yearly), then nothing until Growth at $625/mo",
    "pricing_status": "public",
-   "price_note": "(2026-08-01, read on their own pricing page; the Demo Suite amounts were unchanged on 2026-09-29) Free $0: 1 seat, 1 published demo live at a time, unlimited views. Starter $50/month ($40 annual), 1 seat, extra seats $40 each, unlimited demos, de-anonymises 250 visitors/month. Growth $625/month ($500 annual), 5 seats, extra seats $100 each, 2,500 visitors/month. Premium $1,500/month ($1,200 annual), 10 seats, 10,000 visitors/month. Enterprise quote-only. Their RepX AI sales-agent product is priced separately and was restructured by 2026-09-29: Growth from $2,000/month for up to 20,000 monthly visitors, Premium from $3,000 for up to 60,000 with visitor de-anonymisation, Enterprise custom above that, each including Demo Suite interactive demos and a 30-day free trial.",
+   "price_note": "(2026-08-01, read on their own pricing page; the Demo Suite amounts were unchanged on 2026-09-29 and 2026-12-17) Free $0: 1 seat, 1 published demo live at a time, unlimited views. Starter $50/month ($40 annual), 1 seat, extra seats $40 each, unlimited demos, de-anonymises 250 visitors/month. Growth $625/month ($500 annual), 5 seats, extra seats $100 each, 2,500 visitors/month. Premium $1,500/month ($1,200 annual), 10 seats, 10,000 visitors/month. Enterprise quote-only. Their RepX AI sales-agent product is priced separately by monthly website visitors and was restructured again by 2026-12-17: Free up to 2,000 visitors, Starter $1,250/month up to 10,000, Growth $2,000/month up to 25,000, Premium $3,000/month up to 60,000, Enterprise custom above that. Visitor de-anonymisation is listed from Growth up, the paid tiers include Demo Suite interactive demos, and the FAQ says every paid plan comes with a free 30-day trial.",
    "flags": [
     {
      "flag": "addons_extra",
-     "evidence": "Their RepX AI sales-agent product is priced separately and was restructured by 2026-09-29: Growth from $2,000/month for up to 20,000 monthly visitors, Premium from $3,000 for up to 60,000 with visitor de-anonymisation, Enterprise custom above that, each including Demo Suite interactive demos and a 30-day free trial.",
-     "evidence_excerpt": "Their RepX AI sales-agent product is priced separately and was restructured by 2026-09-29: Growth from $2,000/month for up to 20,000 monthly visitors, Premium from $3,000 for up to 60,000 with visito…",
+     "evidence": "Their RepX AI sales-agent product is priced separately by monthly website visitors and was restructured again by 2026-12-17: Free up to 2,000 visitors, Starter $1,250/month up to 10,000, Growth $2,000/month up to 25,000, Premium $3,000/month up to 60,000, Enterprise custom above that.",
+     "evidence_excerpt": "Their RepX AI sales-agent product is priced separately by monthly website visitors and was restructured again by 2026-12-17: Free up to 2,000 visitors, Starter $1,250/month up to 10,000, Growth $2,00…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-29"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "free_tier",
-     "evidence": "(2026-08-01, read on their own pricing page; the Demo Suite amounts were unchanged on 2026-09-29) Free $0: 1 seat, 1 published demo live at a time, unlimited views.",
+     "evidence": "(2026-08-01, read on their own pricing page; the Demo Suite amounts were unchanged on 2026-09-29 and 2026-12-17) Free $0: 1 seat, 1 published demo live at a time, unlimited views.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-09-29"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-29",
+   "price_verified_at": "2026-12-17",
    "first_observed_at": "2026-08-01"
   },
   {
@@ -9875,7 +9915,7 @@
    "entry_price": "€99",
    "entry_price_terms": "Premium (75 viewers) · billed monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-11 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, with the 8-hour and 12-hour session limits unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming €29.50 (€49.50), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026.",
+   "price_note": "(price re-verified 2026-12-17 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly with 'save up to 40%', Enterprise still €349 a month billed yearly, 8-hour session limit on Premium unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-11 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, with the 8-hour and 12-hour session limits unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming €29.50 (€49.50), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -9883,7 +9923,7 @@
      "evidence_excerpt": "Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise stil…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     },
     {
      "flag": "annual_lock",
@@ -9891,12 +9931,12 @@
      "evidence_excerpt": "Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-ma…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-11"
+     "verified_at": "2026-12-17"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-11",
-   "first_observed_at": "2026-12-11"
+   "price_verified_at": "2026-12-17",
+   "first_observed_at": "2026-12-17"
   },
   {
    "name": "WhatConverts",
