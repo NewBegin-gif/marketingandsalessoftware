@@ -5011,7 +5011,7 @@
    "entry_price": "$12",
    "entry_price_terms": "Comfort… · Comfort $12/mo and Power $25/mo for 500 subscribers, monthly…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-22 in the MailerLite app, USD unless stated) Free: up to 250 subscribers and 2,500 emails, 0 a month. For 500 subscribers, billed monthly: Comfort $12 (5,000 emails a month, 50 automations, 10 forms, 3 user seats) and Power $25 (unlimited emails). Billed yearly in EUR: Comfort EUR 9.90 a month (EUR 118.80 a year) and Power EUR 17.10 a month (EUR 205.20 a year). Enterprise is custom. The Comfort monthly checkout, which charged in EUR, showed EUR 11 plus 21% VAT, EUR 13.31 due now, with the next charge on 22 December 2026. Prices rise with the subscriber count. Black Friday: 26% off annual plans with the code LITEFRIDAY26 (Comfort $144 a year to $107, Power $300 to $222), ends 18 December 2026.",
+   "price_note": "(read 2026-11-22 in the MailerLite app, USD unless stated) Free: up to 250 subscribers and 2,500 emails, 0 a month. For 500 subscribers, billed monthly: Comfort $12 (5,000 emails a month, 50 automations, 10 forms, 3 user seats) and Power $25 (unlimited emails). Billed yearly in EUR: Comfort EUR 9.90 a month (EUR 118.80 a year) and Power EUR 17.10 a month (EUR 205.20 a year). Enterprise is custom. The Comfort monthly checkout, which charged in EUR, showed EUR 11 plus 21% VAT, EUR 13.31 due now, with the next charge on 22 December 2026. Prices rise with the subscriber count. Black Friday: 26% off annual plans with the code LITEFRIDAY26 (Comfort $144 a year to $107, Power $300 to $222), ended 18 December 2026.",
    "flags": [
     {
      "flag": "free_tier",
@@ -9285,9 +9285,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/tradelle-review/",
    "from_price_usd_mo": 29.99,
    "entry_price": "$29.99",
-   "entry_price_terms": "Lite · Lite billed monthly, 1 connected store, 25 product imports…",
+   "entry_price_terms": "Lite · Lite billed monthly, 1 connected store, 50 product imports…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-08 on tradelle.io/pricing, US dollars) Tradelle sells dropshipping product research and order fulfillment in three subscription tiers plus a one-time Lifetime Max. Lite is $29.99 a month, or $19.99 a month billed as $239.88 a year; Starter is $49.99 a month, or $32.50 a month billed as $390 a year; Pro is $79.99 a month, or $54.99 a month billed as $659.88 a year. Lifetime Max is $1,299 once. The tiers differ by quota: Lite has 1 connected store, 25 product imports and 100 orders shipped by Tradelle a month; Starter 3 stores, 250 imports and 500 orders; Pro is unlimited on all of those. Monthly plans start with a 7-day trial for $1 after which the selected plan begins; the terms say the $1 is non-refundable. The page also shows a 14-day money-back guarantee. The subscription is not the whole cost: fulfilled orders are charged separately for product cost and shipping, once a day, and Tradelle's product prices exclude VAT. We did not open a checkout, so optional add-ons offered there are unknown. Re-read on 15 November 2026 with a plain fetch of tradelle.io/pricing: Lite $29.99, Starter $49.99 and Pro $79.99 a month, or $239.88, $390 and $659.88 a year, Lifetime Max $1,299 once, the $1 trial and the 14-day guarantee, unchanged.",
+   "price_note": "(read 2026-11-08 on tradelle.io/pricing, US dollars) Tradelle sells dropshipping product research and order fulfillment in three subscription tiers plus a one-time Lifetime Max. Lite is $29.99 a month, or $19.99 a month billed as $239.88 a year; Starter is $49.99 a month, or $32.50 a month billed as $390 a year; Pro is $79.99 a month, or $54.99 a month billed as $659.88 a year. Lifetime Max is $1,299 once. The tiers differ by quota: Lite has 1 connected store, 50 product imports and 100 orders shipped by Tradelle a month; Starter 3 stores, 250 imports and 500 orders; Pro is unlimited on all of those. Monthly plans start with a 7-day trial for $1 after which the selected plan begins; the terms say the $1 is non-refundable. The page shows a 7-day money-back guarantee, which the refund policy (updated 11 December 2026) counts from the first full payment, so 14 days after the trial started; the $1 trial fee itself is not refunded. The subscription is not the whole cost: fulfilled orders are charged separately for product cost and shipping, once a day, and Tradelle's product prices exclude VAT. We did not open a checkout, so optional add-ons offered there are unknown. Re-read on 18 December 2026 in a browser on tradelle.io/pricing: Lite $29.99, Starter $49.99 and Pro $79.99 a month, or $239.88, $390 and $659.88 a year, Lifetime Max $1,299 once and the $1 trial, unchanged; Lite now lists 50 product imports a month where we read 25 in November, and the money-back guarantee is now worded as 7 days after the first full payment.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -9295,11 +9295,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.tradelle.io/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-15"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-15",
+   "price_verified_at": "2026-12-18",
    "first_observed_at": "2026-11-08"
   },
   {
