@@ -627,7 +627,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## ExpertSender
 - Review: https://marketingandsalessoftware.com/expertsender-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: ExpertSender: (2026) Quote-based with a documented floor. The $450/mo floor and the 30k-monthly-visits target make this an established-store tool.
+- Verdict: ExpertSender: No free tier, a free consultation is the entry point. The $450/mo floor and the 30k-monthly-visits target make this an established-store tool.
 - Price: (re-verified 10 September 2026, 7 October 2026 and 18 December 2026 on expertsender.com, on the home page, because the pricing page is gone: /pricing and /pricing-plans/ still returned 404 on 18 December 2026) (2026) Quote-based with a documented floor: their home page says 'Start growing your eCommerce business from $450 USD', scaling with volume and channels, and they explicitly target stores with at least…
 
 ## Explee
@@ -1569,7 +1569,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SEO Space
 - Review: https://marketingandsalessoftware.com/seo-space-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: SEO Space: Three named tiers plus a free plan. Squarespace has been quietly absorbing the job this tool was invented for.
+- Verdict: SEO Space: Launch $19, Orbit AI $99 and Supernova $499 a month per site. Squarespace has been quietly absorbing the job this tool was invented for.
 - Price: (prices re-read 2026-12-18 on seospace.co/pricing; the September ladder survives there only in a commented-out script) Three plans, each priced per Squarespace site, and no free plan on the page. Billed monthly: Launch $19, Orbit AI $99 and Supernova $499 a month per site.
 
 ## Seobility
