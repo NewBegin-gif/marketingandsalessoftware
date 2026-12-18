@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 363,
-  "flags": 550,
+  "flags": 548,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2545,12 +2545,12 @@
    "entry_price": "$29",
    "entry_price_terms": "Essential · per month, or $299 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-04 on apps.shopify.com/bundle-builder) Four tiers billed in USD every 30 days, and the meter is the part that matters: you are charged on bundle sales, not on orders, products or staff. The free plan is free to install and covers up to $500 of bundle sales a month. Essential is $29 a month or $299 a year and lifts that to $3,000; Growth is $49 or $499 a year up to $5,000; Scale is $99 or $999 a year up to $10,000. Annual billing saves 14% to 16% depending on the tier, and every paid tier has a 15-day free trial. Features climb the same ladder: free gives mix-and-match, fixed and volume bundles with templates and a custom or template design; Essential adds the single-step and multi-step bundle builders, landing-page templates, search and filtering, and multi-currency and multi-language support; Growth adds advanced discount logic, custom personalisation fields, add-ons, free gifts and subscription bundles; Scale adds AI-generated designs, advanced analytics, one-to-one onboarding and an account manager on Slack. Two things the block does not say are worth noting before you commit. It does not publish what happens when you pass $10,000 of bundle sales in a month, and it does not publish an overage rate; the plan table simply ends there and links out to see all pricing options. On a re-read of the same listing on 3 November 2026 every amount above was unchanged, and the free and Essential cards now add one line each: \"Not applicable for Shopify Plus and Advanced plans.\" Growth and Scale carry no such line, so a store on Shopify Plus or Advanced should budget from Growth.",
+   "price_note": "(read 2026-09-04 on apps.shopify.com/bundle-builder) Four tiers billed in USD every 30 days, and the meter is the part that matters: you are charged on bundle sales, not on orders, products or staff. The free plan is free to install and covers up to $500 of bundle sales a month. Essential is $29 a month or $299 a year and lifts that to $3,000; Growth is $49 or $499 a year up to $5,000; Scale is $99 or $999 a year up to $10,000. Annual billing saves 14% to 16% depending on the tier, and every paid tier has a 15-day free trial. Features climb the same ladder: free gives mix-and-match, fixed and volume bundles with templates and a custom or template design; Essential adds the single-step and multi-step bundle builders, landing-page templates, search and filtering, and multi-currency and multi-language support; Growth adds advanced discount logic, custom personalisation fields, add-ons, free gifts and subscription bundles; Scale adds AI-generated designs, advanced analytics, one-to-one onboarding and an account manager on Slack. One thing the listing's block does not say is worth noting before you commit: it stops at $10,000 of bundle sales in a month and does not publish a rate beyond that; the plan table simply ends there and links out to see all pricing options. The app's own plan page, which we opened on 17 November 2026, lists higher bands from Pro at $149 to Enterprise at $599, with a usage charge that tops you up to the band you reach. On a re-read of the same listing on 3 November 2026 every amount above was unchanged, and the free and Essential cards now add one line each: \"Not applicable for Shopify Plus and Advanced plans.\" Growth and Scale carry no such line, so a store on Shopify Plus or Advanced should budget from Growth.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "A revenue meter reads as generous at the bottom ($500 of bundle sales a month free is a real trial, not a crippled one) but it means every tier upgrade is triggered by the app working, and the published ladder stops at $10,000 a month with no stated overage.",
-     "evidence_excerpt": "A revenue meter reads as generous at the bottom ($500 of bundle sales a month free is a real trial, not a crippled one) but it means every tier upgrade is triggered by the app working, and the publis…",
+     "evidence": "A revenue meter reads as generous at the bottom ($500 of bundle sales a month free is a real trial, not a crippled one) but it means every tier upgrade is triggered by the app working, and the listing's ladder stops at $10,000 a month; the app's own plan page continues with bands at $149, $199, $299, $399 and $599 and a usage charge that tops you up to the band you reach, so the bill steps up as sales grow.",
+     "evidence_excerpt": "A revenue meter reads as generous at the bottom ($500 of bundle sales a month free is a real trial, not a crippled one) but it means every tier upgrade is triggered by the app working, and the listin…",
      "source_url": "https://apps.shopify.com/bundle-builder",
      "evidence_field": "dossier pricing notes and honest knock",
      "verified_at": "2026-11-03"
@@ -3151,7 +3151,7 @@
    "entry_price": "$450",
    "entry_price_terms": "published floor ('from $450 USD' on the home page); the actual price is quote-based",
    "pricing_status": "public",
-   "price_note": "(re-verified 10 September 2026 and 7 October 2026 on expertsender.com — on the home page, because the pricing page is gone: /pricing, /pricing-plans/ and /en/pricing/ all return 404) (2026) Quote-based with a documented floor: their home page says 'Start growing your eCommerce business from $450 USD', scaling with volume and channels, and they explicitly target stores with at least 30,000 unique monthly visits. No free tier — a free consultation is the entry point. Its help centre (read 7 October 2026) names the two meters behind the quote: the number of customers with at least one marketing consent, and engaged sessions on your site, billed on the highest value recorded in the month; product recommendations are priced separately on page views and active users. The service regulations set a 30-day billing cycle, net amounts plus VAT and payment within 14 days of the invoice.",
+   "price_note": "(re-verified 10 September 2026, 7 October 2026 and 18 December 2026 on expertsender.com, on the home page, because the pricing page is gone: /pricing and /pricing-plans/ still returned 404 on 18 December 2026) (2026) Quote-based with a documented floor: their home page says 'Start growing your eCommerce business from $450 USD', scaling with volume and channels, and they explicitly target stores with at least 30,000 unique monthly visits. No free tier — a free consultation is the entry point. Its help centre (read 7 October 2026) names the two meters behind the quote: the number of customers with at least one marketing consent, and engaged sessions on your site, billed on the highest value recorded in the month; product recommendations are priced separately on page views and active users. The service regulations set a 30-day billing cycle, net amounts plus VAT and payment within 14 days of the invoice.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -3159,11 +3159,11 @@
      "evidence_excerpt": "Its help centre (read 7 October 2026) names the two meters behind the quote: the number of customers with at least one marketing consent, and engaged sessions on your site, billed on the highest valu…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-07"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-07",
+   "price_verified_at": "2026-12-18",
    "first_observed_at": null
   },
   {
@@ -7804,40 +7804,24 @@
    "category": "Marketing",
    "domain": "seospace.co",
    "review_url": "https://aibuildermarketplace.com/b2b/seo-space-review/",
-   "from_price_usd_mo": 18.99,
-   "entry_price": "$18.99",
-   "entry_price_terms": "per month billed monthly (~$12.66/mo effective)",
+   "from_price_usd_mo": 19.0,
+   "entry_price": "$19",
+   "entry_price_terms": "Launch (1 site) · per site, billed monthly",
    "pricing_status": "public",
-   "price_note": "(prices read 2026-09-16 and re-read unchanged on 2026-10-04 on seospace.co, where the plan cards and the page's own pricing script both carry the figures) Three named tiers plus a free plan. Billed monthly, which is the toggle's default, Starter is $18.99, Pro $49.99 and Expert $129.99 a month. Billed annually they are $151.92, $399.92 and $1,039.92 a year — each exactly eight times the monthly rate, so a year costs twelve months for the price of eight and the effective rates are $12.66, $33.33 and $86.66 a month. The tiers buy capacity rather than capability: 1, 3 and 10 websites; 100, 500 and unlimited audited pages; 50, 200 and 500 AI credits a month; 25, 100 and 500 tracked keywords; monthly, weekly and (marked coming soon) daily scheduled reports. Extra seats cost $10 a month on Pro and $15 on Expert. A Reseller tier for unlimited client sites is quote-only. The free plan scans up to 50 live pages through the Chrome extension with no card, and every paid tier carries a 7-day trial. New since August: Orbit, a five-agent AI layer, is sold as a separate add-on at $119 a month or $952 a year on top of a subscription. This reading replaces the one of 2026-08-17, when the same product was sold through a websites slider that published a single figure ($33.33 a month for a 5-website Pro); the ladder has been renamed and re-cut since, Pro now covers 3 websites, and the MOST POPULAR badge has moved from Pro to Starter.",
+   "price_note": "(prices re-read 2026-12-18 on seospace.co/pricing; the September ladder survives there only in a commented-out script) Three plans, each priced per Squarespace site, and no free plan on the page. Billed monthly: Launch $19, Orbit AI $99 and Supernova $499 a month per site. Billed yearly the page says 3 months free: $171, $891 and $4,491 a year, which its FAQ works out as $14.25, $74.25 and $374.25 a month (nine monthly payments for twelve months; our arithmetic agrees). More sites on one plan cost less each: with 2 to 5 sites $17, $89 or $479 a month per site, with 6 to 20 sites $16, $84 or $429; above 20 sites the page says to talk to them. The plans differ in limits and in work done for you: 100, 500 or unlimited pages per audit; 25, 100 and 100 tracked keywords; 50, 350 and 350 keyword searches a month; 1, 3 and 5 team members on top of the owner. The six AI agents (AI visibility in ChatGPT, Gemini, Claude and Perplexity, keyword assist, content strategy, blog drafts, Google listing improvements and review replies) start on Orbit AI. Supernova adds one DA 30+ backlink and one press release a month, and unused ones roll over. One-time extras on any plan: links at $150 (DA 20), $200 (DA 30) and $315 (DA 40), and a press release at $199 to 500+ news sites; the first order of each is 20% off ($120, $160, $252 and $159.20). Every plan starts with a 14-day free trial, once per customer; the free audit form starts that trial and, to check the card, charges half the plan price and refunds it straight away. CHANGED SINCE 2026-10-04: the Starter $18.99, Pro $49.99 and Expert $129.99 ladder (priced by number of websites, 1, 3 and 10) and the separate Orbit add-on at $119 a month are replaced by these per-site plans; the free 50-page plan and the 7-day trial are no longer on the page, and the trial is now 14 days.",
    "flags": [
     {
-     "flag": "usage_metered",
-     "evidence": "The tiers buy capacity rather than capability: 1, 3 and 10 websites; 100, 500 and unlimited audited pages; 50, 200 and 500 AI credits a month; 25, 100 and 500 tracked keywords; monthly, weekly and (marked coming soon) daily scheduled reports.",
-     "evidence_excerpt": "The tiers buy capacity rather than capability: 1, 3 and 10 websites; 100, 500 and unlimited audited pages; 50, 200 and 500 AI credits a month; 25, 100 and 500 tracked keywords; monthly, weekly and (m…",
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
-    },
-    {
      "flag": "addons_extra",
-     "evidence": "New since August: Orbit, a five-agent AI layer, is sold as a separate add-on at $119 a month or $952 a year on top of a subscription.",
-     "evidence_excerpt": null,
+     "evidence": "CHANGED SINCE 2026-10-04: the Starter $18.99, Pro $49.99 and Expert $129.99 ladder (priced by number of websites, 1, 3 and 10) and the separate Orbit add-on at $119 a month are replaced by these per-site plans; the free 50-page plan and the 7-day trial are no longer on the page, and the trial is now 14 days.",
+     "evidence_excerpt": "CHANGED SINCE 2026-10-04: the Starter $18.99, Pro $49.99 and Expert $129.99 ladder (priced by number of websites, 1, 3 and 10) and the separate Orbit add-on at $119 a month are replaced by these per-…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
-    },
-    {
-     "flag": "free_tier",
-     "evidence": "(prices read 2026-09-16 and re-read unchanged on 2026-10-04 on seospace.co, where the plan cards and the page's own pricing script both carry the figures) Three named tiers plus a free plan.",
-     "evidence_excerpt": null,
-     "source_url": null,
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-04"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-04",
-   "first_observed_at": "2026-09-16"
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "Seobility",
@@ -8127,11 +8111,11 @@
    "entry_price": "$15",
    "entry_price_terms": "per month, or $12/mo billed annually",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-25 at dash.shorby.com/pricing) Three paid plans, no free plan on the table. Rocket $15/mo, or $12/mo billed annually ($36 off the year); Pro $29/mo, or $24/mo annually ($60 off); Agency $99/mo, or $82/mo annually ($204 off). Pages included: 5 on Rocket, 50 on Pro, 250 on Agency, with Agency adding Projects and Teams from three up. Direct messenger buttons, Click Insights and Shor Rewards are on all three; Google Analytics, custom domains (per project) and Dynamic Feeds (5 per page) start at Pro. The table states all prices are in USD and all sales are final. Note that the marketing site's own /pricing/ page renders nothing — this table is only reachable at dash.shorby.com. Agency includes three projects; each further project is $12.50/mo (4th-20th), $8.33/mo (21st-100th) or $5.83/mo (101st onward), billed annually, and Agency alone lists team members (10 per project). Tracked clicks are 10k, 30k and 1M, ad-platform pixels 1, 7 and 7.",
+   "price_note": "(re-verified 2026-12-18 at dash.shorby.com/pricing, amounts unchanged since 2026-09-25) Three paid plans, no free plan on the table. Rocket $15/mo, or $12/mo billed annually ($36 off the year); Pro $29/mo, or $24/mo annually ($60 off); Agency $99/mo, or $82/mo annually ($204 off). Pages included: 5 on Rocket, 50 on Pro, 250 on Agency, with Agency adding Projects and Teams from three up. Direct messenger buttons, Click Insights and Shor Rewards are on all three; Google Analytics, custom domains (per project) and Dynamic Feeds (5 per page) start at Pro. The table states all prices are in USD and all sales are final. Note that the marketing site's own /pricing/ page renders nothing — this table is only reachable at dash.shorby.com. Agency includes three projects; each further project is $12.50/mo (4th-20th), $8.33/mo (21st-100th) or $5.83/mo (101st onward), billed annually, and Agency alone lists team members (10 per project). Tracked clicks are 10k, 30k and 1M, ad-platform pixels 1, 7 and 7. The toggle says pay annually and save up to 22%; the table's own amounts give 20% on Rocket ($12 against $15) and about 17% on Pro and Agency ($24 against $29, $82 against $99), so no plan reaches 22% (our arithmetic, 18 December 2026). The yearly savings it prints ($36, $60 and $204) do match twelve times the monthly difference.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-25",
-   "first_observed_at": "2026-09-25"
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "Signitic",
