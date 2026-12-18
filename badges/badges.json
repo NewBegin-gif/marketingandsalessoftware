@@ -830,6 +830,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/ecomxray-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/ecomxray.svg\" width=\"340\" height=\"115\" alt=\"EcomXray hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 6; 1 confirmed · 5 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "ecto-persistent-cart-sync",
+  "name": "Ecto - Persistent Cart Sync",
+  "review_url": "https://marketingandsalessoftware.com/ecto-persistent-cart-sync-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/ecto-persistent-cart-sync.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#ecto-persistent-cart-sync",
+  "tested_on": "2026-12-17",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Ecto - Persistent Cart Sync hands-on test by Marketing & Sales Software, 17 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/ecto-persistent-cart-sync-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/ecto-persistent-cart-sync.svg\" width=\"340\" height=\"81\" alt=\"Ecto - Persistent Cart Sync hands-on test by Marketing &amp; Sales Software, 17 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "editengine",
   "name": "EditEngine",
   "review_url": "https://marketingandsalessoftware.com/editengine-review.html",

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Cost Traps in 363 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 364 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 363,
+  "tools": 364,
   "flags": 548,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
@@ -2545,7 +2545,7 @@
    "entry_price": "$29",
    "entry_price_terms": "Essential · per month, or $299 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-04 on apps.shopify.com/bundle-builder) Four tiers billed in USD every 30 days, and the meter is the part that matters: you are charged on bundle sales, not on orders, products or staff. The free plan is free to install and covers up to $500 of bundle sales a month. Essential is $29 a month or $299 a year and lifts that to $3,000; Growth is $49 or $499 a year up to $5,000; Scale is $99 or $999 a year up to $10,000. Annual billing saves 14% to 16% depending on the tier, and every paid tier has a 15-day free trial. Features climb the same ladder: free gives mix-and-match, fixed and volume bundles with templates and a custom or template design; Essential adds the single-step and multi-step bundle builders, landing-page templates, search and filtering, and multi-currency and multi-language support; Growth adds advanced discount logic, custom personalisation fields, add-ons, free gifts and subscription bundles; Scale adds AI-generated designs, advanced analytics, one-to-one onboarding and an account manager on Slack. One thing the listing's block does not say is worth noting before you commit: it stops at $10,000 of bundle sales in a month and does not publish a rate beyond that; the plan table simply ends there and links out to see all pricing options. The app's own plan page, which we opened on 17 November 2026, lists higher bands from Pro at $149 to Enterprise at $599, with a usage charge that tops you up to the band you reach. On a re-read of the same listing on 3 November 2026 every amount above was unchanged, and the free and Essential cards now add one line each: \"Not applicable for Shopify Plus and Advanced plans.\" Growth and Scale carry no such line, so a store on Shopify Plus or Advanced should budget from Growth.",
+   "price_note": "(read 2026-09-04 on apps.shopify.com/bundle-builder) Four tiers billed in USD every 30 days, and the meter is the part that matters: you are charged on bundle sales, not on orders, products or staff. The free plan is free to install and covers up to $500 of bundle sales a month. Essential is $29 a month or $299 a year and lifts that to $3,000; Growth is $49 or $499 a year up to $5,000; Scale is $99 or $999 a year up to $10,000. Annual billing saves 14% to 16% depending on the tier, and every paid tier has a 15-day free trial. Features climb the same ladder: free gives mix-and-match, fixed and volume bundles with templates and a custom or template design; Essential adds the single-step and multi-step bundle builders, landing-page templates, search and filtering, and multi-currency and multi-language support; Growth adds advanced discount logic, custom personalisation fields, add-ons, free gifts and subscription bundles; Scale adds AI-generated designs, advanced analytics, one-to-one onboarding and an account manager on Slack. One thing the listing's block does not say is worth noting before you commit: it stops at $10,000 of bundle sales in a month and does not publish a rate beyond that; the plan table simply ends there and links out to see all pricing options. The app's own plan page, which we opened on 17 November 2026, lists higher bands from Pro at $149 to Enterprise at $599, with a usage charge that tops you up to the band you reach. On a re-read of the same listing on 3 November 2026 every amount above was unchanged, and on 18 December 2026 the free and Essential cards each carry one line: \"Not applicable for Shopify Plus plans.\" Growth and Scale carry no such line, so a store on Shopify Plus should budget from Growth. The listing names no other store plan in that line, so we say nothing about other Shopify plans.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -2639,6 +2639,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-21",
    "first_observed_at": null
+  },
+  {
+   "name": "Ecto - Persistent Cart Sync",
+   "category": "E-commerce",
+   "domain": "ecto-cart.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/ecto-persistent-cart-sync-review/",
+   "from_price_usd_mo": 15.0,
+   "entry_price": "$15",
+   "entry_price_terms": "Standard · per month on the Shopify App Store listing…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-18 on apps.shopify.com/cross-device-cart, USD, billed every 30 days) Dev and Staging free, on request. Standard $15 a month with a 5 day free trial. Shopify Plus $35 a month with a 5 day free trial.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "EditEngine",
@@ -3885,9 +3900,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/influencer-hero-review/",
    "from_price_usd_mo": 649.0,
    "entry_price": "$649",
-   "entry_price_terms": "a month, or $454 a month billed annually (also $519 billed quarterly)",
+   "entry_price_terms": "a month on a 3-month commitment",
    "pricing_status": "public",
-   "price_note": "(pricing matrix read 18 September 2026 in documentation the vendor sent us; the public ladder at influencer-hero.com/pricing was read the same week and shows the quarterly column) Four plans, and the figure you see depends entirely on the billing term you pick. Billed monthly: Standard $649, Pro $1,049, Business $2,490. Billed quarterly: $519, $839 and $1,992 — and this is the column the public pricing page leads with, which is why $519 is the number most people quote. Billed annually: $454, $734 and $1,743. The advertised 20% and 30% savings check out exactly against the monthly rate ($649 × 0.8 = $519.20, × 0.7 = $454.30), so the discounts are real and the headline is simply the discounted one.\n\nWhat each plan carries: Standard is one seat, 1,000 reach-outs a month and 20 influencer payouts. Pro is three seats, 5,000 reach-outs and 200 payouts. Business is eight seats, 10,000 reach-outs and 500 payouts, and Enterprise has unlimited payouts. On 19 September the Business plan card still said unlimited while the comparison grid on the same page said 500; Influencer Hero told us the card was a leftover from a site revamp, and when we re-read the page on 24 September 2026 the card and the grid both said 500 for Business and unlimited for Enterprise. Enterprise is custom on every other axis. Every plan carries a three-month minimum term and there is no free trial, so the smallest real commitment is three months of Standard: $1,947 billed monthly, or $1,557 if you take the quarterly rate. The influencer CRM, the outreach automation and the UGC tracking are in every plan; the ladder is gated on quota and seats. Influencer payouts can run through bank direct debit (ACH in the US, Bacs in the UK, SEPA in the EU) with only Stripe's processing fee passed through: 0.1% to 0.4% by the vendor's own account, around 0.4% to 0.5% effective by its Payout Manager post, with US ACH capped at $5 a payout, against the 2-3% that card processors typically charge.",
+   "price_note": "(re-read 2026-12-18 at influencer-hero.com/pricing, where the billing terms have changed since September; the quotas and payout fees also rest on documentation the vendor sent us on 18 September 2026) Four plans, and the figure you see depends on the billing term you pick. The page now offers three terms. Quarterly: Standard $649, Pro $1,049 and Business $2,490 a month, 'paid monthly with a 3-month commitment'. Semi-Annual (save 20%): $519, $839 and $1,992 a month, 'invoiced upfront' as $3,114, $5,034 and $11,952 every 6 months. Yearly (save 30%): $454, $734 and $1,743 a month, invoiced upfront as $5,448, $8,808 and $20,916 every 12 months. The 20% and 30% savings check out against the $649 rate ($649 x 0.8 = $519.20, x 0.7 = $454.30). Older reading: in September 2026 the same $519 was the quarterly rate, billed $1,557 a quarter, and $649 was the monthly rate; on 18 December 2026 the $519 column needs six months paid up front.\n\nWhat each plan carries: Standard is one seat, 1,000 reach-outs a month and 20 influencer payouts. Pro is three seats, 5,000 reach-outs and 200 payouts. Business is eight seats, 10,000 reach-outs and 500 payouts, and Enterprise has unlimited payouts. On 19 September the Business plan card still said unlimited while the comparison grid on the same page said 500; Influencer Hero told us the card was a leftover from a site revamp, and when we re-read the page on 24 September 2026 the card and the grid both said 500 for Business and unlimited for Enterprise. Enterprise is custom on every other axis. Every plan carries at least a three-month commitment, and the vendor's documentation (September 2026) says there is no free trial, so the smallest real commitment is three months of Standard at $649: $1,947. The cheaper columns need more paid up front: $3,114 for six months or $5,448 for a year. The influencer CRM, the outreach automation and the UGC tracking are in every plan; the ladder is gated on quota and seats. Influencer payouts can run through bank direct debit (ACH in the US, Bacs in the UK, SEPA in the EU) with only Stripe's processing fee passed through: 0.1% to 0.4% by the vendor's own account, around 0.4% to 0.5% effective by its Payout Manager post, with US ACH capped at $5 a payout, against the 2-3% that card processors typically charge.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -3895,12 +3910,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.influencer-hero.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-21",
-   "first_observed_at": null
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "Insider Club",
@@ -7180,7 +7195,7 @@
    "entry_price": "$29.90",
    "entry_price_terms": "Starter · per month on the Shopify App Store listing, billed in USD",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-23 on the Rewarx listing in the Shopify App Store; the listing says all charges are billed in USD) Rewarx's own pricing page shows no amounts, so the Shopify listing is the public price list. Free gives 10 AI product photo credits. Starter is $29.90 a month or $299 a year for 100 credits a month, Growth $54.90 a month or $549 a year for 200 credits, and Scale $129.90 a month or $1,299 a year for 500 credits; the annual price saves 17%. Credits are one pool for photos and video: the listing translates 100 credits into roughly 100 standard photos, or about 33 photos in 4K Ultra, or 5 cinematic videos. Starter removes the watermark; Scale adds batch templates and a dedicated support manager. The listing warns that external charges may be billed by Rewarx Limited separately from your Shopify invoice, and does not say whether unused credits roll over or what extra credits cost.",
+   "price_note": "(read 2026-10-23 and re-verified 2026-12-18, amounts unchanged, on the Rewarx listing in the Shopify App Store; the listing says all charges are billed in USD) Rewarx's own pricing page shows no amounts, so the Shopify listing is the public price list. Free gives 10 AI product photo credits. Starter is $29.90 a month or $299 a year for 100 credits a month, Growth $54.90 a month or $549 a year for 200 credits, and Scale $129.90 a month or $1,299 a year for 500 credits; the annual price saves 17%. Credits are one pool for photos and video: the listing translates 100 credits into roughly 100 standard photos, or about 33 photos in 4K Ultra, or 5 cinematic videos. Starter removes the watermark; Scale adds batch templates and a dedicated support manager. The listing warns that external charges may be billed by Rewarx Limited separately from your Shopify invoice, and does not say whether unused credits roll over or what extra credits cost.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -7188,7 +7203,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/rewarx-ai-product-photography",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-18"
     },
     {
      "flag": "free_tier",
@@ -7196,11 +7211,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/rewarx-ai-product-photography",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-18",
    "first_observed_at": "2026-10-23"
   },
   {
@@ -7283,7 +7298,7 @@
    "entry_price": "$149",
    "entry_price_terms": "Starter (per user) · per user per month, 5,000 credits",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-23 in the pricing section of roverlead.com; there is no separate pricing page, roverlead.com/pricing returns a 404; dollar amounts, the page does not name the currency) RoverLead has two self-serve plans, both priced per user. Starter is $149 per user a month (the page prints it as '$/149 /month/user') and includes 5,000 credits, 'Warm leads every morning', personalised outreach with safety pacing, Unibox intent classification with draft replies, and a CRM and MCP integration. Growth is $449 per user a month with 25,000 credits, '5x the leads volume', 'Up to 10 Signal Agents 24/7', white-glove onboarding and priority support with a customer success manager. Enterprise is 'Custom' through Contact Us and adds unlimited Signal Agents, team workspaces with routing rules, a dedicated CSM with an SLA, audit logs and security controls. Both self-serve plans start with '7-day Free Trials - No Card Required'. The page does not say what a credit buys, what happens when you run out, or whether there is an annual price.",
+   "price_note": "(read 2026-10-23 and re-verified 2026-12-18, amounts unchanged, in the pricing section of roverlead.com; there is no separate pricing page, roverlead.com/pricing returns a 404; dollar amounts, the page does not name the currency) RoverLead has two self-serve plans, both priced per user. Starter is $149 per user a month (the page prints it as '$/149 /month/user') and includes 5,000 credits, 'Warm leads every morning', personalised outreach with safety pacing, Unibox intent classification with draft replies, and a CRM and MCP integration. Growth is $449 per user a month with 25,000 credits, '5x the leads volume', 'Up to 10 Signal Agents 24/7', white-glove onboarding and priority support with a customer success manager. Enterprise is 'Custom' through Contact Us and adds unlimited Signal Agents, team workspaces with routing rules, a dedicated CSM with an SLA, audit logs and security controls. Both self-serve plans start with '7-day Free Trials - No Card Required'. The page does not say what a credit buys, what happens when you run out, or whether there is an annual price.",
    "flags": [
     {
      "flag": "per_seat",
@@ -7291,7 +7306,7 @@
      "evidence_excerpt": "Starter is $149 per user a month (the page prints it as '$/149 /month/user') and includes 5,000 credits, 'Warm leads every morning', personalised outreach with safety pacing, Unibox intent classifica…",
      "source_url": "https://www.roverlead.com/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-18"
     },
     {
      "flag": "usage_metered",
@@ -7299,11 +7314,11 @@
      "evidence_excerpt": "Starter is $149 per user a month (the page prints it as '$/149 /month/user') and includes 5,000 credits, 'Warm leads every morning', personalised outreach with safety pacing, Unibox intent classifica…",
      "source_url": "https://www.roverlead.com/#pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-18",
    "first_observed_at": "2026-10-23"
   },
   {
@@ -7379,15 +7394,15 @@
    "entry_price": "$30",
    "entry_price_terms": "Email Outreach Growth · per month for 10,000 emails, email module only, 1 user, warmup…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-18 on salestarget.ai/pricing and in our own test that day; earlier: re-read 2026-10-28 on salestarget.ai/pricing, tab by tab, monthly billing; the vendor told us on 28 October that its plans had changed. Re-verified 2026-11-12 on the All In One tab and the plan comparison table) Sold either as one bundle or module by module. All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 2,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Scale $319 (100,000 emails, 4,500 credits, 2 LinkedIn accounts, 500 AI credits, 3 users, warm-up for 20 accounts), Ultimate $639 (500,000 emails, 7,000 credits, 3 LinkedIn accounts, 1,000 AI credits, 5 users, warm-up for 50 accounts, 3 client workspaces and a one-time $300 wallet credit), Enterprise on request. Lead Explorer on its own: Launch Credit $49 for 2,000 credits a month (1 user), Builder Credit $99 for 4,500 (3 users), Expansion Credit $149 for 7,000 (5 users). Email Outreach on its own: Growth $30 for 10,000 emails a month (1 user, 30,000 contacts stored), Hypergrowth $79 for 100,000 (3 users), Light Speed $299 for 500,000 (5 users) with a one-time $200 wallet credit; new customers get 30% off the first month on any monthly Email Outreach plan. CRM $40 a month with 3 users included and $20 per extra user; Dialer $29 a month with one number and 400 credits, extra numbers $3 local or $5 toll-free. Add-ons on the plans: extra LinkedIn accounts $49 each a month, extra warm-up slots $2 per email account, client workspaces $29, extra AI credits $10 per 400, extra users $20. A 'Customize Yourself' builder prices each part with sliders. The yearly toggle says 'Save 10%' on All In One and 'Save 15%' on Email Outreach; we did not re-read the yearly prices on 28 October. The wallet credits can only be spent on domains bought inside SalesTarget, not on email accounts, and are non-refundable. Free trial: the pricing FAQ says 50 Lead Explorer credits and no credit card. A banner reading 'Subscribe Today & Get $200 or $300 Domain Credit, Limited Time Only!' runs across the top of the page. Payment is by credit card. Salestarget LLC, with an address in Wilmington, Delaware. On 12 November 2026 the All In One amounts were unchanged ($169, $319, $639), and each plan carries an email-volume menu: Growth $169 for 10,000 emails or $199 for 50,000; Scale $319 for 100,000, $389 for 250,000 or $459 for 400,000; Ultimate from $639 for 500,000 up to $2,339 for 5,000,000. The comparison table shows that Growth has no extra-user option, no API or webhooks, no integrations (HubSpot, Salesforce, Zapier, Slack, Calendly, Google Calendar, Zoom) and no MCP server; all of those start on Scale. The Customize builder now prices connected LinkedIn accounts at $49 each for 1 to 15, $39 for 16 to 50 and $29 above 50. The Lead Explorer and Email Outreach tabs did not load without JavaScript on that date, so their prices were not re-read. Read again on 18 November 2026 with a plain fetch: the All In One amounts were unchanged ($169, $319, $639), as were the email volume menus, the 4,500 credits and 3 users on Scale and the banner across the top offering a $200 or $300 domain credit. The Email Outreach tab needs JavaScript and did not load that way, so its cards were not re read; the plan comparison table on the same page lists warmup for 5 email accounts at a time on Growth, 20 on Hypergrowth and 50 on Light Speed, with extra warmup slots at $2 per email account a month on all three, and it states no number of email accounts you can connect. Our reading of 28 October 2026 took the Email Outreach card to mean unlimited email accounts with warmup included; that wording is not on the page now. In our own test the same day, on the Pricing screen inside the app, the Email Outreach Growth card at $30 a month (10,000 emails, 30,000 contacts stored, 1 user, 100 AI credits) read Unlimited email accounts but Email warmup for 5 email accounts, and the add ons listed Extra warmup slots at +$2 / email account / month. So connecting more mailboxes cost nothing extra on the screen we saw, but warming up more than 5 of them does, at $2 each a month. The Hypergrowth ($79) and Light Speed ($299) cards matched the amounts above, the app showed 30% off the first month for new Email Outreach customers and the yearly toggle read Save 15% on Email Outreach and Save 10% on All In One. We did not click Buy Now, and Settings, Subscription showed no active subscription.",
+   "price_note": "(read 2026-12-18 on salestarget.ai/pricing, tabs Email Outreach, Lead Explorer and All In One, monthly billing; earlier read 2026-11-18 on salestarget.ai/pricing and in our own test that day; earlier: re-read 2026-10-28 on salestarget.ai/pricing, tab by tab, monthly billing; the vendor told us on 28 October that its plans had changed. Re-verified 2026-11-12 on the All In One tab and the plan comparison table) Sold either as one bundle or module by module. All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 5,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Scale $319 (100,000 emails, 12,500 credits, 2 LinkedIn accounts, 500 AI credits, 3 users, warm-up for 20 accounts), Ultimate $639 (500,000 emails, 25,000 credits, 3 LinkedIn accounts, 1,000 AI credits, 5 users, warm-up for 50 accounts, 3 client workspaces and a one-time $300 wallet credit), Enterprise on request. Lead Explorer on its own: Launch Credit $49 for 5,000 credits a month (1 user), Builder Credit $99 for 12,500 (3 users), Expansion Credit $149 for 25,000 (5 users); new customers pay $29 for the first month of Launch and $79 for the first month of Builder on monthly plans. The credit allowances were raised between our 18 November and 18 December readings (Launch from 2,000 to 5,000, Builder from 4,500 to 12,500, Expansion from 7,000 to 25,000, and the same on the All In One plans) while the monthly prices stayed the same. The Lead Explorer cards now say an email costs 1 credit and a phone number 5, with the profile free with either; our November reading had an email at 2 credits. Email Outreach on its own: Growth $30 for 10,000 emails a month (1 user, 30,000 contacts stored), Hypergrowth $79 for 100,000 (3 users), Light Speed $299 for 500,000 (5 users) with a one-time $200 wallet credit; new customers get 30% off the first month on any monthly Email Outreach plan. CRM $40 a month with 3 users included and $20 per extra user; Dialer $29 a month with one number and 400 credits, extra numbers $3 local or $5 toll-free. Add-ons on the plans: extra LinkedIn accounts $49 each a month, extra warm-up slots $2 per email account, client workspaces $29, extra AI credits $10 per 400, extra users $20. A 'Customize Yourself' builder prices each part with sliders. The yearly toggle said 'Save 10%' on All In One and 'Save 15%' on Email Outreach in November; on 18 December it said 'Save 15%' on the tabs we opened; we did not re-read the yearly prices on 28 October. The wallet credits can only be spent on domains bought inside SalesTarget, not on email accounts, and are non-refundable. Free trial: the pricing FAQ says 50 Lead Explorer credits and no credit card. A banner reading 'Subscribe Today & Get $200 or $300 Domain Credit, Limited Time Only!' runs across the top of the page. Payment is by credit card. Salestarget LLC, with an address in Wilmington, Delaware. On 12 November 2026 the All In One amounts were unchanged ($169, $319, $639), and each plan carries an email-volume menu: Growth $169 for 10,000 emails or $199 for 50,000; Scale $319 for 100,000, $389 for 250,000 or $459 for 400,000; Ultimate from $639 for 500,000 up to $2,339 for 5,000,000. The comparison table shows that Growth has no extra-user option, no API or webhooks, no integrations (HubSpot, Salesforce, Zapier, Slack, Calendly, Google Calendar, Zoom) and no MCP server; all of those start on Scale. The Customize builder now prices connected LinkedIn accounts at $49 each for 1 to 15, $39 for 16 to 50 and $29 above 50. The Lead Explorer and Email Outreach tabs did not load without JavaScript on that date, so their prices were not re-read. Read again on 18 November 2026 with a plain fetch: the All In One amounts were unchanged ($169, $319, $639), as were the email volume menus, the 4,500 credits (as listed then) and 3 users on Scale and the banner across the top offering a $200 or $300 domain credit. The Email Outreach tab needs JavaScript and did not load that way, so its cards were not re read; the plan comparison table on the same page lists warmup for 5 email accounts at a time on Growth, 20 on Hypergrowth and 50 on Light Speed, with extra warmup slots at $2 per email account a month on all three, and it states no number of email accounts you can connect. Our reading of 28 October 2026 took the Email Outreach card to mean unlimited email accounts with warmup included; that wording is not on the page now. In our own test the same day, on the Pricing screen inside the app, the Email Outreach Growth card at $30 a month (10,000 emails, 30,000 contacts stored, 1 user, 100 AI credits) read Unlimited email accounts but Email warmup for 5 email accounts, and the add ons listed Extra warmup slots at +$2 / email account / month. So connecting more mailboxes cost nothing extra on the screen we saw, but warming up more than 5 of them does, at $2 each a month. The Hypergrowth ($79) and Light Speed ($299) cards matched the amounts above, the app showed 30% off the first month for new Email Outreach customers and the yearly toggle read Save 15% on Email Outreach and Save 10% on All In One. We did not click Buy Now, and Settings, Subscription showed no active subscription. On 18 December 2026 the Email Outreach cards listed Growth at $30, Hypergrowth at $79 and Light Speed at $299, unchanged, with Copilot marked NEW. The Growth and Hypergrowth cards list 'API, webhooks, MCP & integrations' among their features, but the plan comparison table on the same page still shows a dash for API and webhooks, integrations and the MCP server on Email Growth, so the page disagrees with itself; check with SalesTarget which one applies before you pick Growth for those. We did not re-read the yearly prices or the email-volume menus on 18 December, and we did not buy a plan.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 2,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Scale $319 (100,000 emails, 4,500 credits, 2 LinkedIn accounts, 500 AI credits, 3 users, warm-up for 20 accounts), Ultimate $639 (500,000 emails, 7,000 credits, 3 LinkedIn accounts, 1,000 AI credits, 5 users, warm-up for 50 accounts, 3 client workspaces and a one-time $300 wallet credit), Enterprise on request.",
-     "evidence_excerpt": "All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 2,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Sca…",
+     "evidence": "All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 5,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Scale $319 (100,000 emails, 12,500 credits, 2 LinkedIn accounts, 500 AI credits, 3 users, warm-up for 20 accounts), Ultimate $639 (500,000 emails, 25,000 credits, 3 LinkedIn accounts, 1,000 AI credits, 5 users, warm-up for 50 accounts, 3 client workspaces and a one-time $300 wallet credit), Enterprise on request.",
+     "evidence_excerpt": "All In One, the default tab with a 'Super Saver' badge: Growth $169 a month (10,000 emails, 5,000 Lead Explorer credits, 1 LinkedIn account, 100 AI credits, 1 user, warm-up for 5 email accounts), Sca…",
      "source_url": "https://salestarget.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2026-12-18"
     },
     {
      "flag": "addons_extra",
@@ -7395,12 +7410,12 @@
      "evidence_excerpt": null,
      "source_url": "https://salestarget.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
-   "first_observed_at": "2026-11-18"
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "Scarcity.AI",
@@ -9143,40 +9158,40 @@
    "category": "E-commerce",
    "domain": "timesact.com",
    "review_url": "https://aibuildermarketplace.com/b2b/timesact-preorder-review/",
-   "from_price_usd_mo": 5.0,
-   "entry_price": "$5",
-   "entry_price_terms": "per month",
+   "from_price_usd_mo": 7.49,
+   "entry_price": "$7.49",
+   "entry_price_terms": "Pro · per month for 125 Timesact orders plus $0.20 per extra order",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-25, re-read 2026-10-21 without changes, on timesact.com/pages/pricing, including its volume selector and yearly toggle, and on the Shopify App Store listing apps.shopify.com/timesact-discount-pre-order, which shows the same figures) Two families of plans, all billed in USD through Shopify every 30 days with no transaction fees. Free costs $0 and covers 20 orders a month on unlimited products, unlimited email sending and sign-ups, unlimited coming-soon and low-stock states, and support, with Timesact branding on the storefront; the App Store card labels it Free (New Users). Flexible plans are usage-based: CORE Flexible starts at $5 a month for 10 orders and adds deposits, split payments, $0-down pre-orders, CSV upload, pre-order by product tag, SMS, 30 days of analytics and branding removal, at $0.20 per order past the volume you pick; PRO Flexible starts at $7 for 10 orders and adds market and location targeting, storewide automatic back-in-stock and low-stock, charge on fulfilment and analytics without a time window, at $0.30 per order past your volume. The volume selector on the pricing page lists CORE Flexible at $11 for 50 orders, $17 for 100, $37 for 250, $73 for 500 and $107 for 1,000, and PRO Flexible at $17, $27, $57, $87 and $127 for the same volumes. SMS costs from $0.02 a message for US numbers, only if you use it. Fixed plans cover unlimited orders at one price, marked as a limited-time deal, and the price follows your Shopify subscription: CORE Fixed is $23 a month on Basic Shopify, $47 on Grow, $73 on Advanced and $117 on Plus ($17, $37, $57 and $93 a month billed yearly; the listing puts the Basic yearly price at $204), and PRO Fixed is $27, $57, $87 and $147 ($21, $43, $67 and $117 billed yearly). A Merchandising add-on (hiding sold-out products, merchant alerts by email and Slack) is $10 a month on any plan, Free included.",
+   "price_note": "(read 2026-12-18 on timesact.com/pages/pricing and on the Shopify App Store listing apps.shopify.com/timesact-discount-pre-order, which shows the same figures; the page says these prices are for new stores that install Timesact from 1 December 2026) Four plans, billed in USD through Shopify, with no transaction fees. Free is $0 and covers 20 Timesact orders a month, with Timesact branding. The three paid plans carry the same features and differ only in volume: Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees. Annual billing is $74.90, $270 and $570 a year, which the page calls 2 months free and 'save 17%' ($7.49 x 12 = $89.88, so the Pro saving is $14.98, about 16.7%). Orders past a Pro or Scale plan's monthly volume are charged on annual billing too. SMS costs from $0.02 per US message and is available on monthly billing; for an annual plan the page says to contact them. Every paid plan starts with a 14-day free trial. On 18 December 2026 each paid plan also showed '-90% OFF 1st month for XMAS', with no end date. A Timesact order is an order that includes a pre-order item, a Wishlist item, or a product the shopper bought within 30 days of a back-in-stock email; each order counts once, and orders with only in-stock items are not counted. Older plans: stores that installed before 1 December 2026 keep their CORE or PRO plan, Flexible or Fixed, at the price they have today. Those plans, read on 25 September and 21 October 2026, ran from CORE Flexible at $5 a month for 10 orders to CORE Fixed at $23 a month on Basic Shopify; they are historical prices and not open to new installs.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Flexible plans are usage-based: CORE Flexible starts at $5 a month for 10 orders and adds deposits, split payments, $0-down pre-orders, CSV upload, pre-order by product tag, SMS, 30 days of analytics and branding removal, at $0.20 per order past the volume you pick; PRO Flexible starts at $7 for 10 orders and adds market and location targeting, storewide automatic back-in-stock and low-stock, charge on fulfilment and analytics without a time window, at $0.30 per order past your volume.",
-     "evidence_excerpt": "Flexible plans are usage-based: CORE Flexible starts at $5 a month for 10 orders and adds deposits, split payments, $0-down pre-orders, CSV upload, pre-order by product tag, SMS, 30 days of analytics…",
+     "evidence": "The three paid plans carry the same features and differ only in volume: Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per order past that, and Unlimited is $57 a month with no extra order fees.",
+     "evidence_excerpt": "The three paid plans carry the same features and differ only in volume: Pro is $7.49 a month for 125 Timesact orders plus $0.20 per order past that, Scale is $27 a month for 550 orders plus $0.10 per…",
      "source_url": "https://timesact.com/pages/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-18"
     },
     {
-     "flag": "addons_extra",
-     "evidence": "A Merchandising add-on (hiding sold-out products, merchant alerts by email and Slack) is $10 a month on any plan, Free included.",
+     "flag": "annual_lock",
+     "evidence": "Annual billing is $74.90, $270 and $570 a year, which the page calls 2 months free and 'save 17%' ($7.49 x 12 = $89.88, so the Pro saving is $14.98, about 16.7%).",
      "evidence_excerpt": null,
      "source_url": "https://timesact.com/pages/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-18"
     },
     {
      "flag": "free_tier",
-     "evidence": "Free costs $0 and covers 20 orders a month on unlimited products, unlimited email sending and sign-ups, unlimited coming-soon and low-stock states, and support, with Timesact branding on the storefront; the App Store card labels it Free (New Users).",
-     "evidence_excerpt": "Free costs $0 and covers 20 orders a month on unlimited products, unlimited email sending and sign-ups, unlimited coming-soon and low-stock states, and support, with Timesact branding on the storefro…",
+     "evidence": "Free is $0 and covers 20 Timesact orders a month, with Timesact branding.",
+     "evidence_excerpt": null,
      "source_url": "https://timesact.com/pages/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-21"
+     "verified_at": "2026-12-18"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-21",
-   "first_observed_at": "2026-09-25"
+   "price_verified_at": "2026-12-18",
+   "first_observed_at": "2026-12-18"
   },
   {
    "name": "TiXel",
