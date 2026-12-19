@@ -1132,7 +1132,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/omneky-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Omneky: Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat. Credit costs per format are published.
-- Price: (read 2026-10-24 on the pricing section of omneky.com, USD, monthly and yearly prices) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 12 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View. Standard is $99 a month or $79 a month billed yearly, with 1,000 credits, 3 brands and 3 seats,…
+- Price: (read 2026-12-19 with a plain fetch of the pricing section of omneky.com, USD, monthly and yearly prices; first read 2026-10-24) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 14 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View. Standard is $99 a month or $79 a month billed yearly,…
 
 ## Omniseo
 - Review: https://marketingandsalessoftware.com/omniseo-review.html

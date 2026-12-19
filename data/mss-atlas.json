@@ -1474,9 +1474,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/callrail-review/",
    "from_price_usd_mo": 55.0,
    "entry_price": "$55",
-   "entry_price_terms": "a month (plus usage), or $50 a month billed yearly",
+   "entry_price_terms": "Lead Tracking · per month, month to month, plus usage",
    "pricing_status": "public",
-   "price_note": "Four plans, read on callrail.com/pricing on 13 October 2026 in a live browser, each 'plus additional usage': Lead Tracking $55 a month, Lead Tracking Complete $105, Lead Conversion $165 and Lead Conversion Complete $215; on yearly billing the same four read $50, $95, $150 and $195 a month (the page states 'Save up to 10% with a yearly plan'). Every plan includes 5 local numbers, 250 local minutes and 25 text messages a month (texting only after the trial); the Complete plans add 1,000 form submissions. Usage past the allowance: extra local numbers $3 each, local minutes $0.06, toll-free numbers $5, toll-free minutes $0.08, texts $0.03, form submissions $0.02. API access is in every plan, free to 1,500 calls a month, then $80 a month (1,501-12,000) or $200 (12,001-300,000). Voice Assist (the AI answering agent) starts at $95 a month on top of Lead Tracking, plus $1 a call after 50 calls over 15 seconds. Users are unlimited on every plan. 14-day free trial, no card. When we signed up on 18 November 2026, the first phone verification did not accept a Dutch mobile number and sent no code; on a later attempt the account opened.",
+   "price_note": "Four plans, read on callrail.com/pricing on 13 October 2026 in a live browser, each 'plus additional usage': Lead Tracking $55 a month, Lead Tracking Complete $105, Lead Conversion $165 and Lead Conversion Complete $215; on yearly billing the same four read $50, $95, $150 and $195 a month (the page states 'Save up to 10% with a yearly plan'). Every plan includes 5 local numbers, 250 local minutes and 25 text messages a month (texting only after the trial); the Complete plans add 1,000 form submissions. Usage past the allowance: extra local numbers $3 each, local minutes $0.06, toll-free numbers $5, toll-free minutes $0.08, texts $0.03, form submissions $0.02. API access is in every plan, free to 1,500 calls a month, then $80 a month (1,501-12,000) or $200 (12,001-300,000). Voice Assist (the AI answering agent) starts at $95 a month on top of Lead Tracking, plus $1 a call after 50 calls over 15 seconds. Users are unlimited on every plan. 14-day free trial, no card. When we signed up on 18 November 2026, the first phone verification did not accept a Dutch mobile number and sent no code; on a later attempt the account opened. Re-verified 19 December 2026 on callrail.com/pricing in a browser, both toggles: $55, $105, $165 and $215 month to month, $50, $95, $150 and $195 a month billed yearly, 'Save up to 10% with a yearly plan', the included 5 numbers, 250 minutes and 25 texts, the 1,000 form submissions on the Complete plans, the API tiers and the Voice Assist terms are unchanged. Two rows differ from the 13 October read: an extra toll-free minute is now $0.09 (was $0.08, as our 18 November sign-up already showed), and the comparison now lists analysis minutes, 10,000 included on Lead Conversion and Lead Conversion Complete and $0.05 each after that.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1484,7 +1484,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-19"
     },
     {
      "flag": "addons_extra",
@@ -1492,11 +1492,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-13"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-13",
+   "price_verified_at": "2026-12-19",
    "first_observed_at": null
   },
   {
@@ -3870,12 +3870,12 @@
    "review_url": "https://aibuildermarketplace.com/b2b/inboxally-review/",
    "from_price_usd_mo": 149.0,
    "entry_price": "$149",
-   "entry_price_terms": "per month (100 seed emails/day, 1 sender profile)",
+   "entry_price_terms": "Starter… · per month, billed monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-08-31 against the vendor's own pricing page, read from a European exit, and unchanged on 2026-09-29 and 2026-10-14) Every amount unchanged and confirmed on the plan comparison table, which states 'Pricing in USD, billed monthly': Starter $149/mo (100 seed emails/day, 1 sender profile), Plus $645/mo (500/day, 5 profiles), Premium $1,190/mo (1,000/day, 10 profiles), Enterprise custom (custom volume, unlimited profiles, dedicated deliverability experts). 10-day free trial, no card. No annual billing option is offered. Premium's sessions, more precisely than the previous dossier: a 1-hour setup/strategy session plus weekly 30-minute progress reviews. VENDOR SELF-CONTRADICTION, confirm before relying: the tier cards give Starter 'Email support' and reserve live chat for Plus and above, while the comparison table lower on the same page ticks 'Live chat support' and 'Dedicated CSM' for all four tiers including Starter. Phone & Zoom support, the setup session and the weekly reviews are consistently Premium-and-above in both places. Every plan includes IA Score, IA Reputation, Adaptive Autowarmup, the in-app IA Assistant, the full REST API, native CRM integrations and inbox placement testing. Re-read 2026-09-29: the page's own FAQ now goes further than either, saying email, live chat, phone and Zoom support are 'all standard' and a dedicated CSM is assigned on every plan, while the cards and the table still keep Phone & Zoom for Premium and above. The same FAQ says full reputation repair typically takes 4 to 8 weeks, so the 10-day trial is for judging fit rather than completing a warm-up.",
+   "price_note": "(price re-verified 2026-08-31 against the vendor's own pricing page, read from a European exit, and unchanged on 2026-09-29 and 2026-10-14) Every amount unchanged and confirmed on the plan comparison table, which states 'Pricing in USD, billed monthly': Starter $149/mo (100 seed emails/day, 1 sender profile), Plus $645/mo (500/day, 5 profiles), Premium $1,190/mo (1,000/day, 10 profiles), Enterprise custom (custom volume, unlimited profiles, dedicated deliverability experts). 10-day free trial, no card. No annual billing option is offered. Premium's sessions, more precisely than the previous dossier: a 1-hour setup/strategy session plus weekly 30-minute progress reviews. VENDOR SELF-CONTRADICTION, confirm before relying: the tier cards give Starter 'Email support' and reserve live chat for Plus and above, while the comparison table lower on the same page ticks 'Live chat support' and 'Dedicated CSM' for all four tiers including Starter. Phone & Zoom support, the setup session and the weekly reviews are consistently Premium-and-above in both places. Every plan includes IA Score, IA Reputation, Adaptive Autowarmup, the in-app IA Assistant, the full REST API, native CRM integrations and inbox placement testing. Re-read 2026-09-29: the page's own FAQ now goes further than either, saying email, live chat, phone and Zoom support are 'all standard' and a dedicated CSM is assigned on every plan, while the cards and the table still keep Phone & Zoom for Premium and above. The same FAQ says full reputation repair typically takes 4 to 8 weeks, so the 10-day trial is for judging fit rather than completing a warm-up. Re-read 19 December 2026: all four amounts, 'Pricing in USD, billed monthly', the 10-day trial without a card and the 4-8 week repair estimate are unchanged. The support contradiction has narrowed. The FAQ now says every plan gets a dedicated Customer Success Manager plus email and live chat support, with phone and Zoom support, a 1-hour setup session and a weekly 30-minute strategy review on Premium and Enterprise, and the comparison table agrees. Two spots on the same page still disagree: the Starter card lists only 'Email support', and a feature block higher up still says email, live chat, phone and Zoom support 'are all standard'.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-14",
+   "price_verified_at": "2026-12-19",
    "first_observed_at": "2026-08-31"
   },
   {
@@ -3921,7 +3921,7 @@
    "name": "Insider Club",
    "category": "E-commerce",
    "domain": "insider-club.app",
-   "review_url": "https://aibuildermarketplace.com/b2b/insider-club-review/",
+   "review_url": null,
    "from_price_usd_mo": 19.99,
    "entry_price": "$19.99",
    "entry_price_terms": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
@@ -5375,14 +5375,14 @@
    "domain": "namerobot.com",
    "review_url": "https://aibuildermarketplace.com/b2b/namerobot-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$19",
-   "entry_price_terms": "NameScore, 1 NameReport · one-time, excluding VAT, shown as an offer against a regular $39",
+   "entry_price": "$50",
+   "entry_price_terms": "NameScore, 1 NameReport · one-time, prices incl",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-07 on namerobot.com in a browser render, USD) NameRobot sells several naming tools. NameScore checks a name and returns a NameReport; it is a one-time payment, not a subscription, priced per number of reports, excluding VAT and marked as an offer for commercial use only, each shown against a higher regular price: 1 report $19.00 (regular $39.00), 5 reports $49.00 ($99.00), 10 reports $75.00 ($149.00) and 100 reports $249.00 ($499.00). Namefruits, the AI name generator, is a one-time payment of $99 per naming project, with a free start where you collect words, rate examples and set preferences before paying for full access. The Naming Toolbox, with 100+ name generators and availability checks, is free to try; its premium membership is a subscription whose price is not printed on namerobot.com. Trademarkly, a trademark lookup, is described as free. The payment FAQ lists PayPal, credit card, invoice and SEPA on request, and says EU customers without a VAT ID pay VAT. Re-read on 24 October 2026 with a plain fetch of namerobot.com/NameScore and the Namefruits page: the four NameScore offers and regular prices and the $99 Namefruits project price unchanged. The NameScore page now says flat rates are coming and asks interested buyers to get in touch; no flat-rate price is printed.",
+   "price_note": "(read 2026-12-19 with a plain fetch: namerobot.com/NameScore now redirects to namescore.io; the Namefruits page on namerobot.com) NameRobot sells several naming tools. NameScore checks a name and returns a NameReport, a multi-page PDF; it is a one-time payment, not a subscription, priced per number of reports, offered for commercial use only, and the prices now include VAT: 1 NameReport $50.00, 10 NameReports $400.00, 50 NameReports $1,500.00 and 100 NameReports $2,500.00. The page also offers your first NameReport at a 'Super Starter Price' of $10 ('Normally $50'), with no end date. Until 24 October 2026 NameScore sold 1 report for $19 (shown against a regular $39), 5 for $49, 10 for $75 and 100 for $249, excluding VAT; those offers are gone. Namefruits, the AI name generator, is a one-time payment of $99 per naming project, with a free start where you collect words, rate examples and set preferences before paying for full access (unchanged on 19 December 2026). The Naming Toolbox, with 100+ name generators and availability checks, is free to try; its premium membership is a subscription whose price is not printed on namerobot.com. Trademarkly, a trademark lookup, is described as free. The payment FAQ (read 24 October 2026) lists PayPal, credit card, invoice and SEPA on request, and says EU customers without a VAT ID pay VAT.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-24",
-   "first_observed_at": "2026-10-07"
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "Nexis CRO",
@@ -5585,20 +5585,20 @@
    "entry_price": "$29",
    "entry_price_terms": "Lite · billed monthly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-24 on the pricing section of omneky.com, USD, monthly and yearly prices) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 12 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View. Standard is $99 a month or $79 a month billed yearly, with 1,000 credits, 3 brands and 3 seats, and adds commercials and professional video, UGC avatars (talking or with your product), clone video and clone image, and long-form avatar video. Pro is $249 a month or $199 a month billed yearly, with 4,000 credits, 5 brands and 5 seats: everything in Standard with four times its monthly credits. Enterprise is priced by sales and adds custom limits, committed pricing, a dedicated success manager, training, creative services, media buying and AI trained on your first-party data. Lite, Standard and Pro start with a 7-day free trial, and the paid plan starts when it ends. The page says yearly billing saves up to 20%; worked out, Lite's yearly rate is about 17% below its monthly price and Standard's and Pro's about 20%. Credit costs: 1K image ad 5, 4K image ad 10, avatar video with a product 20, short commercial up to 15 seconds 30, clone video 5 a second, connecting an ad account free. Top-ups never expire and are spent only after the monthly credits run out; the page gives no top-up price.",
+   "price_note": "(read 2026-12-19 with a plain fetch of the pricing section of omneky.com, USD, monthly and yearly prices; first read 2026-10-24) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 14 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View. Standard is $99 a month or $79 a month billed yearly, with 1,000 credits, 3 brands and 3 seats, and adds commercials and professional video, UGC avatars (talking or with your product), clone video and clone image, and long-form avatar video. Pro is $249 a month or $199 a month billed yearly, with 2,500 credits, 5 brands and 5 seats: everything in Standard with 2.5 times its monthly credits (4,000 credits when we read it on 24 October 2026). Enterprise is priced by sales and adds custom limits, committed pricing, a dedicated success manager, training, creative services, media buying and AI trained on your first-party data. Lite, Standard and Pro start with a 7-day free trial, and the paid plan starts when it ends. The page says yearly billing saves up to 20%; worked out, Lite's yearly rate is about 17% below its monthly price and Standard's and Pro's about 20%. Credit costs: HD image ad 7, 4K image ad 14, avatar video with a product 13 a second, short commercial up to 15 seconds 12 a second, clone video 14 a second, connecting an ad account free. Omneky's own example is that Standard's 1,000 credits make about 142 HD image ads, 5 avatar videos with a product up to 15 seconds or 5 short commercials up to 15 seconds. On 24 October 2026 the list was 5 for a 1K image ad, 10 for a 4K image ad, 20 per avatar video with a product, 30 per short commercial and 5 a second for clone video. Top-ups never expire and are spent only after the monthly credits run out; the page gives no top-up price.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(read 2026-10-24 on the pricing section of omneky.com, USD, monthly and yearly prices) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 12 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View.",
-     "evidence_excerpt": "(read 2026-10-24 on the pricing section of omneky.com, USD, monthly and yearly prices) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; i…",
+     "evidence": "(read 2026-12-19 with a plain fetch of the pricing section of omneky.com, USD, monthly and yearly prices; first read 2026-10-24) Lite is $29 a month billed monthly or $24 a month billed yearly, with 200 credits a month, 1 brand and 1 seat; it includes image ads in 14 ratios, short cinematic videos, the Agent and Automations, and Insights with Drilldown View.",
+     "evidence_excerpt": "(read 2026-12-19 with a plain fetch of the pricing section of omneky.com, USD, monthly and yearly prices; first read 2026-10-24) Lite is $29 a month billed monthly or $24 a month billed yearly, with …",
      "source_url": "https://www.omneky.com/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-24"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-24",
-   "first_observed_at": "2026-10-24"
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "Omniseo",
@@ -6645,7 +6645,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Starter · per month, or $94.68 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in our own test the same day; vendor site read 2026-09-19; listed amounts unchanged since 2 September) Four tiers on the listing: Free up to $300 of extra revenue generated by the app, Starter $9.99 a month, Growth $29.99 and Unlimited $49.99, with a 7 day free trial on the paid ones. The paid ladder is priced by how much extra revenue the app is allowed to generate for you: on the listing the feature list, with unlimited bundles and quantity breaks, chat support seven days a week, bundles on page builders and cart drawer integrations, is identical on all four. Inside the app it is not. In our own test on 17 November 2026 the plans were named Build, Scale and Dominate instead of Starter, Growth and Unlimited, Free was described as a “Lifetime limit of $300 in bundle revenue”, and its complete feature list left out free shipping, swatches, subscriptions, market targeting, translation, predefined variants, Mix and Match, Buy X Get Y, upsells, checkbox upsells, the progressive free gift, deal reveal and the countdown timer, all of which the three paid plans include. Free covers up to $300 of extra revenue generated by the app, counted over the life of the store according to the app. Starter is $9.99 a month, or $94.68 a year (saves 21%), and covers up to $1,000. Growth is $29.99 a month or $269.88 a year (save 25%) and covers up to $5,000. Unlimited is $49.99 a month or $449.88 a year (save 25%) and removes the ceiling. Charges are billed in USD every 30 days. Two things on the vendor's own site contradict the listing and were unresolved on 19 September 2026: its FAQ says the trial is 14 days with full access and no card, against the listing's 7 days (Shopify's own approval screen showed 7 days in our test on 17 November 2026); and it answers 'Are there any hidden charges?' by saying Pumper charges a maximum of $39.99 a month, against the listing's $49.99 top tier. Where the two differ, the listing is the page Shopify bills from. Neither page defines how the attributed extra revenue that decides your tier is measured. The vendor trades as Profit Pumper (Henq eCommerce LLC, Delaware).",
+   "price_note": "(Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurring charge. How Pumper handles its revenue ceilings is not described on the listing, and our test did not reach the Shopify approval.) (read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in our own test the same day; vendor site read 2026-09-19; listed amounts unchanged since 2 September) Four tiers on the listing: Free up to $300 of extra revenue generated by the app, Starter $9.99 a month, Growth $29.99 and Unlimited $49.99, with a 7 day free trial on the paid ones. The paid ladder is priced by how much extra revenue the app is allowed to generate for you: on the listing the feature list, with unlimited bundles and quantity breaks, chat support seven days a week, bundles on page builders and cart drawer integrations, is identical on all four. Inside the app it is not. In our own test on 17 November 2026 the plans were named Build, Scale and Dominate instead of Starter, Growth and Unlimited, Free was described as a “Lifetime limit of $300 in bundle revenue”, and its complete feature list left out free shipping, swatches, subscriptions, market targeting, translation, predefined variants, Mix and Match, Buy X Get Y, upsells, checkbox upsells, the progressive free gift, deal reveal and the countdown timer, all of which the three paid plans include. Free covers up to $300 of extra revenue generated by the app, counted over the life of the store according to the app. Starter is $9.99 a month, or $94.68 a year (saves 21%), and covers up to $1,000. Growth is $29.99 a month or $269.88 a year (save 25%) and covers up to $5,000. Unlimited is $49.99 a month or $449.88 a year (save 25%) and removes the ceiling. Charges are billed in USD every 30 days. Two things on the vendor's own site contradict the listing and were unresolved on 19 September 2026: its FAQ says the trial is 14 days with full access and no card, against the listing's 7 days (Shopify's own approval screen showed 7 days in our test on 17 November 2026); and it answers 'Are there any hidden charges?' by saying Pumper charges a maximum of $39.99 a month, against the listing's $49.99 top tier. Where the two differ, the listing is the page Shopify bills from. Neither page defines how the attributed extra revenue that decides your tier is measured. The vendor trades as Profit Pumper (Henq eCommerce LLC, Delaware).",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6666,7 +6666,7 @@
    ],
    "researched": "2026-07",
    "price_verified_at": "2026-11-17",
-   "first_observed_at": "2026-11-17"
+   "first_observed_at": null
   },
   {
    "name": "PushOwl",
@@ -8256,23 +8256,23 @@
    "category": "E-commerce",
    "domain": "neezon.com",
    "review_url": "https://aibuildermarketplace.com/b2b/smarty-discounts-review/",
-   "from_price_usd_mo": null,
+   "from_price_usd_mo": 9.99,
    "entry_price": "$9.99",
-   "entry_price_terms": "a month or $99.99 a year (17% off vs monthly)",
+   "entry_price_terms": "Pro Basic… · per month, billed every 30 days",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-04 on apps.shopify.com/smarty-discount) Three tiers, all billed in USD and recurring every 30 days. Forever Free costs nothing, Lite is $9.99 a month or $99.99 a year, and Pro is $25.99 a month or $259.99 a year; the annual price on both paid tiers saves 17%, and both carry a 7-day free trial. What you are buying is capability, not volume: there is no order cap, no revenue meter and no surcharge tied to your Shopify plan anywhere in the block. Free covers product and order discounts with basic targeting and what the listing itself calls low support. Lite adds shipping and mix-and-match discounts, enhanced targeting and priority support. Pro includes every discount type, every targeting rule, active time periods and free shipping on a single rule. One detail in the plan table is worth reading twice, because it is unusual and it is in your favour: each tier gives unlimited discounts at its own level plus up to two at the level above. On Free you can build two Lite-grade discounts, on Lite two Pro-grade ones. That is a working trial of the next tier rather than a locked door, and it means you can prove the rule you actually need before you pay for it. Re-verified 11 October 2026 on apps.shopify.com/smarty-discount: the three tiers, both prices, the 17% saving and the 7-day trials are unchanged. The vendor's plans page (neezon.com/docs/smarty-discounts/plans, read the same day) adds the gates the listing leaves out: shipping and mix-and-match need Lite, while Buy X Get Y, Combine and discount code rejection need Pro; bulk code generations are capped at one on Free and five on Lite; multi-currency is not on Free, 'compare in multi-currency' on Lite and full on Pro. The same page says the in-app Billing page can show promo, coupon or legacy pricing and is the source of truth for the price your shop sees.",
+   "price_note": "(read 2026-09-04 on apps.shopify.com/smarty-discount; the plan structure changed by 17 November 2026 and was re-read on 19 December 2026) Two plans, billed in USD every 30 days: Free and Pro. Free gives 2 discount rules. Pro is priced from your Shopify plan, per the vendor's plans page (neezon.com/docs/smarty-discounts/plans, read 19 December 2026): Pro Basic $9.99 a month or $99.99 a year for Shopify Basic, Starter, development and paused stores; Pro Grow $15.99 or $159.99 for Shopify Grow and Retail; Pro Advanced $19.99 or $199.99 for Shopify Advanced; Pro Plus $25.99 or $259.99 for Shopify Plus. The App Store listing, read the same day, shows the same prices with 'save 17%' on the yearly price; twelve monthly payments come to $119.88, $191.88, $239.88 and $311.88, so the yearly price is 16.6% lower, which the docs describe as saving 'about two months'. Every Pro price carries a 7-day free trial and the same feature set: unlimited discount code rules and 25 automatic rules (Shopify's limit), all discount types and all targeting, active time periods, free shipping on a single rule, unlimited bulk codes, full multi-currency and priority support. There is no order cap and no revenue meter; the only thing that moves the price is your Shopify plan. Historical: until at least 11 October 2026 the listing sold Lite at $9.99 a month ($99.99 a year) and Pro at $25.99 ($259.99 a year). The docs now say Lite and the previous single Pro price are no longer sold; an existing charge stays until you update it, and a previous Lite charge keeps unlimited live Free-feature discounts, 2 Pro-feature slots and 5 bulk jobs. The in-app Billing page is the source of truth for the price your shop sees, including coupons and overrides.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "The listing is unusually candid about what that means at the bottom of the ladder: the free plan's own feature list says low support.",
+     "evidence": "Free gives 2 discount rules.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/smarty-discount",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-11"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-11",
+   "price_verified_at": "2026-12-19",
    "first_observed_at": "2026-09-04"
   },
   {
