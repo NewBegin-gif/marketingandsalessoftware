@@ -531,8 +531,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## EditEngine
 - Review: https://marketingandsalessoftware.com/editengine-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Raise price by 5%". What we saw: The preview card shows the old and new price for 3 of 19 products and 10 examples, and the examples agree with a plain 5 percent increase (for example…
-- Verdict: EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks. Undo covers supported in-app edits only.
-- Price: (read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks. What changes is how many products and collections one task may touch.
+- Verdict: EditEngine: $19.99 a month or $199.99 a year, 10,000 products and 100 collections per task. Undo covers supported in-app edits only: deletes are permanent.
+- Price: (re-read 2026-12-19 with a plain fetch of the Shopify App Store listing: all four plans, the per-task limits, the 17% annual saving and the $6.99 to $59.99 Backup range unchanged; read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and…
 
 ## Elite Site Optimizer
 - Review: https://marketingandsalessoftware.com/elite-site-optimizer-review.html
