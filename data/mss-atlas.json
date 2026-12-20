@@ -2664,7 +2664,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Basic · per month, per store per 30 days on the Shopify App Store listing, billed in USD",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks. What changes is how many products and collections one task may touch. Free: 100 products and 5 collections per task, with undo and unlimited Import Advanced. Basic: $9.99 a month or $99.99 a year, 500 products and 10 collections per task, plus metafields export. Standard: $19.99 a month or $199.99 a year, 10,000 products and 100 collections per task, and scheduled bulk edits. Pro: $49.99 a month or $499.99 a year, unlimited products and collections per task. The annual prices save 17%. Partner development stores get unlimited use for free. An optional Backup add-on is listed as $6.99 to $59.99 a month; the listing does not break that range down.",
+   "price_note": "(re-read 2026-12-19 with a plain fetch of the Shopify App Store listing: all four plans, the per-task limits, the 17% annual saving and the $6.99 to $59.99 Backup range unchanged; read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks. What changes is how many products and collections one task may touch. Free: 100 products and 5 collections per task, with undo and unlimited Import Advanced. Basic: $9.99 a month or $99.99 a year, 500 products and 10 collections per task, plus metafields export. Standard: $19.99 a month or $199.99 a year, 10,000 products and 100 collections per task, and scheduled bulk edits. Pro: $49.99 a month or $499.99 a year, unlimited products and collections per task. The annual prices save 17%. Partner development stores get unlimited use for free. An optional Backup add-on is listed as $6.99 to $59.99 a month; the listing does not break that range down.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -2672,20 +2672,20 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/profitonium-bulk-product-edit",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-19"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks.",
-     "evidence_excerpt": "(read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan all…",
+     "evidence": "(re-read 2026-12-19 with a plain fetch of the Shopify App Store listing: all four plans, the per-task limits, the 17% annual saving and the $6.99 to $59.99 Backup range unchanged; read 2026-10-26 on the EditEngine listing in the Shopify App Store; the listing says all charges are billed in USD, every 30 days) EditEngine has a free plan and three paid plans, and every plan allows unlimited bulk edit, import and export tasks.",
+     "evidence_excerpt": "(re-read 2026-12-19 with a plain fetch of the Shopify App Store listing: all four plans, the per-task limits, the 17% annual saving and the $6.99 to $59.99 Backup range unchanged; read 2026-10-26 on …",
      "source_url": "https://apps.shopify.com/profitonium-bulk-product-edit",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-19"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-26",
-   "first_observed_at": "2026-10-26"
+   "price_verified_at": "2026-12-19",
+   "first_observed_at": "2026-12-19"
   },
   {
    "name": "Elite Site Optimizer",
@@ -3921,7 +3921,7 @@
    "name": "Insider Club",
    "category": "E-commerce",
    "domain": "insider-club.app",
-   "review_url": null,
+   "review_url": "https://aibuildermarketplace.com/b2b/insider-club-review/",
    "from_price_usd_mo": 19.99,
    "entry_price": "$19.99",
    "entry_price_terms": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
@@ -5011,7 +5011,7 @@
    "entry_price": "$12",
    "entry_price_terms": "Comfort… · Comfort $12/mo and Power $25/mo for 500 subscribers, monthly…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-22 in the MailerLite app, USD unless stated) Free: up to 250 subscribers and 2,500 emails, 0 a month. For 500 subscribers, billed monthly: Comfort $12 (5,000 emails a month, 50 automations, 10 forms, 3 user seats) and Power $25 (unlimited emails). Billed yearly in EUR: Comfort EUR 9.90 a month (EUR 118.80 a year) and Power EUR 17.10 a month (EUR 205.20 a year). Enterprise is custom. The Comfort monthly checkout, which charged in EUR, showed EUR 11 plus 21% VAT, EUR 13.31 due now, with the next charge on 22 December 2026. Prices rise with the subscriber count. Black Friday: 26% off annual plans with the code LITEFRIDAY26 (Comfort $144 a year to $107, Power $300 to $222), ended 18 December 2026.",
+   "price_note": "(read 2026-11-22 in the MailerLite app, USD unless stated) Free: up to 250 subscribers and 2,500 emails, 0 a month. For 500 subscribers, billed monthly: Comfort $12 (5,000 emails a month, 50 automations, 10 forms, 3 user seats) and Power $25 (unlimited emails). Billed yearly in EUR: Comfort EUR 9.90 a month (EUR 118.80 a year) and Power EUR 17.10 a month (EUR 205.20 a year). Enterprise is custom. The Comfort monthly checkout, which charged in EUR, showed EUR 11 plus 21% VAT, EUR 13.31 due now, with the next charge on 22 December 2026. Prices rise with the subscriber count. History: a Black Friday code, LITEFRIDAY26, took 26% off annual plans (Comfort $144 a year to $107, Power $300 to $222) until 18 December 2026; it has ended.",
    "flags": [
     {
      "flag": "free_tier",
