@@ -798,6 +798,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/easy-bundles-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/easy-bundles.svg\" width=\"340\" height=\"115\" alt=\"Easy Bundles hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 6; 1 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "easy-popups-on-exit-intent",
+  "name": "Easy Popups on Exit Intent",
+  "review_url": "https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/easy-popups-on-exit-intent.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#easy-popups-on-exit-intent",
+  "tested_on": "2026-12-15",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 confirmed",
+   "Data export: route checked, file not opened"
+  ],
+  "alt": "Easy Popups on Exit Intent hands-on test by Marketing & Sales Software, 15 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/easy-popups-on-exit-intent.svg\" width=\"340\" height=\"115\" alt=\"Easy Popups on Exit Intent hands-on test by Marketing &amp; Sales Software, 15 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+ },
+ {
   "slug": "ecomposer",
   "name": "EComposer",
   "review_url": "https://marketingandsalessoftware.com/ecomposer-review.html",
@@ -1661,6 +1677,20 @@
   ],
   "alt": "Landingi hands-on test by Marketing & Sales Software, 18 Nov 2026: Vendor claims checked 12; 5 confirmed · 1 contradicted · 3 not comparable · 3 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/landingi-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/landingi.svg\" width=\"340\" height=\"115\" alt=\"Landingi hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 12; 5 confirmed · 1 contradicted · 3 not comparable · 3 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "langify",
+  "name": "langify",
+  "review_url": "https://marketingandsalessoftware.com/langify-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/langify.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#langify",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "langify hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/langify-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/langify.svg\" width=\"340\" height=\"81\" alt=\"langify hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "langshop",
