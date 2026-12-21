@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 364,
-  "flags": 548,
+  "flags": 547,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2011,15 +2011,15 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(2026-10-19, re-read on their own pricing page) No prices are shown, and the packages and the credit model are as we read them on 17 September 2026. Sales prospecting comes in two named packages, Standard and Pro, both stated to include 5 seats, with everything routed to 'Talk to sales', 'Book a demo' or 'Get a personalised quote'. The model is credit-based — their own wording is that 1 credit equals 1 revealed contact, and that credits are used to reveal, enrich or export a contact — with an allocation included per seat, but no allowance is published. Their FAQ adds that a redeemed contact stays usable for the length of the contract and only costs a second credit if that person changes jobs, and that additional credits can be purchased at any point; the same credits work across the prospecting platform, Enrich and the API. MCP & API access, marked New, is ticked for both Standard and Pro in the comparison table. CRM Enrichment is sold standalone or as an add-on to either package. Data-as-a-Service no longer has its own section: the FAQ now says only that CRM Enrichment and Data-as-a-Service are priced on subscription structure, usage and delivery requirements. The older wording, priced by volume, delivery method and the fields required with an API route that needs a prospecting seat, is from our 17 September 2026 reading and is no longer on the page.",
+   "price_note": "(2026-10-19, re-read on their own pricing page) No prices are shown, and the packages and the credit model are as we read them on 17 September 2026. Sales prospecting comes in two named packages, Standard and Pro, both stated to include 5 seats, with everything routed to 'Talk to sales', 'Book a demo' or 'Get a personalised quote'. The model is credit-based — their own wording is that 1 credit equals 1 revealed contact, and that credits are used to reveal, enrich or export a contact — with an allocation included per seat, but no allowance is published. Their FAQ adds that a redeemed contact stays usable for the length of the contract and only costs a second credit if that person changes jobs, and that additional credits can be purchased at any point; the same credits work across the prospecting platform, Enrich and the API. MCP & API access, marked New, is ticked for both Standard and Pro in the comparison table. CRM Enrichment is sold standalone or as an add-on to either package. Data-as-a-Service no longer has its own section: the FAQ now says only that CRM Enrichment and Data-as-a-Service are priced on subscription structure, usage and delivery requirements. The older wording, priced by volume, delivery method and the fields required with an API route that needs a prospecting seat, is from our 17 September 2026 reading and is no longer on the page. Re-verified 20 December 2026 on cognism.com/pricing (our server was shown the German-language page): still no prices, the same two packages, Standard and Pro, each with 5 seats and routed to a demo or quote, the same credit rule (1 credit = 1 unlocked contact, nothing charged for browsing or for contacts already unlocked, credits pooled across the account) and CRM Enrichment as an add-on to either package.",
    "flags": [
     {
      "flag": "quote_only",
-     "evidence": "No published price: Standard and Pro both route to Talk to sales / a personalised quote, with no credit allowance or amount stated (read 17 Sep and 19 Oct 2026)",
+     "evidence": "No published price: Standard and Pro both route to Talk to sales / a personalised quote, with no credit allowance or amount stated (read 17 Sep, 19 Oct and 20 Dec 2026)",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-20"
     },
     {
      "flag": "per_seat",
@@ -2027,7 +2027,7 @@
      "evidence_excerpt": "The model is credit-based — their own wording is that 1 credit equals 1 revealed contact, and that credits are used to reveal, enrich or export a contact — with an allocation included per seat, but n…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-20"
     },
     {
      "flag": "usage_metered",
@@ -2035,7 +2035,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-20"
     },
     {
      "flag": "addons_extra",
@@ -2043,11 +2043,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-19"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-19",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-19"
   },
   {
@@ -2266,10 +2266,10 @@
    "entry_price": "$25",
    "entry_price_terms": "Starter (Logo Pack) · per month, the purchasing FAQ's 'typically' figure, not a checkout quote: Starter…",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-26 in a browser on design.com/faqs/purchasing; design.com/pricing returns a 404 and there is no public price table) Design.com sells logo packages as a monthly or annual subscription, and every package includes one logo. The purchasing FAQ gives typical prices only: Starter (Logo Pack) typically US$25 a month, Value (Logo Pack + Website) typically US$34 a month, and Premium (Logo Pack + Website + More, adding the Link in Bio creator and digital business card maker) also printed as typically US$34 a month, the same figure as Value. The FAQ says annual plans give better rates without stating them, and that support can provide a discount code. The real price appears only at checkout, after you enter an email address to download a logo, so we could not read it. A free account gives access to free tools, but designs made with the AI tools cannot be downloaded without paying. Printing, domain names and professional design support cost extra. Payment is by card or PayPal in nine currencies (USD, AUD, GBP, EUR, INR, PHP, BRL, MXN, ZAR); other currencies are charged in US dollars.",
+   "price_note": "(read 2026-10-26 in a browser on design.com/faqs/purchasing; design.com/pricing returns a 404 and there is no public price table) Design.com sells logo packages as a monthly or annual subscription, and every package includes one logo. The purchasing FAQ gives typical prices only: Starter (Logo Pack) typically US$25 a month, Value (Logo Pack + Website) typically US$34 a month, and Premium (Logo Pack + Website + More, adding the Link in Bio creator and digital business card maker) also printed as typically US$34 a month, the same figure as Value. The FAQ says annual plans give better rates without stating them, and that support can provide a discount code. The real price appears only at checkout, after you enter an email address to download a logo, so we could not read it. A free account gives access to free tools, but designs made with the AI tools cannot be downloaded without paying. Printing, domain names and professional design support cost extra. Payment is by card or PayPal in nine currencies (USD, AUD, GBP, EUR, INR, PHP, BRL, MXN, ZAR); other currencies are charged in US dollars. Re-verified 20 December 2026 on design.com/faqs/purchasing and design.com/faqs/account-billing: the typical prices (Starter US$25, Value US$34, Premium US$34 a month), the note on better annual rates and discount codes, card or PayPal payment and the list of payment currencies are unchanged; design.com/pricing still returns a 404.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-26",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-26"
   },
   {
@@ -3437,10 +3437,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-10-25 on the Shopify App Store listing apps.shopify.com/customer-accounts and on froonze.com/pricing, where we stepped through every plan in the price simulator) Froonze is one app with separate plugins, and each plugin is priced on its own, billed in USD through Shopify every 30 days. Loyalty: Free for shops with fewer than 100 orders a month, Advanced $10 a month up to 500 monthly orders (VIP tiers, referrals, points expiration, Shopify POS, integrations), Premium $30 up to 1,000 orders, Unlimited $60 with no order cap, mobile wallet cards for POS, the checkout extension for Shopify Plus stores and the API. Wishlist: Free, then $10, $20 and $40 by order volume. Reviews: $5, $10, $15 or $50. Accounts: $5, $10, $20 or $30. Forms: $6, $12 or $30 by features. A store running Loyalty and Wishlist on Advanced pays $20 a month. The 14-day free trial covers the whole app once, on first install, not each plugin. The pricing FAQ says plan changes and cancellations are prorated.",
+   "price_note": "(read 2026-10-25 on the Shopify App Store listing apps.shopify.com/customer-accounts and on froonze.com/pricing, where we stepped through every plan in the price simulator) Froonze is one app with separate plugins, and each plugin is priced on its own, billed in USD through Shopify every 30 days. Loyalty: Free for shops with fewer than 100 orders a month, Advanced $10 a month up to 500 monthly orders (VIP tiers, referrals, points expiration, Shopify POS, integrations), Premium $30 up to 1,000 orders, Unlimited $60 with no order cap, mobile wallet cards for POS, the checkout extension for Shopify Plus stores and the API. Wishlist: Free, then $10, $20 and $40 by order volume. Reviews: $5, $10, $15 or $50. Accounts: $5, $10, $20 or $30. Forms: $6, $12 or $30 by features. A store running Loyalty and Wishlist on Advanced pays $20 a month. The 14-day free trial covers the whole app once, on first install, not each plugin. The pricing FAQ says plan changes and cancellations are prorated. Re-verified 20 December 2026 on the Shopify App Store listing (Loyalty Free, $10, $30, $60, billed in USD every 30 days) and on froonze.com/pricing (read through a text reader, because the site timed out from our server): the Wishlist, Reviews, Accounts and Forms prices, the 14-day trial for the whole app and the prorated changes and cancellations are unchanged. The page now also lists a Cancellations plugin, one flat plan at $4 a month that adds a cancel button for unfulfilled orders.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-25",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-25"
   },
   {
@@ -4712,19 +4712,19 @@
    "category": "Growth & Revenue",
    "domain": "lensmor.com",
    "review_url": "https://aibuildermarketplace.com/b2b/lensmor-review/",
-   "from_price_usd_mo": 499.0,
-   "entry_price": "$499",
-   "entry_price_terms": "Basic · flat price for a workspace of up to 5 seats with 35,000 credits a month",
+   "from_price_usd_mo": null,
+   "entry_price": "$4,990",
+   "entry_price_terms": "Basic · yearly billing only",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-26 on lensmor.com/pricing and Lensmor's billing policy in its help centre; dollar amounts, the pages do not name the currency) Lensmor sells credits. Every new account starts with 2,000 free credits, without a credit card. Basic is $499 a month or $4,990 a year, for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month, also on annual billing. Growth is $14,900 a year for 1,500,000 credits per annual term and up to 10 seats, with priority email and WhatsApp support. Enterprise is a custom annual agreement with API access and integrations. Active paid subscribers can buy add-on credits: 10,000 for $249, 25,000 for $549 or 60,000 for $1,199, valid for 12 months. What credits buy: unlocking an event's exhibitors and public-signal attendees costs 2,000 credits, full access including visitors 5,000 (or 3,000 to add visitors later), a returned email 15, a returned phone number 150, and a search by exhibitor 50 when it finds matches. Unused subscription credits do not roll over, and subscription fees are non-refundable.",
+   "price_note": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscriptions only: the billing policy says 'Monthly billing is unavailable.' Basic is $4,990 a year (the page shows about $416 a month) for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month even though the plan is billed yearly. Growth is $14,900 a year for 1,500,000 credits per annual term and up to 10 seats, with priority email and WhatsApp support. Enterprise is a custom annual agreement with API access and integrations. The free trial needs a verified work email and no card, and it is a set of single feature previews: one partial event unlock (up to 20 exhibitors and 20 attendees from one event), one company reverse search, one attendee reverse search and one Agent conversation of up to five messages. Active paid subscribers can buy add-on credits: 10,000 for $249, 25,000 for $549 or 60,000 for $1,199, valid for 12 months. What credits buy: event access (exhibitors and public-signal attendees) costs 2,000 credits, full access including visitors 5,000 (or 3,000 to add visitors later), a returned email 15, a returned phone number 150, and a search by exhibitor 50 when it finds matches. Unused subscription credits do not roll over (one line on the Basic card says 'credits roll over monthly', but the plan FAQ and the billing policy both say they do not), and subscription fees are non-refundable. Change since our earlier read: on 26 October 2026 the pricing page also offered Basic on monthly billing and gave every new account 2,000 free credits; neither appears on Lensmor's pages on 20 December 2026.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(read 2026-10-26 on lensmor.com/pricing and Lensmor's billing policy in its help centre; dollar amounts, the pages do not name the currency) Lensmor sells credits.",
-     "evidence_excerpt": null,
+     "evidence": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscriptions only: the billing policy says 'Monthly billing is unavailable.' Basic is $4,990 a year (the page shows about $416 a month) for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month even though the plan is billed yearly.",
+     "evidence_excerpt": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscript…",
      "source_url": "https://www.lensmor.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-20"
     },
     {
      "flag": "addons_extra",
@@ -4732,20 +4732,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.lensmor.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
-    },
-    {
-     "flag": "annual_lock",
-     "evidence": "Basic is $499 a month or $4,990 a year, for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month, also on annual billing.",
-     "evidence_excerpt": null,
-     "source_url": "https://www.lensmor.com/pricing",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-20"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-26",
-   "first_observed_at": "2026-10-26"
+   "price_verified_at": "2026-12-20",
+   "first_observed_at": "2026-12-20"
   },
   {
    "name": "LettrLabs",
@@ -9660,10 +9652,10 @@
    "entry_price": "$29",
    "entry_price_terms": "Starter · per month, Shopify app billed every 30 days in USD",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-25 on the Shopify App Store listing apps.shopify.com/visibility-mesh and on the vendor's app page at visibilitymesh.com/pages/shopify-app) Three plans, billed in USD through Shopify every 30 days, each with a 7-day free trial that includes one full scan. Starter is $29 a month: every issue with step-by-step fixes, 12 rescans a month and a backlink audit of up to 30 links. Pro is $79: everything in Starter plus a deep catalog scan, a competitor benchmark, AI traffic tracking, a backlink audit of up to 150 links and 25 rescans a month. Growth is $179: everything in Pro plus approving and applying fixes from the app with undo, FAQ and blog content, a backlink audit of up to 500 links and a priority queue. The vendor also sells separate web audits outside the Shopify app; those are not part of these plans. Checked in the app on 21 November 2026 (install screen): the app asked to view customer device and activity data, to view staff data (for the store owner this covers name, email, phone and address), and to view and edit products, orders from the last 60 days and Online Store pages. On our password protected development store the app said a scan could not produce a result there, so we did not see a scan. The listing showed the same three plans and the 7-day trial.",
+   "price_note": "(read 2026-10-25 on the Shopify App Store listing apps.shopify.com/visibility-mesh and on the vendor's app page at visibilitymesh.com/pages/shopify-app) Three plans, billed in USD through Shopify every 30 days, each with a 7-day free trial that includes one full scan. Starter is $29 a month: every issue with step-by-step fixes, 12 rescans a month and a backlink audit of up to 30 links. Pro is $79: everything in Starter plus a deep catalog scan, a competitor benchmark, AI traffic tracking, a backlink audit of up to 150 links and 25 rescans a month. Growth is $179: everything in Pro plus approving and applying fixes from the app with undo, FAQ and blog content, a backlink audit of up to 500 links and a priority queue. The vendor also sells separate web audits outside the Shopify app; those are not part of these plans. Checked in the app on 21 November 2026 (install screen): the app asked to view customer device and activity data, to view staff data (for the store owner this covers name, email, phone and address), and to view and edit products, orders from the last 60 days and Online Store pages. On our password protected development store the app said a scan could not produce a result there, so we did not see a scan. The listing showed the same three plans and the 7-day trial. Re-verified 20 December 2026 on the Shopify App Store listing: Starter $29, Pro $79 and Growth $179 a month, the rescan and backlink limits per plan, the 7-day trial with one full scan and USD billing every 30 days are unchanged.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-25",
+   "price_verified_at": "2026-12-20",
    "first_observed_at": "2026-10-25"
   },
   {
