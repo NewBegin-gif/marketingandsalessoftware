@@ -238,6 +238,7 @@ KudosCRM,free_tier,Free is $0.,2026-07,2026-11-20,https://kudoscrm.com/pricing/
 Landingi,usage_metered,"AI credits come with the plan (2,500, 10,000, 20,000 and 60,000 a month) and top-ups are pay-as-you-go at $15 for 5,000, $25 for 10,000 and $40 for 20,000.",2026-07,2026-11-28,
 Landingi,renewal_jump,A promotional rate roughly half the Build price appears periodically — it is a limited-time offer rather than the standard rate.,2026-07,2026-11-28,
 Landingi,annual_lock,Annual billing includes two months free against monthly.,2026-07,2026-11-28,
+langify,free_tier,"Free is $0: unlimited manual translations, up to 5 languages, basic support, no machine translation.",2026-07,2026-12-21,https://apps.shopify.com/langify
 LangShop,usage_metered,meter: unit · translated products (and languages),2026-07,2026-11-17,https://apps.shopify.com/langshop
 LangShop,annual_lock,"Annual billing is described as two months free, which is the same 17% the listing quotes.",2026-07,2026-11-17,https://apps.shopify.com/langshop
 LangShop,free_tier,"Seven published tiers in all, billed in USD, starting with a Free tier on the listing and on the vendor's page.",2026-07,2026-11-17,https://apps.shopify.com/langshop
@@ -508,6 +509,7 @@ Tradelle,addons_extra,"We did not open a checkout, so optional add-ons offered t
 TrueReview,addons_extra,"Premium includes five locations; more are sold per location per month, $39 each for the first ten extra, then $35, $32 and $29 from the 31st, and add-on locations are billed monthly even when the plan is yearly.",2026-07,2026-12-21,https://www.truereview.co/pricing
 Unbounce,annual_lock,"(re-verified 2026-11-25 on their own pricing page, USD) Starter $29, Build $99, Experiment $149 and Optimize $249 are monthly, with Agency starting at $349 a month on annual billing.",2026-07,2026-11-25,
 Uniqode,addons_extra,"Our earlier figures for a $2,000-a-year custom domain add-on and $6-a-seat business cards are not on the page any more, so we no longer quote them.",2026-07,2026-11-18,
+Upload-Lift,free_tier,"Free is $0: unlimited file uploads, 50 uploads linked to orders, 10 MB per file, files stored for 30 days.",2026-07,2026-12-21,https://apps.shopify.com/upload-lift
 Upsell & Cross Sell - AW,free_tier,"The Free Upsell Plan is $0: cross-sells and upsells in 2 locations, 50 upsell recommendation clicks a month, and Cross Sell branding on the widget.",2026-07,2026-11-25,https://apps.shopify.com/cross-sell
 Upsell.com,usage_metered,"In our own test the same day on a Shopify development store, installing the app did not open a plan list or a free plan: it went straight to Shopify's approval screen for a usage based subscription called Upsell.com, with an app spending limit of $2,000.00 per 30 days, a 14 day free trial ending 1 December, the line “You will not be billed for this test charge” and an Add payment method row.",2026-07,2026-11-17,https://upsell.com/pricing
 Upsell.com,free_tier,"Free covers up to 50 monthly store orders or upsell revenue, whichever is higher.",2026-07,2026-11-17,https://upsell.com/pricing
