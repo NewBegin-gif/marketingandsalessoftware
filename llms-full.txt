@@ -1,6 +1,6 @@
 # Marketing & Sales Software — Full Review Catalog
 
-> All 346 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-21.
+> All 347 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-21.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -1931,6 +1931,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-11-02. Measured 2026-11-02: The sidebar counted the 14-day trial down ('Your QR Codes will expire in 13d : 23hr : 58m') and warned that the codes expire when the trial ends: something to plan for before you print anything.
 - Verdict: Uniqode: Essential $9 USD a month, billed yearly. The tier jumps are steep and a lot is gated: analytics are capped at 30 days on the entry plan.
 - Price: (re-verified 2026-11-18 on their own pricing page, plain HTML) The page now shows four plans. Essential $9 USD a month, billed yearly: 1 user, 30 days of scan analytics, 15 dynamic QR codes, 5 Linkpages.
+
+## Upload-Lift
+- Review: https://marketingandsalessoftware.com/upload-lift-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Upload-Lift, Free is $0: unlimited file uploads, 50 uploads linked to orders, 10 MB per file, files stored for 30 days.
+- Price: (read 2026-12-21 on apps.shopify.com/upload-lift and cloudlift.app, US dollars, billed every 30 days) Four plans. Free is $0: unlimited file uploads, 50 uploads linked to orders, 10 MB per file, files stored for 30 days.
 
 ## Upsell & Cross Sell - AW
 - Review: https://marketingandsalessoftware.com/upsell-cross-sell-aw-review.html

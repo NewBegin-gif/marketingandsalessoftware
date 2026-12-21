@@ -3434,6 +3434,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/uniqode-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/uniqode.svg\" width=\"340\" height=\"115\" alt=\"Uniqode hands-on test by Marketing &amp; Sales Software, 2 Nov 2026: Vendor claims checked 3; 2 confirmed · 1 not testable; Data export: file opened, re-import not tested\"></a>"
  },
  {
+  "slug": "upload-lift",
+  "name": "Upload-Lift",
+  "review_url": "https://marketingandsalessoftware.com/upload-lift-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/upload-lift.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#upload-lift",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Upload-Lift hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/upload-lift-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/upload-lift.svg\" width=\"340\" height=\"81\" alt=\"Upload-Lift hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "upsell-com",
   "name": "Upsell.com",
   "review_url": "https://marketingandsalessoftware.com/upsell-com-review.html",
