@@ -849,8 +849,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Keap
 - Review: https://marketingandsalessoftware.com/keap-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Keap: Starting at $320 a month billed monthly for the whole platform. Cost is the big one (56% of reviewers flag it), the interface feels dated.
-- Price: Starting at $320 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (re-read 21 and 24 November 2026 from the plan data behind the calculator on keap.com/pricing; on 24 September 2026 the same minimum was $299). That $320 is what the calculator quotes for its own minimum: 2 users and 1,500 contacts.
+- Verdict: Keap: Starting at $299 a month billed monthly for the whole platform. Cost is the big one (56% of reviewers flag it), the interface feels dated.
+- Price: Starting at $299 a month billed monthly for the whole platform, with no feature-based tiers and no free plan (read 22 December 2026 from the plan data behind the calculator on keap.com/pricing). That $299 is what the calculator quotes for its own minimum: 2 users and 1,500 contacts.
 
 ## Kedra AI Index
 - Review: https://marketingandsalessoftware.com/kedra-ai-index-review.html
