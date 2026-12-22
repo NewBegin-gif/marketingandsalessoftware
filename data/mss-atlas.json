@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 367 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 369 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 367,
-  "flags": 549,
+  "tools": 369,
+  "flags": 551,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1634,6 +1634,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-25",
    "first_observed_at": "2026-11-25"
+  },
+  {
+   "name": "Cartie: Cart Drawer & Upsell",
+   "category": "E-commerce",
+   "domain": "cartie.io",
+   "review_url": "https://aibuildermarketplace.com/b2b/cartie-cart-drawer-upsell-review/",
+   "from_price_usd_mo": 99.0,
+   "entry_price": "$99",
+   "entry_price_terms": "Starter · per month on the Shopify App Store listing, read 22 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-22 on apps.shopify.com/cartie and cartie.io/pricing, US dollars, billed through Shopify every 30 days) Four plans with the same full app, priced by monthly order volume. Free covers the first 100 orders. Starter is $99 a month for up to 500 orders. Growth is $199 a month for up to 5,000 orders. Scale is $399 a month for up to 20,000 orders. Paid plans have a 14 day free trial, and development stores get the full app free.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "The first paid plan is $99 a month, and the free tier ends after 100 orders.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/cartie",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-22"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-22",
+   "first_observed_at": "2026-12-22"
   },
   {
    "name": "Cartly",
@@ -3276,6 +3300,30 @@
    "first_observed_at": "2026-11-17"
   },
   {
+   "name": "Fecto",
+   "category": "Developer Tools",
+   "domain": "fecto.ai",
+   "review_url": "https://aibuildermarketplace.com/b2b/fecto-review/",
+   "from_price_usd_mo": 30.0,
+   "entry_price": "$30",
+   "entry_price_terms": "Result band +20% · per site per month at the first band, read 22 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-22 on fecto.ai/pricing, last updated 25 November 2026 by the vendor, US dollars a month per site) The scan and its reports are free. A plan is priced by the rise of an agreed count: $0 below +20%, $30 at +20%, $60 at +50% and $100 at +100%. One site never costs more than $100 a month. A lower cap from $10 to $100, a discount of up to 50% and a deadline of 30 to 120 days can be agreed. Some goals are priced per item that passes Fecto's check. Saving a card and cancelling a plan cost nothing.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "A plan is priced by the rise of an agreed count: $0 below +20%, $30 at +20%, $60 at +50% and $100 at +100%.",
+     "evidence_excerpt": null,
+     "source_url": "https://fecto.ai/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-22"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-22",
+   "first_observed_at": "2026-12-22"
+  },
+  {
    "name": "FeedbackGate",
    "category": "Marketing",
    "domain": "feedbackgate.com",
@@ -4013,7 +4061,7 @@
    "entry_price": "$29",
    "entry_price_terms": "a month billed annually or $49 billed monthly, including one user",
    "pricing_status": "public",
-   "price_note": "Rechecked 8 December 2026 on the public pricing page. Start costs $49 a month or $29 a month billed annually, Grow $99 or $69, and Scale $199 or $139. Those prices apply to the plan and include 1, 2 and 5 users respectively. Enterprise starts at $499 a month on an annual contract. Customers in Europe pay the same figures in euros, excluding VAT.\n\nFree includes one live funnel, one user and a CRM with unlimited contacts. Its monthly allowance is 500 funnel visits and 25 leads collected through funnels. The public table now lists both limits for the paid plans. Start has 10,000 visits and 300 leads, Grow has 25,000 visits and 1,000 leads, and Scale has 100,000 visits and 3,000 leads. Imported contacts do not count against the funnel lead limit. Packs of visits, leads, emails or AI credits start at $10 a month. Grow allows one additional user at $10 a month. Scale allows up to ten at the same rate per user. Start has one user.\n\nIn the July 2026 price check, Start cost $19 a month on annual billing or $29 billed monthly. The November Black Friday cards showed temporary rates of $34.50 for Grow and $69.50 for Scale. Those rates were absent from the cards on 8 December. Rechecked 15 December 2026: Start $49 or $29, Grow $99 or $69, Scale $199 or $139 a month (monthly or annual billing), and Enterprise from $499 a month, all unchanged.",
+   "price_note": "Rechecked 8 December 2026 on the public pricing page. Start costs $49 a month or $29 a month billed annually, Grow $99 or $69, and Scale $199 or $139. Those prices apply to the plan and include 1, 2 and 5 users respectively. Enterprise starts at $499 a month on an annual contract. Customers in Europe pay the same figures in euros, excluding VAT.\n\nFree includes one live funnel, one user and a CRM with unlimited contacts. Its monthly allowance is 500 funnel visits and 25 leads collected through funnels. The public table now lists both limits for the paid plans. Start has 10,000 visits and 300 leads, Grow has 25,000 visits and 1,000 leads, and Scale has 100,000 visits and 3,000 leads. Imported contacts do not count against the funnel lead limit. Packs of visits, leads, emails or AI credits start at $10 a month. Grow allows one additional user at $10 a month. Scale allows up to ten at the same rate per user. Start has one user.\n\nIn the July 2026 price check, Start cost $19 a month on annual billing or $29 billed monthly. The November Black Friday cards showed temporary rates of $34.50 for Grow and $69.50 for Scale. Those rates were absent from the cards on 8 December. Rechecked 15 December 2026: Start $49 or $29, Grow $99 or $69, Scale $199 or $139 a month (monthly or annual billing), and Enterprise from $499 a month, all unchanged. Rechecked 22 December 2026 on involve.me/pricing: Start $49 or $29, Grow $99 or $69 and Scale $199 or $139 a month (monthly or yearly billing), Enterprise from $499 a month on an annual contract, unchanged. The page has been rebuilt around a plan table that now also lists a monthly email allowance (3,000 on Start, 10,000 on Grow, 30,000 on Scale, none on Free) and says the 14-day trial needs a card.",
    "flags": [
     {
      "flag": "per_seat",
@@ -4021,7 +4069,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "usage_metered",
@@ -4029,7 +4077,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "annual_lock",
@@ -4037,7 +4085,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "free_tier",
@@ -4045,11 +4093,11 @@
      "evidence_excerpt": null,
      "source_url": "https://www.involve.me/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-15",
+   "price_verified_at": "2026-12-22",
    "first_observed_at": null
   },
   {
@@ -4188,7 +4236,7 @@
    "entry_price": "$39",
    "entry_price_terms": "Creator · billed monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-02) The free plan is $0/mo and covers up to 10,000 email subscribers, with unlimited landing pages and forms, unlimited email broadcasts, audience tagging and segmentation, and digital products and subscriptions. Kit renamed the old Newsletter plan to Free and took automation out of it: Visual Automations and email sequences are now Creator-and-above, and Kit's affiliate briefing of 2 September 2026 adds that new free accounts open with a 14-day Creator trial and that accounts already on the Newsletter plan keep what they had. Creator is $39/mo billed monthly, or $33/mo billed yearly ($390 a year, saving $78), and adds unlimited Visual Automations, unlimited email sequences, Kit MCP, SMS marketing and branding removal. Pro — the tier that adds Subscriber Signals, engagement analytics, deliverability reporting, a newsletter referral system and unlimited users — is $79/mo billed monthly, or $66/mo billed yearly ($790 a year, saving $158). Paying yearly saves 17%. Every paid price on the page is quoted for 1,000 email subscribers and Kit bills by list size, so read the tier for your own list before you budget. Paid plans open with a 14-day free trial without a card, and migrations are free. Read again on 9 October 2026 with the slider, step by step. Creator billed monthly: $39 up to 1,000, $59 up to 3,000, $89 up to 5,000, $119 up to 8,000, $139 up to 10,000, $169 up to 15,000, $189 up to 20,000, $199 up to 25,000, $259 up to 35,000, $319 up to 45,000, $379 up to 55,000, $439 up to 65,000, $499 up to 75,000, $559 up to 85,000, $619 up to 95,000, $679 up to 105,000 subscribers; billed yearly, per month, at the same steps: $33, $50, $75, $100, $116, $141, $158, $166, $216, $266, $316, $366, $416, $466, $516, $566. Pro billed monthly at the same steps: $79, $99, $139, $169, $189, $249, $269, $279, $363, $447, $519, $591, $663, $735, $807, $879; billed yearly, per month: $66, $83, $116, $141, $158, $208, $225, $233, $303, $373, $433, $493, $553, $613, $673, $733. The page carried a 'LIMITED TIME PRO OFFER' banner on that reading; read again on 10 October 2026, the yearly view spells it out as an extra 25% off the first year of Pro billed yearly: $50/mo instead of $66, or $593 for the first year at 1,000 subscribers, and the plan renews at the standard rate after that first year. Creator showed no offer and stayed at $33/mo billed yearly ($390). Re-read 15 October 2026 at 1,000 subscribers in the default yearly view: unchanged, with Creator at $33/mo ($390 a year) and the Pro first-year offer still running at $50/mo ($593 for the first year, against $66/mo standard); the page's 'save $355 first year' is measured against twelve monthly payments of $79 ($948), and against the standard yearly $790 the saving is $197. Re-read 20 November 2026 on kit.com/pricing: the monthly rates at 1,000 subscribers are unchanged (Free $0 up to 10,000 subscribers, Creator $39, Pro $79), the page still says paying yearly saves 17%, and the 14-day trial still needs no card. The monthly view then carried a historical Black Friday offer: 50% off the first 3 months of monthly Creator, shown as $20 a month at 1,000 subscribers and then $39, for accounts up to 500k subscribers, ending 1 December. Half of $39 is $19.50, so the $20 on the card is rounded. The yearly figures and the Pro first-year offer were not in the page source on this reading, so the yearly amounts above date from 15 October 2026. The same page states the refund rule: monthly and annual plans are refunded within the first 30 days after you sign up. Re-read 23 November 2026: the same monthly rates at 1,000 subscribers, the same 17% yearly saving and the same Black Friday offer on monthly Creator ($20 for the first 3 months, then $39, ending 1 December). Re-read 2026-12-09 on https://kit.com/pricing. Creator and Pro still start at $39 and $79 on monthly billing for 1,000 subscribers. The yearly totals are $390 and $790, shown as $33 and $66 a month. The Black Friday banner is gone. The pricing page and its published subscriber table still show the same standard rates through 105,000 subscribers.",
+   "price_note": "(re-verified 2026-09-02) The free plan is $0/mo and covers up to 10,000 email subscribers, with unlimited landing pages and forms, unlimited email broadcasts, audience tagging and segmentation, and digital products and subscriptions. Kit renamed the old Newsletter plan to Free and took automation out of it: Visual Automations and email sequences are now Creator-and-above, and Kit's affiliate briefing of 2 September 2026 adds that new free accounts open with a 14-day Creator trial and that accounts already on the Newsletter plan keep what they had. Creator is $39/mo billed monthly, or $33/mo billed yearly ($390 a year, saving $78), and adds unlimited Visual Automations, unlimited email sequences, Kit MCP, SMS marketing and branding removal. Pro — the tier that adds Subscriber Signals, engagement analytics, deliverability reporting, a newsletter referral system and unlimited users — is $79/mo billed monthly, or $66/mo billed yearly ($790 a year, saving $158). Paying yearly saves 17%. Every paid price on the page is quoted for 1,000 email subscribers and Kit bills by list size, so read the tier for your own list before you budget. Paid plans open with a 14-day free trial without a card, and migrations are free. Read again on 9 October 2026 with the slider, step by step. Creator billed monthly: $39 up to 1,000, $59 up to 3,000, $89 up to 5,000, $119 up to 8,000, $139 up to 10,000, $169 up to 15,000, $189 up to 20,000, $199 up to 25,000, $259 up to 35,000, $319 up to 45,000, $379 up to 55,000, $439 up to 65,000, $499 up to 75,000, $559 up to 85,000, $619 up to 95,000, $679 up to 105,000 subscribers; billed yearly, per month, at the same steps: $33, $50, $75, $100, $116, $141, $158, $166, $216, $266, $316, $366, $416, $466, $516, $566. Pro billed monthly at the same steps: $79, $99, $139, $169, $189, $249, $269, $279, $363, $447, $519, $591, $663, $735, $807, $879; billed yearly, per month: $66, $83, $116, $141, $158, $208, $225, $233, $303, $373, $433, $493, $553, $613, $673, $733. The page carried a 'LIMITED TIME PRO OFFER' banner on that reading; read again on 10 October 2026, the yearly view spells it out as an extra 25% off the first year of Pro billed yearly: $50/mo instead of $66, or $593 for the first year at 1,000 subscribers, and the plan renews at the standard rate after that first year. Creator showed no offer and stayed at $33/mo billed yearly ($390). Re-read 15 October 2026 at 1,000 subscribers in the default yearly view: unchanged, with Creator at $33/mo ($390 a year) and the Pro first-year offer still running at $50/mo ($593 for the first year, against $66/mo standard); the page's 'save $355 first year' is measured against twelve monthly payments of $79 ($948), and against the standard yearly $790 the saving is $197. Re-read 20 November 2026 on kit.com/pricing: the monthly rates at 1,000 subscribers are unchanged (Free $0 up to 10,000 subscribers, Creator $39, Pro $79), the page still says paying yearly saves 17%, and the 14-day trial still needs no card. The monthly view then carried a historical Black Friday offer: 50% off the first 3 months of monthly Creator, shown as $20 a month at 1,000 subscribers and then $39, for accounts up to 500k subscribers, ending 1 December. Half of $39 is $19.50, so the $20 on the card is rounded. The yearly figures and the Pro first-year offer were not in the page source on this reading, so the yearly amounts above date from 15 October 2026. The same page states the refund rule: monthly and annual plans are refunded within the first 30 days after you sign up. Re-read 23 November 2026: the same monthly rates at 1,000 subscribers, the same 17% yearly saving and the same Black Friday offer on monthly Creator ($20 for the first 3 months, then $39, ending 1 December). Re-read 2026-12-09 on https://kit.com/pricing. Creator and Pro still start at $39 and $79 on monthly billing for 1,000 subscribers. The yearly totals are $390 and $790, shown as $33 and $66 a month. The Black Friday banner is gone. The pricing page and its published subscriber table still show the same standard rates through 105,000 subscribers. Rechecked 22 December 2026 on kit.com/pricing: Creator $33 and Pro $66 a month billed yearly ($390 and $790 a year) at 1,000 subscribers, and the subscriber table in the page's own script still starts Creator at $39 and Pro at $79 billed monthly and runs to $679 and $879 at 105,000 subscribers. Free up to 10,000 subscribers, the 17% yearly saving, the 14-day trial without a card and the 30-day refund are unchanged.",
    "flags": [
     {
      "flag": "renewal_jump",
@@ -4196,7 +4244,7 @@
      "evidence_excerpt": "The page carried a 'LIMITED TIME PRO OFFER' banner on that reading; read again on 10 October 2026, the yearly view spells it out as an extra 25% off the first year of Pro billed yearly: $50/mo instea…",
      "source_url": "https://kit.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "free_tier",
@@ -4204,11 +4252,11 @@
      "evidence_excerpt": "(re-verified 2026-09-02) The free plan is $0/mo and covers up to 10,000 email subscribers, with unlimited landing pages and forms, unlimited email broadcasts, audience tagging and segmentation, and d…",
      "source_url": "https://kit.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-15",
+   "price_verified_at": "2026-12-22",
    "first_observed_at": "2026-09-02"
   },
   {
@@ -6213,7 +6261,7 @@
    "entry_price": "€87",
    "entry_price_terms": "Starter · per year on the yearly tab (list price EUR 145)",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-11-23 on pippit.ai/pricing from our EU server, every figure below identical to the 2026-09-19 reading from a Netherlands exit; the page prices in the visitor's currency, so these are euro amounts) Every tier was repriced and every credit allowance cut since our 6 September reading, so treat any older figure, ours included, as withdrawn. The page opens on the Yearly tab. Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 against list prices of €779, €1,580, €2,100, €3,169 and €5,195, with the €1,901 step shown by default. Monthly: Starter €8 (list €13), Plus €19 (list €31), and the same five Pro steps at €41, €83, €110, €166 and €270 against lists of €68, €137.99, €184, €277 and €450. Every card is marked 38% to 40% off. The allowances that go with them, identical on both billing tabs: 1,575 credits a month on Starter, 3,885 on Plus, and 8,645 / 17,600 / 23,500 / 35,500 / 59,000 across the five Pro steps, with 1, 3 and 10 seats respectively. Two things changed shape rather than level. Pro gained a new bottom step at 8,645 credits, so the ladder is five prices where it was four. And the credits-per-euro ratio the page prints beside each card — EUR1=217.24, 218.87 and 224.09 — is now arithmetically correct for yearly billing; on 6 September the same line was a hundredfold off its own figures. All amounts here were taken from the page's own SKU payload, which carries the charged amount, the list price, the discount percentage, the credit quota and the seat count for every plan on both tabs. Re-read 2026-12-09 on https://www.pippit.ai/pricing. The EUR plan cards and their SKU data still show Starter at €87 yearly or €8 monthly, Plus at €213 or €19, and the same five Pro credit tiers. These are the discounted prices shown for the EU visit.",
+   "price_note": "(re-read 2026-11-23 on pippit.ai/pricing from our EU server, every figure below identical to the 2026-09-19 reading from a Netherlands exit; the page prices in the visitor's currency, so these are euro amounts) Every tier was repriced and every credit allowance cut since our 6 September reading, so treat any older figure, ours included, as withdrawn. The page opens on the Yearly tab. Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 against list prices of €779, €1,580, €2,100, €3,169 and €5,195, with the €1,901 step shown by default. Monthly: Starter €8 (list €13), Plus €19 (list €31), and the same five Pro steps at €41, €83, €110, €166 and €270 against lists of €68, €137.99, €184, €277 and €450. Every card is marked 38% to 40% off. The allowances that go with them, identical on both billing tabs: 1,575 credits a month on Starter, 3,885 on Plus, and 8,645 / 17,600 / 23,500 / 35,500 / 59,000 across the five Pro steps, with 1, 3 and 10 seats respectively. Two things changed shape rather than level. Pro gained a new bottom step at 8,645 credits, so the ladder is five prices where it was four. And the credits-per-euro ratio the page prints beside each card — EUR1=217.24, 218.87 and 224.09 — is now arithmetically correct for yearly billing; on 6 September the same line was a hundredfold off its own figures. All amounts here were taken from the page's own SKU payload, which carries the charged amount, the list price, the discount percentage, the credit quota and the seat count for every plan on both tabs. Re-read 2026-12-09 on https://www.pippit.ai/pricing. The EUR plan cards and their SKU data still show Starter at €87 yearly or €8 monthly, Plus at €213 or €19, and the same five Pro credit tiers. These are the discounted prices shown for the EU visit. Re-read 2026-12-22 on https://www.pippit.ai/pricing from our EU server: the SKU data still charges Starter €87 a year or €8 a month, Plus €213 or €19, and Pro €467 to €3,117 a year or €41 to €270 a month across the five credit steps, with the same list prices, 38% to 40% discounts and credit allowances (1,575 to 59,000 a month). Unchanged.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6221,7 +6269,7 @@
      "evidence_excerpt": "(re-read 2026-11-23 on pippit.ai/pricing from our EU server, every figure below identical to the 2026-09-19 reading from a Netherlands exit; the page prices in the visitor's currency, so these are eu…",
      "source_url": "https://www.pippit.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     },
     {
      "flag": "free_tier",
@@ -6229,11 +6277,11 @@
      "evidence_excerpt": "Yearly: Free €0 with recurring daily credits and no card; Starter €87 a year against a struck-through €145; Plus €213 against €355; Pro is a five-step ladder at €467, €948, €1,260, €1,901 and €3,117 …",
      "source_url": "https://www.pippit.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-15"
+     "verified_at": "2026-12-22"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-15",
+   "price_verified_at": "2026-12-22",
    "first_observed_at": "2026-11-23"
   },
   {
