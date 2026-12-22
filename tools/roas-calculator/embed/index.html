@@ -296,6 +296,18 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 </div>
 <section class="pl-panel pl-cmp" id="ro-cmp" aria-label="Scenario comparison"></section>
 </div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://marketingandsalessoftware.com/tools/roas-calculator/?utm_source=embed&utm_medium=widget" target="_blank" rel="nofollow noopener" style="color:#8b93a7;text-decoration:none">&#9889; ROAS Calculator &mdash; free tool by <span style="color:#60a5fa">Marketing & Sales Software</span></a></p></div><script>
+function leesGetal(r){var s=String(r).replace(/\s/g,'');if(s==='')return '';
+if(/^-?(\d+(\.\d*)?|\.\d+)$/.test(s))return s;
+var m=s.match(/^(-?)(\d*),(\d*)$/);
+if(m&&(m[2]||m[3])&&(m[3].length!==3||m[2]===''||m[2]==='0'||m[2].length>3))return m[1]+(m[2]||'0')+(m[3]?'.'+m[3]:'');
+return s;}
+(function(){var d=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
+[].forEach.call(document.querySelectorAll('input[type=number]'),function(e){if(e.readOnly)return;
+var mn=e.getAttribute('min'),heel=e.getAttribute('step')==='1';e.type='text';e.setAttribute('autocomplete','off');
+e.inputMode=(mn!==null&&Number(mn)>=0)?(heel?'numeric':'decimal'):'text';
+Object.defineProperty(e,'value',{configurable:true,get:function(){var u=leesGetal(d.get.call(this));return isFinite(Number(u))?u:'';},set:function(v){d.set.call(this,v);}});
+Object.defineProperty(e,'ongeldig',{get:function(){return !isFinite(Number(leesGetal(d.get.call(this))));}});});})();
+</script><script>
 // Gedeelde planner-hulpen (6 okt 2026): getallen lezen, opmaak, kopiëren, CSV, PDF-rapport, melding.
 window.PL=window.PL||(function(){
 "use strict";
@@ -415,7 +427,7 @@ else{
   var ruimte=beAlles>0?1-beAlles/u.roas:null;
   h+='<div class="pl-stats">'+st('Break-even ROAS'+(overig?' incl. other costs':''),(overig?beAlles:u.breakEven).toFixed(2)+'x')
    +st(overig?'Left after ads and other costs':'Gross margin left after ads',(naAlles>=0?'+':'')+g(naAlles),naAlles>=0?'pl-pos':'pl-neg')
-   +st(ruimte>=0?'Revenue could fall before break-even':'Revenue must rise to break even',(ruimte>=0?Math.floor(ruimte*1000)/10:Math.ceil((beAlles/u.roas-1)*1000)/10)+'%',ruimte>=0?'':'pl-neg')+'</div>';
+   +(u.roas>0?st(ruimte>=0?'Revenue could fall before break-even':'Revenue must rise to break even',(ruimte>=0?Math.floor(ruimte*1000)/10:Math.ceil((beAlles/u.roas-1)*1000)/10)+'%',ruimte>=0?'':'pl-neg'):st('Revenue needed to break even',g((u.spend+overig)/u.marge),'pl-neg'))+'</div>';
   h+='<p class="pl-note">At '+pct(u.marge*100)+'% gross margin the break-even ROAS is '+u.breakEven.toFixed(2)+'x. Gross margin left after ad spend: <b>'+(u.naAds>=0?'+':'−')+g(Math.abs(u.naAds))+'</b> ('+g(u.revenue)+' × '+pct(u.marge*100)+'% − '+g(u.spend)+')'+(overig?', and '+(naAlles>=0?'+':'−')+g(Math.abs(naAlles))+' after '+g(overig)+' of other campaign costs':'')+'. That is before overheads and any costs your margin figure leaves out, so it is not net profit.</p>';
   var w=[-20,-10,10,20].map(function(p){var r=u.revenue*(1+p/100),n=r*u.marge-u.spend-overig;return '<li>Revenue '+(p>0?'+':'−')+Math.abs(p)+'%<b>'+(r/u.spend).toFixed(2)+'x · '+(n>=0?'+':'')+g(n)+'</b></li>';}).join('');
   h+='<div class="pl-what"><p class="pl-k">If revenue moves, everything else equal</p><ul>'+w+'</ul></div>';
