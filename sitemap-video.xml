@@ -503,7 +503,9 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/jUFE-SwicQo/hqdefault.jpg</video:thumbnail_loc>
       <video:title>EcomXray Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The split between the two tiers is unusually clean, and worth seeing clearly: everything this app is described as doing, the margins, the net units, the restock advice, is free. The $29 buys editing, not insight. If you are happy making changes in the Shopify admin you already have, the free plan is the whole product and the paid one is a convenience layer over it.
+      <video:description>Start with what changed. On 22 December 2026 apps.shopify.com/ecomxray read “This app is not currently available on the Shopify App Store. If you have support questions, contact aMemory ApS directly.” The vendor&#x27;s site, www.ecomxray.io, still loaded that day and still showed Install Free buttons and a $29 Pro price, but those buttons lead to the same unavailable listing. What we report about using the app comes from our test of 17 November 2026, when it installed on our development store.
+
+The split between the two tiers is unusually clean, and worth seeing clearly: everything this app is described as doing, the margins, the net units, the restock advice, is free. The $29 buys editing, not insight. If you are happy making changes in the Shopify admin you already have, the free plan is the whole product and the paid one is a convenience layer over it.
 
 The track record is the real caveat, and it has not moved. The app launched on 20 July 2026 and still had no reviews at all when we checked on 8 September, seven weeks later. Nothing is known about how it behaves at scale, how it handles a catalogue in the tens of thousands, or how quickly support answers, because nobody has said so in public.
 
