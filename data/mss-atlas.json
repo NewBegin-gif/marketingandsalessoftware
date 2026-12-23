@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "Cost Traps in 370 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 371 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 370,
+  "tools": 371,
   "flags": 551,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
@@ -4428,7 +4428,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Basic · Per seat per month billed yearly ($12 monthly)",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-20 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription. Free is $0. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly. Prices exclude tax. Every workspace starts with 14 days of Professional with no credit card required. Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month. On 19 November 2026 the page showed a Black Friday offer of 40% off the first year of Professional with the code BF40, ending on 1 December 2026. We have not paid for a plan.",
+   "price_note": "(read 2026-12-23 on kudoscrm.com/pricing, US dollars per seat a month) KudosCRM is a CRM with helpdesk, invoicing and projects in one subscription. Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline. Basic covers up to 25 seats. Basic costs $9 per seat a month billed yearly or $12 monthly. Professional costs $24 per seat a month billed yearly or $29 monthly. Enterprise costs $49 per seat a month billed yearly or $59 monthly. Prices exclude tax. Every workspace starts with 14 days of Professional with no credit card required. Add-ons include Kudos AI Boost at $10 per seat a month. Calling is pay per use from a prepaid balance: phone numbers from $2 a month, call minutes per country, AI voice $0.15 a minute. On 19 November 2026 the page showed a Black Friday offer of 40% off the first year of Professional with the code BF40, ending on 1 December 2026. We have not paid for a plan.",
    "flags": [
     {
      "flag": "per_seat",
@@ -4436,28 +4436,28 @@
      "evidence_excerpt": null,
      "source_url": "https://kudoscrm.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-20"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
-     "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month and Calling at $15 per seat a month.",
+     "evidence": "Add-ons include Kudos AI Boost at $10 per seat a month.",
      "evidence_excerpt": null,
      "source_url": "https://kudoscrm.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-20"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
-     "evidence": "Free is $0.",
+     "evidence": "Free is $0 for up to 3 seats, 1,000 contacts and 1 pipeline.",
      "evidence_excerpt": null,
      "source_url": "https://kudoscrm.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-20"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-20",
-   "first_observed_at": "2026-11-20"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Kumo",
@@ -6332,6 +6332,21 @@
    "first_observed_at": null
   },
   {
+   "name": "Platmart Bulk Price Editor",
+   "category": "E-commerce",
+   "domain": "platmart.io",
+   "review_url": "https://aibuildermarketplace.com/b2b/platmart-bulk-price-editor-review/",
+   "from_price_usd_mo": 14.99,
+   "entry_price": "$14.99",
+   "entry_price_terms": "Basic · per month on the Shopify App Store listing, read 23 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-23 on apps.shopify.com/fast-bulk-price-editor, US dollars, billed through Shopify every 30 days) Free: 2 sales and 1 price update a month, 100 products per sale or update. Basic: $14.99 a month or $134 a year, unlimited sales and price updates, 25K products, scheduled sales. Advanced: $24.99 a month or $224 a year, 75K products, scheduled price updates, cost and margin editing, Shopify Markets support. Premium: $39.99 a month or $359 a year, 150K products, tracking new products in sales, re-applying price changes automatically. A development store showed Basic as a Shopify test charge that is not billed.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
+  },
+  {
    "name": "Ploy",
    "category": "Marketing",
    "domain": "ploy.ai",
@@ -7782,11 +7797,11 @@
      "evidence_excerpt": "The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-17"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-17",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-09-07"
   },
   {
@@ -7798,7 +7813,7 @@
    "entry_price": "€39",
    "entry_price_terms": "Early access · per one-time, one time, VAT included, no subscription, on the vendor page read…",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-22 on the vendor page sellproof.setuplabco.com, euros, VAT included) One licence, one time payment, no subscription. Early access price EUR 39, regular price EUR 49. Checkout runs through Lemon Squeezy and the licence key arrives by email. Early buyers get every future update free. 14 day refund if it does not run or connect. A free demo with sample data is available. A free Meta developer account is needed. We have not paid for it.",
+   "price_note": "(read 2026-12-22 on the vendor page sellproof.setuplabco.com, euros, VAT included) One licence, one time payment, no subscription. Early access price EUR 39, regular price EUR 49. Checkout runs through Lemon Squeezy and the licence key arrives by email. Early buyers get every future update free. 14 day refund if it does not run or connect. A free demo with sample data is available. A free Meta developer account is needed. SellProof gave us a free review licence on 5 November 2026; we have not used it.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-12-22",
