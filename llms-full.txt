@@ -64,7 +64,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/ai-autocomplete-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: AI Autocomplete has two plans, both with a 30-day free trial. Usage charges sit on top of the monthly fee and the listing does not define a prediction.
-- Price: (read 2026-11-13 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial. Starter costs $10 a month plus usage and includes 20,000 predictions a month, then $0.0005 for each prediction beyond that.
+- Price: (read 2026-12-23 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial. Starter costs $10 a month plus usage and includes 7,000 predictions a month, then $0.0015 for each prediction beyond that.
 
 ## Aira
 - Review: https://marketingandsalessoftware.com/aira-review.html
@@ -238,7 +238,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/bold-memberships-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Each member counts toward your app plan's member total". What we saw: The setup step for a free plan says that each member counts toward the app plan member total, so free members are…
 - Verdict: Bold Memberships: The first 10 members are free forever, the first 30 days are free. Bold Memberships charges for every member, every month.
-- Price: (re-read 2026-11-26 on apps.shopify.com/recurring-memberships: every plan name and amount unchanged; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month. The first 10 members are free forever, the first 30 days are free, and the listing says there is no flat monthly base fee and no…
+- Price: (re-read 2026-12-23 on apps.shopify.com/recurring-memberships, where the app is now listed as month13: Memberships & Loyalty, formerly Bold Memberships: the Scale rate is unchanged and the free period now reads 7 days; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month. The first…
 
 ## Bold Subscriptions
 - Review: https://marketingandsalessoftware.com/bold-subscriptions-review.html
@@ -376,7 +376,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/citeroute-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: The scan says 0 JSON-LD detected, but a curl of the homepage shows 3 application/ld+json blocks (Organization, WebSite with a SearchAction, ItemList with 12 items). The Schema score of 73/100 stands next…
 - Verdict: CiteRoute: $0.02 for a GEO score, $0.01 for a verification and $0.05 for AI-traffic data. Real AI-traffic data starts at $79 a month and covers one site.
-- Price: (re-read 2026-11-25 on citeroute.com/pricing with the same four plans, prices, limits and API rates; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day; earlier: read 2026-10-13 in a live browser on those pages and the terms of service dated 10 September 2026) Four plans, billed monthly. Free costs nothing and includes 10 GEO scans a month, one monitored buyer prompt in GEO…
+- Price: (read 2026-12-23 on citeroute.com/pricing; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day; earlier: read 2026-10-13 in a live browser on those pages and the terms of service dated 10 September 2026) Four plans, billed monthly, as of 23 Dec 2026. Free costs nothing and includes 10 live AI crawl and retrieval readiness audits a month, one Google AI Overviews check, one buyer…
 
 ## Claap
 - Review: https://marketingandsalessoftware.com/claap-review.html
@@ -688,7 +688,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/flocksy-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Flocksy: The monthly ladder runs $1,699 to $5,899 a month. 'Unlimited' means unlimited queue, not unlimited throughput.
-- Price: Flat monthly plans priced by dedicated creative hours per business day: $1,199/mo for 2h/day, $1,699 (3h/day), $2,199 (4h/day), $2,599 (5h/day), $2,999 (6h/day), $3,399 (7h/day) and $3,799/mo for 8h/day, each billed annually and shown per month (re-verified 2026-09-23 and again 2026-11-16; every annual and monthly rate from 2 to 8 hours unchanged since 3 September and the annual ones since 6 August; the monthly…
+- Price: (read 23 December 2026 on flocksy.com/pricing) One published plan: the Standard pod at $3,099 a month, billed monthly, with 84 shared monthly hours and a team of six (designer, video editor, illustrator, motion designer, Art Director, Production Coordinator); art direction and production coordination do not use your hours. Flocksy calls it a starting point and confirms hours and price on a consultation call.
 
 ## folk
 - Review: https://marketingandsalessoftware.com/folk-review.html
@@ -1168,7 +1168,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/optinmonster-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: OptinMonster: Basic is $108 billed today and renews at $210 a year, for 1 site and 2,500 campaign impressions. The first-year price is a discount.
-- Price: (read 2026-11-14 on optinmonster.com/pricing, US dollars) OptinMonster sells four plans, billed yearly by default. Basic is $108 billed today and renews at $210 a year, for 1 site and 2,500 campaign impressions.
+- Price: (read 2026-12-23 on optinmonster.com/pricing, US dollars) As of 23 Dec 2026 OptinMonster sells four plans, billed yearly by default. Basic is $108 billed today and renews at $210 a year, for 1 site and 2,500 campaign impressions.
 
 ## OPTIS Product Options
 - Review: https://marketingandsalessoftware.com/optis-product-options-review.html
@@ -1474,7 +1474,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/riibase-crm-review.html
 - Hands-on: tested by us on 2026-11-02. Measured 2026-11-02: The banner read '10 days left in your free trial (ends Nov 12, 2026)', matching the pricing page, and the toolbar showed 500 AI credits.
 - Verdict: Riibase CRM: Starter is $9.90 a month for up to 5 users, 500 records and 5,000 AI credits. Subscription fees are non-refundable unless stated otherwise.
-- Price: (read 2026-10-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat. Starter is $9.90 a month for up to 5 users, 500 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 5,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits.
+- Price: (read 2026-12-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat. Starter is $9.90 a month for up to 5 users, 5,000 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 10,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits (as of 23 Dec 2026).
 
 ## Riverside
 - Review: https://marketingandsalessoftware.com/riverside-review.html
@@ -1540,7 +1540,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/section-store-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Section Store: $15 a month, flat price with no share of your sales, 14 day free trial. A section still needs placing by hand in the theme editor.
-- Price: (read 2026-11-25 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test). Section Store Plus: $15 a month, flat price with no share of your sales, 14 day free trial.
+- Price: (read 2026-12-23 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test). Section Store Plus: $20 a month as of 23 Dec 2026, flat price with no share of your sales, 14 day free trial.
 
 ## Securify
 - Review: https://marketingandsalessoftware.com/securify-review.html
@@ -1792,7 +1792,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/success-co-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Success.co: $12, $11, $9, $7 and $6 per user a month. The ladder rewards size rather than commitment: each band's rate applies only to the seats inside it.
-- Price: (read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26 and 2026-11-27) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card. The paid All Inclusive Plan is priced per user in graduated bands: the visible table labels them 'First 1-25 users', 'Next…
+- Price: (read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26, 2026-11-27 and 2026-12-23) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card. The paid All Inclusive Plan is priced per user in graduated bands: the visible table labels them 'First 1-25 users',…
 
 ## SupaEasy
 - Review: https://marketingandsalessoftware.com/supaeasy-review.html
@@ -2068,7 +2068,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/whatconverts-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: WhatConverts, Single account: Call Tracking $30 a month, Plus $60 (forms, chat, ecommerce). The meter is honest and only half of it is printed.
-- Price: (re-verified 25 September 2026 and again 18 November 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one. Single account: Call Tracking $30 a month, Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit.
+- Price: (read 23 December 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one. Single account: Call Tracking $40 a month ($480 billed annually), Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit.
 
 ## Wholesale Gorilla
 - Review: https://marketingandsalessoftware.com/wholesale-gorilla-review.html
