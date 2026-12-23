@@ -383,7 +383,7 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/xA9Wnr5jNfM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Cloro Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The 500-credit base allocation covers up to 100 basic async ChatGPT requests. Cloro lists 5 credits for a basic async or batch request and 7 for a basic sync request, as of 11 December 2026. Fewer, if you call it synchronously -- and one concurrent job means you queue. A daily visibility check across 100 keywords uses 500 base credits before any add-ons. Read the credit table before the price table -- the same $100 buys 250,000 credits, which is 50,000 basic async ChatGPT requests or 62,500 basic async Gemini requests, so your engine mix decides your bill more than your plan does. And nothing carries: their FAQ, read 17 September 2026, states that unused credits expire at the end of every cycle, so a quiet month is money gone rather than headroom for a busy one.</video:description>
+      <video:description>The 500-credit base allocation covers up to 100 basic async ChatGPT requests. Cloro lists 5 credits for a ChatGPT request, sync or async (read 23 December 2026), and the free plan runs one concurrent job, so a list of requests queues. A daily visibility check across 100 keywords uses 500 base credits before any add-ons. Read the credit table before the price table -- the same $100 buys 250,000 credits, which is 50,000 basic async ChatGPT requests or 62,500 basic async Gemini requests, so your engine mix decides your bill more than your plan does. And nothing carries: their FAQ, read 17 September 2026, states that unused credits expire at the end of every cycle, so a quiet month is money gone rather than headroom for a busy one.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/xA9Wnr5jNfM</video:player_loc>
     <video:publication_date>2026-09-13T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -899,7 +899,7 @@ And treat the sales pitch as a pitch. The listing promises effects that &#x27;bo
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/g8FbkUt_3P8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>IndieMade Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The pricing page no longer shows plan prices, so you only see the cost at signup. Help articles disagree about whether the AI integration is in Plus only, and we did not check how cancellation works inside the dashboard.</video:description>
+      <video:description>Help articles disagree about whether the AI integration is in Plus only, and we did not check how cancellation works inside the dashboard.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/g8FbkUt_3P8</video:player_loc>
     <video:publication_date>2026-11-24T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1873,11 +1873,11 @@ Month-to-month billing costs about a third more than yearly: $39 against $29 on 
   <url>
     <loc>https://marketingandsalessoftware.com/spocket-review.html</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/TkTFvLoKl_Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oFtQWbzMYR0/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Spocket Review (2026) — honest pricing &amp; who should skip it</video:title>
       <video:description>Spocket&#x27;s pitch is faster-shipping US and EU suppliers, and that&#x27;s real, but you still pay twice: the monthly subscription and the wholesale product cost, so margins depend on picking items with room to mark up. Catalog breadth is narrower than giant AliExpress-based tools (that&#x27;s the trade for vetting and shipping speed), and the low Starter product cap pushes serious stores up to Pro quickly. It reduces, not removes, the usual dropshipping risks.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/TkTFvLoKl_Y</video:player_loc>
-    <video:publication_date>2026-08-06T00:00:00+00:00</video:publication_date>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/oFtQWbzMYR0</video:player_loc>
+    <video:publication_date>2026-12-23T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>

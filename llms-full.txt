@@ -136,7 +136,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/atria-review.html
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: The new Free account showed 1,250 credits; one generation of four variants cost 144 credits (1,250 to 1,106).
 - Verdict: Atria review: Core and Plus team pricing, Ad Maker for solo creators, shared credits and the tools for researching competitor ads.
-- Price: Read 9 December 2026 on https://www.tryatria.com/pricing. Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo.
+- Price: Read 9 December 2026 on https://www.tryatria.com/pricing; the annual cards were read again on 23 December 2026 and the team prices were unchanged. Team plans, billed annually: Core $129/mo, Plus $343/mo, Business $959/mo.
 
 ## Attribuly
 - Review: https://marketingandsalessoftware.com/attribuly-review.html
