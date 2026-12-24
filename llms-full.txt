@@ -1102,7 +1102,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/my-stories-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Shopify approval screen for Pro says You have a 7-day free trial ending on 24 Nov. As the plan card says 7 trial days, but it asks for a payment method and Approve was greyed out.
 - Verdict: My Stories, Beginner: $0, up to 10 uploaded videos, unlimited views, shoppable videos, watermark. Lead capture is capped at 20 a month on the $14 plan.
-- Price: (read 2026-11-17 on getmystories.com/pricing, US dollars) Beginner: $0, up to 10 uploaded videos, unlimited views, shoppable videos, watermark. Advanced: $14 a month, up to 100 videos, up to 20 leads a month, analytics, no watermark.
+- Price: (read 2026-12-24 on the Shopify App Store listing) Free: $0, up to 10 uploaded videos, unlimited views, shoppable videos, watermark. Pro: $14 a month or $140 a year, up to 100 videos, up to 20 leads a month, analytics, no watermark.
 
 ## Mystrika
 - Review: https://marketingandsalessoftware.com/mystrika-review.html
@@ -1390,7 +1390,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/rankbolt-review.html
 - Hands-on: tested by us on 2026-11-12. Measured 2026-11-12: Onboarding had eight steps. The Search Console and website-connection steps were optional, with 'Skip for now' and 'Skip & get started'. No card was requested; the site says every new account gets a 3-day…
 - Verdict: RankBolt prices in Swiss francs and sells three monthly plans, each with a 3-day free trial that, per the page, needs no credit card.
-- Price: (read 2026-11-06 on rankbolt.ai) RankBolt prices in Swiss francs and sells three monthly plans, each with a 3-day free trial that, per the page, needs no credit card. Starter costs 69 CHF a month for 1 connected site, 10 published SEO articles, 25 tracked keywords checked weekly and 20 AI prompts tracked daily across 4 engines.
+- Price: (read 2026-12-24 on rankbolt.ai) RankBolt sells three monthly plans at the same figure in USD, EUR or CHF, each with a 3-day free trial that, per the page, needs no credit card. Prices are lower than on 6 November 2026, when we read 69, 149 and 299 CHF.
 
 ## RankSlide
 - Review: https://marketingandsalessoftware.com/rankslide-review.html
