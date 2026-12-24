@@ -190,6 +190,7 @@ body{padding:6px 10px}.wrap{padding:0;max-width:none}</style></head><body><div c
 <div><label for="u-preset">Presets (saved in your browser)</label><select id="u-preset"><option value="">&mdash; pick a preset &mdash;</option></select></div></div>
 <label for="u-out" style="margin-top:14px">Your tracking URL</label>
 <input aria-label="Result" type="text" id="u-out" class="out" readonly>
+<p id="u-msg" class="note" role="status" style="color:#A40808;margin:6px 0 0"></p>
 <button class="btn" id="u-copy">Copy</button> <button class="btn ghost" id="u-save">Save as preset</button> <button class="btn ghost" id="u-del" hidden>Delete preset</button>
 <details style="margin-top:14px"><summary>History &mdash; your last 25 links, kept in this browser only</summary><div id="u-hist" style="font-size:.85rem;margin-top:8px"></div></details>
 <p class="note">Presets and history live in your browser (localStorage); nothing is sent to us. Tools like utm.io charge for exactly this.</p></div></div><p style="margin:10px 0 4px;font-size:.78rem;text-align:right"><a href="https://marketingandsalessoftware.com/tools/utm-builder/?utm_source=embed&utm_medium=widget" target="_blank" rel="nofollow noopener" style="color:#8b93a7;text-decoration:none">&#9889; UTM Link Builder &mdash; free tool by <span style="color:#60a5fa">Marketing & Sales Software</span></a></p></div><script>
@@ -198,8 +199,13 @@ function uLoad(k,d){try{return JSON.parse(localStorage.getItem(k))||d;}catch(e){
 function uSave(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function uNorm(v){return document.getElementById('u-norm').value==='1'?v.toLowerCase().split(' ').join('_'):v;}
 function utmBuild(){var base=(document.getElementById('u-url').value||'').trim(),o=document.getElementById('u-out');
-if(!base){o.value='';return;}var url;
-try{url=new URL(/^[a-z][a-z0-9+.-]*:/i.test(base)?base:'https://'+base);}catch(e){o.value='';return;}
+var m=document.getElementById('u-msg'),zeg=function(t){if(m)m.textContent=t;};
+var bad='That is not a web address yet. Use a domain such as example.com.';
+if(!base){o.value='';zeg('Add the website URL first.');return;}var url;
+try{url=new URL(/^[a-z][a-z0-9+.-]*:/i.test(base)?base:'https://'+base);}catch(e){o.value='';zeg(bad);return;}
+if(!/^https?:$/.test(url.protocol)||url.hostname.indexOf('.')<0){o.value='';zeg(bad);return;}
+var leeg=[['utm_source','u-src'],['utm_medium','u-med'],['utm_campaign','u-cmp']].filter(function(p){return !(document.getElementById(p[1]).value||'').trim();}).map(function(p){return p[0];});
+zeg(leeg.length?'Missing: '+leeg.join(', ')+'. Fill it in so your analytics can sort this visit.':'');
 function add(k,id){var v=uNorm((document.getElementById(id).value||'').trim());if(v)url.searchParams.set(k,v);}
 add('utm_source','u-src');add('utm_medium','u-med');add('utm_campaign','u-cmp');add('utm_term','u-trm');add('utm_content','u-cnt');
 o.value=url.toString();
