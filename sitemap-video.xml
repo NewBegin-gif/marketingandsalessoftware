@@ -35,7 +35,7 @@
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PiRRQwuxZE8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Adwave Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Most of the product sits behind an account, so we could not see the ad formats, targeting options or reporting before signing up. The agency licence price is not published, and a card top-up costs more than the amount that reaches your wallet.</video:description>
+      <video:description>Most of the product sits behind an account, so we could not see the ad formats, targeting options or reporting before signing up. Agencies need a separate licence from $499 a month (read 24 December 2026).</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/PiRRQwuxZE8</video:player_loc>
     <video:publication_date>2026-12-03T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -443,7 +443,7 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/T2GbqxGnkbw/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Convert Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you hard-cap them, and every extra custom domain is $1,000 a year. The friendly $299 headline assumes annual prepay; month-to-month is $399. One thing people misprice, and it is not the test itself: everyone expects an experiment to end when the subscription does. The trap is the winner. Convert describes itself as a client-side tool where “adding just one snippet of code on your site will then do all of the magic”. So a winning variant you leave running in the visual editor is not a change to your site: it is a rendering by their script. Ship the winner into your own code, or you are paying rent on a result you already bought.</video:description>
+      <video:description>The meter is tested users, and it keeps running: blow past your monthly allowance and overuse blocks land at $399-699 unless you switch overuse off, and even then usage above 120% of the quota is billed, and every extra custom domain is $1,000 a year. The friendly $299 headline assumes annual prepay; month-to-month is $399. One thing people misprice, and it is not the test itself: everyone expects an experiment to end when the subscription does. The trap is the winner. Convert describes itself as a client-side tool where “adding just one snippet of code on your site will then do all of the magic”. So a winning variant you leave running in the visual editor is not a change to your site: it is a rendering by their script. Ship the winner into your own code, or you are paying rent on a result you already bought.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/T2GbqxGnkbw</video:player_loc>
     <video:publication_date>2026-12-14T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -641,7 +641,7 @@ Two older complaints are worth knowing. A merchant in Japan wrote that the bar d
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/vOYw6tUnDv8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Essential Loyalty Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Two things to read closely before you pay. The meter is honest (loyalty-influenced orders, not all orders) and that is in your favour, but it also means you cannot work out your tier from your order count. A store doing 3,000 orders a month with little repeat business may sit on Free; one doing 800 with a loyal base may not. Measure your repeat and referral orders for a month before you choose.
+      <video:description>Two things to read closely before you pay. The vendor describes the meter in two ways. The App Store listing says plans count loyalty-influenced orders. The billing guide, read 24 December 2026, says plans are based on the number of paid orders your store gets a month, and that first-time purchases count too. On that second reading a store doing 3,000 orders a month needs the $79 plan even with little repeat business. Budget on all paid orders, and ask support which count your bill follows.
 
 The second is an oddity on the listing itself. The free plan advertises an &#x27;Advanced loyalty point program&#x27; while Starter at $10 advertises a &#x27;Free loyalty point program&#x27;, which read literally means the paid tier offers less on that line. It is almost certainly a labelling slip rather than a real downgrade, but it is the kind of line worth confirming with support before you upgrade for it.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/vOYw6tUnDv8</video:player_loc>
@@ -859,11 +859,11 @@ One practical hazard came out of the outage and has not gone away. While the app
 
 The first is the $7. It is the number in large black type on the Starter card, and the $20 beside it in small grey type is the list price. The banner above the table explains why: up to 65% off Starter, new customers only, for a limited time. So $7 is an introductory rate and $20 is what the seat costs afterwards: a 186% step for a system that by then holds your contact database, which is the single most painful kind of software to leave.
 
-The second is the $800. Professional carries a required one-time onboarding fee of $3,000, disclosed in a footnote under the card rather than in the price. Year one on Professional is therefore $800 × 12 + $3,000 = $12,600 if you pay annually, or $890 × 12 + $3,000 = $13,680 if you pay monthly on an annual commitment (pricing page, 28 Nov 2026). The onboarding adds roughly a third to the first year, and no amount of shopping around removes it: it is mandatory. Enterprise does the same thing at $7,000 on top of $43,200 a year.
+The second is the $800. Professional carries a required one-time onboarding fee of $3,000, disclosed in a footnote under the card rather than in the price. Year one on Professional is therefore $800 × 12 + $3,000 = $12,600 if you pay annually, or $890 × 12 + $3,000 = $13,680 if you pay monthly on an annual commitment (pricing page, 28 Nov 2026). The onboarding adds roughly a third to the first year, and it is mandatory when you buy from HubSpot itself. HubSpot&#x27;s partner page (read 24 December 2026) says a Solutions Partner can waive onboarding fees for its clients, so ask a partner for a quote too. Enterprise does the same thing at $7,000 on top of $43,200 a year.
 
 The third is the seat count, because it is not the meter that usually bites. Professional includes 3 Core Seats and 2,000 marketing contacts. For a marketing platform, contacts are the axis that grows on its own: your list gets bigger whether or not you hire anyone, and the contact tier moves the bill without anyone deciding to upgrade. Price your next two years on the list you expect to have, not the team you have now.
 
-One more thing worth knowing before you start on Free. The free tier is usable (two users, 1,000 contacts, no expiry) and that is exactly how the ladder is designed to work. The step from Starter to Professional is not incremental: at list prices a three-seat team goes from $60 a month to $890 plus $3,000 once, which is roughly fifteen times the monthly cost. Whatever you build on Free, build it knowing where the next rung is.</video:description>
+One more thing worth knowing before you start on Free. The free tier is usable (two users, 1,000 contacts, no expiry) and that is exactly how the ladder is designed to work. The step from Starter to Professional is not incremental: at list prices a three-seat team goes from $60 a month to $890 plus $3,000 once, which is roughly fifteen times the monthly cost. Whatever yo</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/miooluctZ84</video:player_loc>
     <video:publication_date>2026-09-15T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1283,7 +1283,7 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/1WXDCACS9tM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>OPTIS Product Options Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Price add-ons, conditional logic and import and export need a paid plan. The listing says the free plan has no watermark, but a Powered by OPTIS Product Options badge showed under our field on the free plan. The app editor showed in Dutch and ignored our request for English. The app edits what shoppers see through an app embed that you switch on in the theme.</video:description>
+      <video:description>The free plan gives you price add-ons, conditional logic and import and export on one product only (help centre, read 24 December 2026). For more products you need a paid plan. The listing says the free plan has no watermark, but a Powered by OPTIS Product Options badge showed under our field on the free plan. The app editor showed in Dutch and ignored our request for English. The app edits what shoppers see through an app embed that you switch on in the theme.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/1WXDCACS9tM</video:player_loc>
     <video:publication_date>2026-12-17T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1303,7 +1303,7 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/d65I1njlGgc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>OutSends Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Paid fees are non-refundable, and every plan below the $199 Team / Agency plan has a single seat. The FAQ promises 100% primary inbox placement from its warm-up, which no sending tool controls. The cards do not name their currency, and annual totals were not shown to us.</video:description>
+      <video:description>Refunds stop 14 days after purchase (refund policy, read 24 December 2026), and every plan below the $199 Team / Agency plan has a single seat. The FAQ promises 100% primary inbox placement from its warm-up, which no sending tool controls. The cards do not name their currency, and annual totals were not shown to us.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/d65I1njlGgc</video:player_loc>
     <video:publication_date>2026-11-08T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1423,7 +1423,7 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/dUubCltBHPY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Postplanify Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Every plan starts at $99 a month, and the trial needs a card and renews itself. In our 8 December test YouTube stopped at &#x27;No channels found&#x27;; it connected on 11 December, but we never posted there. The media library had no delete option in our 8 December test; it was fixed afterwards (retested 11 December 2026). The homepage promises refunds within 14 days while the terms say fees are non-refundable, and we ran no bulk upload, inbox or report.</video:description>
+      <video:description>Every plan starts at $99 a month, and the trial needs a card and renews itself. In our 8 December test YouTube stopped at &#x27;No channels found&#x27;; it connected on 11 December, but we never posted there. The media library had no delete option in our 8 December test; it was fixed afterwards (retested 11 December 2026). We ran no bulk upload, inbox or report.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/dUubCltBHPY</video:player_loc>
     <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
     </video:video>

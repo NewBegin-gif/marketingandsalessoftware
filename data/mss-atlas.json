@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 371,
-  "flags": 551,
+  "flags": 552,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -236,13 +236,13 @@
    "review_url": "https://aibuildermarketplace.com/b2b/ai-autocomplete-review/",
    "from_price_usd_mo": 10.0,
    "entry_price": "$10",
-   "entry_price_terms": "Starter · per monthly, Starter is $10 a month with 20,000 predictions…",
+   "entry_price_terms": "Starter · per monthly, Starter is $10 a month with 7,000 predictions…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-13 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial. Starter costs $10 a month plus usage and includes 20,000 predictions a month, then $0.0005 for each prediction beyond that. Standard costs $30 a month plus usage and includes 100,000 predictions a month, then $0.0003 for each prediction beyond that. The listing does not say what counts as one prediction, so we cannot tell how fast a busy store would use up the allowance. We did not install the app, so we do not know the real monthly bill on a live store.",
+   "price_note": "(read 2026-12-23 on apps.shopify.com/ai-autocomplete, charges in USD billed every 30 days) AI Autocomplete has two plans, both with a 30-day free trial. Starter costs $10 a month plus usage and includes 7,000 predictions a month, then $0.0015 for each prediction beyond that. Standard costs $30 a month plus usage and includes 35,000 predictions a month, then $0.0009 for each prediction beyond that. The listing does not say what counts as one prediction, so we cannot tell how fast a busy store would use up the allowance. We did not install the app, so we do not know the real monthly bill on a live store.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-13",
-   "first_observed_at": "2026-11-13"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Aira",
@@ -968,15 +968,15 @@
    "entry_price": "$349",
    "entry_price_terms": "per month for 15,000 (Booster $799 for 50,000)",
    "pricing_status": "public",
-   "price_note": "(re-verified 28 October 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits. Free is $0 with 200 credits, no card required, capped at 20 action columns per grid and 50,000 rows. Growth is $349 a month for 15,000 credits, 30 action columns and 100,000 rows, with a two-way HubSpot integration and inbound integrations like RB2B, Factors and Vector. Booster is $799 for 50,000 credits and 50 action columns, adding curated scraping scripts, a private Slack channel and Salesforce integration. Enterprise is quote-only but publishes a floor most vendors hide: annual billing at $15,000 and above, adding SOC 2 and SSO, priority support, role-based team access and Snowflake pipelines. Annual billing takes 10% off. Two lines in the plan table change the arithmetic and are easy to miss. Credits roll over up to three times the plan allowance on Growth and Booster, and not at all on Free, so a quiet month is banked rather than lost. And a credit is spent only when a data provider returns a valid result -- the pricing FAQ says failed lookups, formula columns and CRM syncs are always free -- so a waterfall that finds nothing costs nothing. The page also contradicts itself twice: the comparison table gives all four tiers 100+ data sources while the Free card says 10+ B2B data sources, and the Growth and Booster cards both promise Unlimited Actions while the same page's table caps action columns per grid at 30 and 50. The step from Free to Growth is still the one to plan for: 200 credits to 15,000 with nothing in between, so the bill goes from nothing to $4,188 a year in one move. Monthly company and people search is metered separately at 2,000 on Free, 15,000 on Growth and 50,000 on Booster. Two things the pricing page does not tell you, both read on 11 September 2026. First, what a credit actually buys: Bitscale's own credit documentation prices a found email or phone number at one to twelve platform credits per successful result, depending on how many providers the waterfall is allowed to try, with an AI enrichment at one to two credits a run and a BitAgent website scrape at one. Calls that come in through the API cost nothing. Second, the free tier runs two meters rather than one, and the account screen shows both: 200 platform credits for enrichment and a separate 2,000 search credits for Find People and Find Companies, each resetting monthly. The upgrade panel inside the product also carries a Growth benefit the plan cards leave out -- three hours a quarter with a GTM engineer -- and states plainly what Free locks: credit rollover, more than 20 action columns per grid, the 100+ providers and the inbound integrations.",
+   "price_note": "(re-verified 23 December 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits. Free is $0 with 200 credits, no card required, capped at 20 action columns per grid and 50,000 rows. Growth is $349 a month for 15,000 credits, 30 action columns and 100,000 rows, with a two-way HubSpot integration and inbound integrations like RB2B, Factors and Vector. Booster is $799 for 50,000 credits and 50 action columns, adding curated scraping scripts, a private Slack channel and Salesforce integration. Enterprise is quote-only but publishes a floor most vendors hide: annual billing at $15,000 and above, adding SOC 2 and SSO, priority support, role-based team access and Snowflake pipelines. Annual billing takes 10% off. Two lines in the plan table change the arithmetic and are easy to miss. Credits roll over up to three times the plan allowance on Growth and Booster, and not at all on Free, so a quiet month is banked rather than lost. And a credit is spent only when a data provider returns a valid result -- the pricing FAQ says failed lookups, formula columns and CRM syncs are always free -- so a waterfall that finds nothing costs nothing. The page also contradicts itself twice: the comparison table gives all four tiers 100+ data sources while the Free card says 10+ B2B data sources, and the Growth and Booster cards both promise Unlimited Actions while the same page's table caps action columns per grid at 30 and 50. The step from Free to Growth is still the one to plan for: 200 credits to 15,000 with nothing in between, so the bill goes from nothing to $4,188 a year in one move. Monthly company and people search is metered separately at 2,000 on Free, 15,000 on Growth and 50,000 on Booster. Two things the pricing page does not tell you, both read on 11 September 2026. First, what a credit actually buys: Bitscale's own credit documentation prices a found email or phone number at one to twelve platform credits per successful result, depending on how many providers the waterfall is allowed to try, with an AI enrichment at one to two credits a run and a BitAgent website scrape at one. Calls that come in through the API cost nothing. Second, the free tier runs two meters rather than one, and the account screen shows both: 200 platform credits for enrichment and a separate 2,000 search credits for Find People and Find Companies, each resetting monthly. The upgrade panel inside the product also carries a Growth benefit the plan cards leave out -- three hours a quarter with a GTM engineer -- and states plainly what Free locks: credit rollover, more than 20 action columns per grid, the 100+ providers and the inbound integrations.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 28 October 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits.",
+     "evidence": "(re-verified 23 December 2026 on bitscale.ai/pricing, extended on 11 September 2026 from inside a free account; every headline figure unchanged since 1 September 2026) The meter is credits.",
      "evidence_excerpt": null,
      "source_url": "https://bitscale.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "annual_lock",
@@ -984,7 +984,7 @@
      "evidence_excerpt": null,
      "source_url": "https://bitscale.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
@@ -992,11 +992,11 @@
      "evidence_excerpt": null,
      "source_url": "https://bitscale.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-28",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -1087,28 +1087,28 @@
    "entry_price": "$0.13",
    "entry_price_terms": "Scale · per member, per month",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-11-26 on apps.shopify.com/recurring-memberships: every plan name and amount unchanged; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month. The first 10 members are free forever, the first 30 days are free, and the listing says there is no flat monthly base fee and no transaction fee. All charges are billed in USD. The listing does not define a member; we read it as each customer enrolled in one of your membership tiers, free tiers included, and that is worth confirming before you put a free tier in front of your whole customer list. Paid tiers collect their fees through Stripe (Stripe is listed under 'Works with', and an October 2024 review says membership fees are refunded through Stripe), so Stripe's own processing fees come on top of the app bill. Shopify's own charge notice in our test store on 17 November 2026 repeated the $0.13 per active member rate with the first 10 active members free and added that these pay-per-use charges will not go over a maximum of $10,000 per month.",
+   "price_note": "(re-read 2026-12-23 on apps.shopify.com/recurring-memberships, where the app is now listed as month13: Memberships & Loyalty, formerly Bold Memberships: the Scale rate is unchanged and the free period now reads 7 days; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month. The first 10 members are free forever, the first 7 days are free (as of 23 Dec 2026), and the listing says there is no flat monthly base fee and no transaction fee. All charges are billed in USD. The listing does not define a member; we read it as each customer enrolled in one of your membership tiers, free tiers included, and that is worth confirming before you put a free tier in front of your whole customer list. Paid tiers collect their fees through Stripe (Stripe is listed under 'Works with', and an October 2024 review says membership fees are refunded through Stripe), so Stripe's own processing fees come on top of the app bill. Shopify's own charge notice in our test store on 17 November 2026 repeated the $0.13 per active member rate with the first 10 active members free and added that these pay-per-use charges will not go over a maximum of $10,000 per month.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "(re-read 2026-11-26 on apps.shopify.com/recurring-memberships: every plan name and amount unchanged; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month.",
-     "evidence_excerpt": "(re-read 2026-11-26 on apps.shopify.com/recurring-memberships: every plan name and amount unchanged; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, …",
+     "evidence": "(re-read 2026-12-23 on apps.shopify.com/recurring-memberships, where the app is now listed as month13: Memberships & Loyalty, formerly Bold Memberships: the Scale rate is unchanged and the free period now reads 7 days; first read 2026-10-05 on the Shopify App Store listing at apps.shopify.com/recurring-memberships, prices in USD) One plan, called Scale: free to install, then $0.13 per member per month.",
+     "evidence_excerpt": "(re-read 2026-12-23 on apps.shopify.com/recurring-memberships, where the app is now listed as month13: Memberships & Loyalty, formerly Bold Memberships: the Scale rate is unchanged and the free perio…",
      "source_url": "https://apps.shopify.com/recurring-memberships",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
-     "evidence": "The first 10 members are free forever, the first 30 days are free, and the listing says there is no flat monthly base fee and no transaction fee.",
+     "evidence": "The first 10 members are free forever, the first 7 days are free (as of 23 Dec 2026), and the listing says there is no flat monthly base fee and no transaction fee.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/recurring-memberships",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-26",
-   "first_observed_at": "2026-11-26"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Bold Subscriptions",
@@ -1771,7 +1771,7 @@
    "entry_price": "$79",
    "entry_price_terms": "Pro · per month, billed monthly in advance through Lemon Squeezy as merchant…",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-11-25 on citeroute.com/pricing with the same four plans, prices, limits and API rates; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day; earlier: read 2026-10-13 in a live browser on those pages and the terms of service dated 10 September 2026) Four plans, billed monthly. Free costs nothing and includes 10 GEO scans a month, one monitored buyer prompt in GEO Radar, a two-domain competitor comparison, 3 watchlist domains, the agent.json studio, a basic score report and community support. Pro is $79 a month with a 14-day trial: unlimited scans, 10 monitored prompts, a five-way competitor benchmark, one verified site with the tracking tag and a dashboard of real AI bot and crawler visits, 20 watchlist domains, an API key for 500 requests a day, history charts and priority support. Agency is $249 a month with a 14-day trial: 50 monitored prompts, 10 verified client sites, unlimited watchlist, white-label PDF reports, an embeddable badge and 10,000 API requests a day. Enterprise is custom. API calls beyond the daily plan limit are charged per call: $0.02 for a GEO score, $0.01 for a verification and $0.05 for AI-traffic data. The terms say Lemon Squeezy is the merchant of record and handles VAT and sales tax, subscriptions renew monthly until cancelled, you keep access to the end of the paid month after cancelling, and a full refund can be requested within 14 days of the initial purchase. CiteRoute operates from Kigali, Rwanda, under Rwandan law. Read 18 November 2026, the plans and prices were unchanged; the Free card lists daily automated re-scans as not included, while Pro and Agency include them, and in our test that day the scan page said it rescans every 7 days. The home page now also offers citation probes that check where a domain is cited, with source URLs. In our test the probe was unreliable: it scored 92/100 'Verified Citation' on an answer that said 'I don't have verified information'.",
+   "price_note": "(read 2026-12-23 on citeroute.com/pricing; read 2026-11-18 on citeroute.com/pricing and the home page and in our own test that day; earlier: read 2026-10-13 in a live browser on those pages and the terms of service dated 10 September 2026) Four plans, billed monthly, as of 23 Dec 2026. Free costs nothing and includes 10 live AI crawl and retrieval readiness audits a month, one Google AI Overviews check, one buyer prompt in GEO Radar checked weekly, a two-domain competitor comparison, 3 watchlist domains, the agent.json studio, a shareable scorecard and community support. Pro is $79 a month with a 14-day trial: unlimited audits, 10 monitored prompts checked three times a week, a five-way competitor benchmark, one verified site with edge AI bot telemetry, 20 watchlist domains, an API key for 500 requests a day and priority support. Agency is $299 a month with a 14-day trial: 40 monitored prompts, 10 verified client sites, unlimited watchlist, a white-label client workspace with PDF reports, webhook alerts and 10,000 API requests a day. Enterprise is custom. API calls beyond the daily plan limit are charged per call: $0.02 for a GEO score, $0.01 for a verification and $0.05 for AI-traffic data. The terms say Lemon Squeezy is the merchant of record and handles VAT and sales tax, subscriptions renew monthly until cancelled, you keep access to the end of the paid month after cancelling, and a full refund can be requested within 14 days of the initial purchase. CiteRoute operates from Kigali, Rwanda, under Rwandan law. On 18 November 2026 the Free card listed daily automated re-scans as not included, and in our test that day the scan page said it rescans every 7 days; the pricing page read on 23 December 2026 does not mention daily re-scans. The home page now also offers citation probes that check where a domain is cited, with source URLs. In our test the probe was unreliable: it scored 92/100 'Verified Citation' on an answer that said 'I don't have verified information'.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -1779,12 +1779,12 @@
      "evidence_excerpt": null,
      "source_url": "https://www.citeroute.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-25"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-25",
-   "first_observed_at": "2026-11-25"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Claap",
@@ -2660,11 +2660,11 @@
    "category": "E-commerce",
    "domain": "ecomxray.io",
    "review_url": "https://aibuildermarketplace.com/b2b/ecomxray-review/",
-   "from_price_usd_mo": 29.0,
-   "entry_price": "$29",
-   "entry_price_terms": "Pro · per month for in-place product editing, SEO fields and automatic…",
-   "pricing_status": "public",
-   "price_note": "(re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers. Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a revenue rank for top products. Pro is $29 a month, with a 14-day free trial. It carries everything in Free plus editing product name, description and price in place, SEO fields with automatic URL redirects, publishing to channels and managing collections. There is also a full product activity log, and a Chrome extension showing stock value and editing on your storefront product pages. There is no annual rate on the listing. All charges are billed in USD and recur every 30 days. Developer aMemory ApS, Ellegardvej 36, Sonderborg, Denmark; the app launched 20 July 2026 and, four months on, still carries a 0.0 rating from zero reviews. The listing's own summary bullets put in-place editing and the audit log among the app's five headline features without marking them Pro, which is the one place the listing reads as more generous than the plan table it sits above.",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "see_details",
+   "price_note": "(re-checked 22 December 2026: the Shopify App Store listing says the app is not currently available, so neither plan can be started there; the vendor's own site still showed $29 a month for Pro that day) (re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers. Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a revenue rank for top products. Pro is $29 a month, with a 14-day free trial. It carries everything in Free plus editing product name, description and price in place, SEO fields with automatic URL redirects, publishing to channels and managing collections. There is also a full product activity log, and a Chrome extension showing stock value and editing on your storefront product pages. There is no annual rate on the listing. All charges are billed in USD and recur every 30 days. Developer aMemory ApS, Ellegardvej 36, Sonderborg, Denmark; the app launched 20 July 2026 and, four months on, still carries a 0.0 rating from zero reviews. The listing's own summary bullets put in-place editing and the audit log among the app's five headline features without marking them Pro, which is the one place the listing reads as more generous than the plan table it sits above.",
    "flags": [
     {
      "flag": "free_tier",
@@ -2672,11 +2672,11 @@
      "evidence_excerpt": "Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a…",
      "source_url": "https://apps.shopify.com/ecomxray",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-21"
+     "verified_at": "2026-12-22"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-21",
+   "price_verified_at": "2026-12-22",
    "first_observed_at": null
   },
   {
@@ -3416,23 +3416,23 @@
    "category": "Growth & Revenue",
    "domain": "flocksy.com",
    "review_url": "https://aibuildermarketplace.com/b2b/flocksy-review/",
-   "from_price_usd_mo": 1199.0,
-   "entry_price": "$1,199",
-   "entry_price_terms": "2 hours a day · per month billed annually",
+   "from_price_usd_mo": 3099.0,
+   "entry_price": "$3,099",
+   "entry_price_terms": "Standard pod · per month, billed monthly, with 84 shared monthly hours",
    "pricing_status": "public",
-   "price_note": "Flat monthly plans priced by dedicated creative hours per business day: $1,199/mo for 2h/day, $1,699 (3h/day), $2,199 (4h/day), $2,599 (5h/day), $2,999 (6h/day), $3,399 (7h/day) and $3,799/mo for 8h/day, each billed annually and shown per month (re-verified 2026-09-23 and again 2026-11-16; every annual and monthly rate from 2 to 8 hours unchanged since 3 September and the annual ones since 6 August; the monthly ladder runs $1,699 to $5,899 a month, and the quarterly toggle is marked \"Save 17%+\" against \"Save 29%+\" for annual). Plans start at 2 daily hours and, since our 16 November reading, scale to 10: $4,199 a month annually ($6,599 monthly) for 9 hours and $4,599 ($7,299) for 10, with custom teams beyond that; month-to-month costs more — on the 4h/day plan Flocksy prices annual billing as saving $10,800/yr versus monthly. The pricing page carries a 14-day money-back guarantee (the terms of service, last updated 13 November 2025, say the refund is minus processing fees and at Flocksy's discretion), says plan switches take effect on the next billing cycle, and lists every plan as \"No contracts\" and \"Cancel anytime\" beside the annual billing.",
+   "price_note": "(read 23 December 2026 on flocksy.com/pricing) One published plan: the Standard pod at $3,099 a month, billed monthly, with 84 shared monthly hours and a team of six (designer, video editor, illustrator, motion designer, Art Director, Production Coordinator); art direction and production coordination do not use your hours. Flocksy calls it a starting point and confirms hours and price on a consultation call. Quarterly or annual commitments lower the rate, but no figure is published. Unused hours roll over for 30 days, new clients have a 14-day money-back guarantee, and an optional Creative Director is priced on the call.",
    "flags": [
     {
      "flag": "annual_lock",
-     "evidence": "Plans start at 2 daily hours and, since our 16 November reading, scale to 10: $4,199 a month annually ($6,599 monthly) for 9 hours and $4,599 ($7,299) for 10, with custom teams beyond that; month-to-month costs more — on the 4h/day plan Flocksy prices annual billing as saving $10,800/yr versus monthly.",
-     "evidence_excerpt": "Plans start at 2 daily hours and, since our 16 November reading, scale to 10: $4,199 a month annually ($6,599 monthly) for 9 hours and $4,599 ($7,299) for 10, with custom teams beyond that; month-to-…",
+     "evidence": "Quarterly or annual commitments lower the rate, but no figure is published.",
+     "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-16",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
@@ -3659,20 +3659,20 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-10-27, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits ($0.56 each), Startup $55 for 100 credits ($0.54) and Agency $127 for 250 credits ($0.51). Bulk pricing is on request and signing up gives 20 free credits. Credits measure work, not leads: one credit starts a search and one more is charged for every filtered result, so a search that returns 20 matching businesses costs 21 credits. The vendor also states that unused credits carry a 50% bonus when its 2.0 app ships. Mind the URL — the price list lives at /buy-credits/ while the /pricing link 404s, which is how we had this down as unpriced until now. One rounding note: the page prints $0.54 per credit for the Startup pack, but $55 for 100 credits is $0.55 — their own figure is a cent optimistic.",
+   "price_note": "(re-verified 2026-12-23, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits ($0.56 each), Startup $55 for 100 credits ($0.54) and Agency $127 for 250 credits ($0.51). Bulk pricing is on request and signing up gives 20 free credits. Credits measure work, not leads: one credit starts a search and one more is charged for every filtered result, so a search that returns 20 matching businesses costs 21 credits. The vendor also states that unused credits carry a 50% bonus when its 2.0 app ships. Mind the URL — the price list lives at /buy-credits/ while the /pricing link 404s, which is how we had this down as unpriced until now. One rounding note: the page prints $0.54 per credit for the Startup pack, but $55 for 100 credits is $0.55 — their own figure is a cent optimistic.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(re-verified 2026-10-27, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits ($0.56 each), Startup $55 for 100 credits ($0.54) and Agency $127 for 250 credits ($0.51).",
-     "evidence_excerpt": "(re-verified 2026-10-27, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits (…",
+     "evidence": "(re-verified 2026-12-23, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits ($0.56 each), Startup $55 for 100 credits ($0.54) and Agency $127 for 250 credits ($0.51).",
+     "evidence_excerpt": "(re-verified 2026-12-23, read on their own buy-credits page; every amount unchanged since 12 August) Pay-as-you-go credit packs, bought once rather than subscribed to: Freelancer $28 for 50 credits (…",
      "source_url": "https://grapeleads.com/buy-credits/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-27"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-27",
-   "first_observed_at": "2026-10-27"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Grapevine",
@@ -5752,7 +5752,7 @@
    "entry_price": "$108",
    "entry_price_terms": "Basic · per year, First-year price billed today on annual billing",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-14 on optinmonster.com/pricing, US dollars) OptinMonster sells four plans, billed yearly by default. Basic is $108 billed today and renews at $210 a year, for 1 site and 2,500 campaign impressions. Plus is $288 billed today and renews at $570 a year, for up to 2 sites and 10,000 impressions, and adds A/B testing and device targeting. Pro is $348 billed today and renews at $870 a year, for up to 3 sites and 25,000 impressions, and adds exit-intent, countdown timers and webhooks. Growth is $588 billed today and renews at $1,470 a year, for up to 5 sites and 100,000 impressions, and adds geolocation targeting, coupon wheel campaigns and eCommerce integrations. The page says all renewals are at full price and that every plan has a 14-day money-back guarantee. It also offers a free trial with 500 impression credits. It states annual plans cost 50% less than monthly ones but shows no monthly prices. An earlier read on 25 Oct 2026 showed higher first-year prices for Plus, Pro and Growth, so the first-year prices move.",
+   "price_note": "(read 2026-12-23 on optinmonster.com/pricing, US dollars) As of 23 Dec 2026 OptinMonster sells four plans, billed yearly by default. Basic is $108 billed today and renews at $210 a year, for 1 site and 2,500 campaign impressions. Plus is $324 billed today and renews at $570 a year, for up to 2 sites and 10,000 impressions, and adds A/B testing and device targeting. Pro is $444 billed today and renews at $870 a year, for up to 3 sites and 25,000 impressions, and adds exit-intent, countdown timers and webhooks. Growth is $804 billed today and renews at $1,470 a year, for up to 5 sites and 100,000 impressions, and adds geolocation targeting, coupon wheel campaigns and eCommerce integrations. The page says all renewals are at full price and that every plan has a 14-day money-back guarantee. It also offers a free trial with 500 impression credits. It states annual plans cost 50% less than monthly ones but shows no monthly prices. The first-year prices for Plus, Pro and Growth were lower when we read the page on 14 November 2026, so they move.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -5760,7 +5760,7 @@
      "evidence_excerpt": null,
      "source_url": "https://optinmonster.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-14"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "renewal_jump",
@@ -5768,12 +5768,12 @@
      "evidence_excerpt": null,
      "source_url": "https://optinmonster.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-14"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-14",
-   "first_observed_at": "2026-11-14"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "OPTIS Product Options",
@@ -7319,22 +7319,30 @@
    "review_url": "https://aibuildermarketplace.com/b2b/riibase-crm-review/",
    "from_price_usd_mo": 9.9,
    "entry_price": "$9.90",
-   "entry_price_terms": "Starter · flat monthly price for up to 5 users, 500 records and 5,000 AI credits",
+   "entry_price_terms": "Starter · flat monthly price for up to 5 users, 5,000 records and 5,000 AI credits",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat. Starter is $9.90 a month for up to 5 users, 500 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 5,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits. A banner calls these prices a price drop with the promotion ending in December 2026, and a second banner offers 25% off all plans with the code WELCOME25 before 31 December 2026; the page does not say whether the two combine or what the prices become afterwards. There is a 10-day free trial without a credit card. No annual price is shown, and no price for extra AI credits.",
+   "price_note": "(read 2026-12-23 on riibase.com/pricing; dollar amounts, the page does not name the currency) Riibase prices its CRM per team, not per seat. Starter is $9.90 a month for up to 5 users, 5,000 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 10,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits (as of 23 Dec 2026). A banner offers 25% off all plans with the code WELCOME25 before 31 December 2026. All plans show 7 days free. The page also says Free forever plan, no credit card required, but shows no free plan card or limits, and we have not tested a free plan. No annual price is shown, and no price for extra AI credits.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Starter is $9.90 a month for up to 5 users, 500 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 5,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits.",
-     "evidence_excerpt": "Starter is $9.90 a month for up to 5 users, 500 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 5,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 …",
+     "evidence": "Starter is $9.90 a month for up to 5 users, 5,000 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 10,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to 30 users, unlimited records and 25,000 AI credits (as of 23 Dec 2026).",
+     "evidence_excerpt": "Starter is $9.90 a month for up to 5 users, 5,000 records and 5,000 AI credits; Pro is $19.90 a month for up to 15 users, 10,000 records and 15,000 AI credits; Enterprise is $59.90 a month for up to …",
      "source_url": "https://www.riibase.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-23"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "The page also says Free forever plan, no credit card required, but shows no free plan card or limits, and we have not tested a free plan.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.riibase.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
-   "first_observed_at": "2026-10-23"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Riverside",
@@ -7627,15 +7635,15 @@
    "category": "E-commerce",
    "domain": "apps.shopify.com",
    "review_url": "https://aibuildermarketplace.com/b2b/section-store-review/",
-   "from_price_usd_mo": 15.0,
-   "entry_price": "$15",
-   "entry_price_terms": "Section Store Plus · Plus $15 a month on the Shopify App Store listing, read 25 November 2026",
+   "from_price_usd_mo": 20.0,
+   "entry_price": "$20",
+   "entry_price_terms": "Section Store Plus · Plus $20 a month on the Shopify App Store listing, read 23 December 2026",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-25 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test). Section Store Plus: $15 a month, flat price with no share of your sales, 14 day free trial. Charges are billed every 30 days.",
+   "price_note": "(read 2026-12-23 on apps.shopify.com/section-factory, USD) Section Store: free to install, free sections, premium sections for a one time charge (about $9 each in our test). Section Store Plus: $20 a month as of 23 Dec 2026, flat price with no share of your sales, 14 day free trial. Charges are billed every 30 days.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-25",
-   "first_observed_at": "2026-11-25"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "Securify",
@@ -7811,9 +7819,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/sellproof-review/",
    "from_price_usd_mo": null,
    "entry_price": "€39",
-   "entry_price_terms": "Early access · one time, VAT included, no subscription, on the vendor page read…",
+   "entry_price_terms": "Early access · one-off, VAT included, no subscription, on the vendor page read 22 December 2026",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-22 on the vendor page sellproof.setuplabco.com, euros, VAT included) One licence, one time payment, no subscription. Early access price EUR 39, regular price EUR 49. Checkout runs through Lemon Squeezy and the licence key arrives by email. Early buyers get every future update free. 14 day refund if it does not run or connect. A free demo with sample data is available. A free Meta developer account is needed. SellProof gave us a free review licence on 5 November 2026; we have not used it.",
+   "price_note": "(read 2026-12-22 on the vendor page sellproof.setuplabco.com, euros, VAT included) One licence, one time payment, no subscription. Early access price EUR 39, regular price EUR 49. Checkout runs through Lemon Squeezy and the licence key arrives by email. Early buyers get every future update free. 14 day refund only if it does not run or connect and the vendor cannot fix it. A free demo with sample data is available. A free Meta developer account is needed. SellProof gave us a free review licence on 5 November 2026; we have not used it.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-12-22",
@@ -7908,7 +7916,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Starter Transactional · Starter Transactional billed monthly, 50,000 emails a month…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-06 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email. Starter costs $9 a month for transactional email or $19 a month for marketing email and includes 50,000 emails a month and 25 verified domains. Scale costs $39 a month for either type and includes 200,000 emails a month and 100 verified domains, plus priority support. Annual billing is 10% off twelve monthly payments: $97.20 a year for Starter Transactional, $205.20 for Starter Marketing and $421.20 for Scale. Every To, Cc and Bcc address counts as one email, and there are no automatic overage charges: once the monthly allowance is used, further sends are rejected until the next month or until you move to a larger plan. There is no free plan; new workspaces get a trial of 100 deliveries to your own account email or a test address. Plans are billed in USD, and stablecoins (USDC) are accepted on every plan.",
+   "price_note": "(read 2026-12-23 on sendhq.cc/pricing) SendHQ sells an email API in two plans, each for transactional or for marketing email. Starter costs $9 a month for transactional email or $19 a month for marketing email and includes 50,000 emails a month and 25 verified domains. Scale costs $39 a month for either type and includes 200,000 emails a month and 100 verified domains, plus priority support. Annual billing is 10% off twelve monthly payments: $97.20 a year for Starter Transactional, $205.20 for Starter Marketing and $421.20 for Scale. Every To, Cc and Bcc address counts as one email, and there are no automatic overage charges: once the monthly allowance is used, further sends are rejected until the next month or until you move to a larger plan. As of 23 Dec 2026 there is no free plan and no free sending allowance: you can create an account, verify a domain and create an API key before paying, but no email is sent until a plan is active. Our 2 November 2026 test ran on an unpaid integration trial that showed 100 recipient deliveries. Plans are billed in USD, and stablecoins (USDC) are accepted on every plan.",
    "flags": [
     {
      "flag": "annual_lock",
@@ -7916,12 +7924,12 @@
      "evidence_excerpt": null,
      "source_url": "https://sendhq.cc/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-06"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-06",
-   "first_observed_at": "2026-11-06"
+   "price_verified_at": "2026-12-23",
+   "first_observed_at": "2026-12-23"
   },
   {
    "name": "SEO Space",
@@ -8812,15 +8820,15 @@
    "entry_price": "$12",
    "entry_price_terms": "per user per month on monthly billing ($11 annual)",
    "pricing_status": "public",
-   "price_note": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26 and 2026-11-27) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card. The paid All Inclusive Plan is priced per user in graduated bands: the visible table labels them 'First 1-25 users', 'Next 26-75', 'Next 76-125', 'Next 126-250' and 'Next 251-1000', so each rate applies to the seats inside its band. Monthly billing: $12, $11, $9, $7 and $6 per user a month; annual billing: $11, $10, $8, $6 and $5. More than 1,000 users is a custom plan. Two add-ons sit outside the plan at $250 a month each: Single Sign-On (Okta, Microsoft Entra ID, Google Workspace or any SAML/OIDC provider) and Directory Sync via SCIM, which requires the SSO add-on. Sign-in with Google and Microsoft accounts is included in the plan. A 30-day free trial needs no credit card, data migration is done free of charge, and 501(c)(3) or similar nonprofits get 50% off.",
+   "price_note": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26, 2026-11-27 and 2026-12-23) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card. The paid All Inclusive Plan is priced per user in graduated bands: the visible table labels them 'First 1-25 users', 'Next 26-75', 'Next 76-125', 'Next 126-250' and 'Next 251-1000', so each rate applies to the seats inside its band. As of 23 Dec 2026, monthly billing: $12, $11, $9, $8 and $7 per user a month; annual billing: $11, $10, $8, $7 and $6. More than 1,000 users is a custom plan. Two add-ons sit outside the plan at $250 a month each: Single Sign-On (Okta, Microsoft Entra ID, Google Workspace or any SAML/OIDC provider) and Directory Sync via SCIM, which requires the SSO add-on. Sign-in with Google and Microsoft accounts is included in the plan. A 30-day free trial needs no credit card, data migration is done free of charge, and 501(c)(3) or similar nonprofits get 50% off.",
    "flags": [
     {
      "flag": "per_seat",
-     "evidence": "Monthly billing: $12, $11, $9, $7 and $6 per user a month; annual billing: $11, $10, $8, $6 and $5.",
+     "evidence": "As of 23 Dec 2026, monthly billing: $12, $11, $9, $8 and $7 per user a month; annual billing: $11, $10, $8, $7 and $6.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
@@ -8828,27 +8836,27 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "annual_lock",
-     "evidence": "Monthly billing: $12, $11, $9, $7 and $6 per user a month; annual billing: $11, $10, $8, $6 and $5.",
+     "evidence": "As of 23 Dec 2026, monthly billing: $12, $11, $9, $8 and $7 per user a month; annual billing: $11, $10, $8, $7 and $6.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26 and 2026-11-27) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card.",
-     "evidence_excerpt": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26 and 2026-11-27) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organiza…",
+     "evidence": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26, 2026-11-27 and 2026-12-23) There is a Free Forever plan at $0 with the V/TO, Accountability Chart, Organizational Checkup and Mastery (EOS learning for the whole team), no time limit and no card.",
+     "evidence_excerpt": "(read 2026-08-21 in Success.co's structured data on success.co/pricing, re-read 2026-09-08, 2026-09-26, 2026-11-27 and 2026-12-23) There is a Free Forever plan at $0 with the V/TO, Accountability Cha…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-27",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-08-21"
   },
   {
@@ -10075,19 +10083,19 @@
    "category": "Growth & Revenue",
    "domain": "whatconverts.com",
    "review_url": "https://aibuildermarketplace.com/b2b/whatconverts-review/",
-   "from_price_usd_mo": 30.0,
-   "entry_price": "$30",
-   "entry_price_terms": "a month (single account), includes $30/mo usage credit",
+   "from_price_usd_mo": 40.0,
+   "entry_price": "$40",
+   "entry_price_terms": "per month (single account, $480 billed annually)",
    "pricing_status": "public",
-   "price_note": "(re-verified 25 September 2026 and again 18 November 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one. Single account: Call Tracking $30 a month, Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit. Agency, on the second tab, is three plans rather than one, all with unlimited accounts: Plus $500 a month with $250 of credit, Pro $800 with $300, Elite $1,250 with $400. Every tier carries a 14-day free trial. Past the included credit, the comparison table on the same page prints the usage rates: on the single-account plans additional local numbers $2.50 each, local minutes 4.5 cents each, toll-free numbers $3.50 each and toll-free minutes 6.5 cents each, dropping on the agency plans to $1.75, 4 cents, $3.00 and 6 cents; inbound texts are 3 cents, call transcription 2 cents a minute and white label $50 a month on every tier. The same table puts the included allowance at up to 148 phone call leads on each single-account plan and up to 300 forms, chats and transactions on Plus, Pro and Elite (none on Call Tracking), and at 1,908, 2,325 and 3,158 calls and 2,500, 3,000 and 4,000 other leads on the three agency plans. The billing FAQ adds that minutes are rounded up to the full minute and that a busy or no-answer call still counts once it connected to the tracking number. The billing FAQ in the help center (read 18 November 2026) adds PCI Redaction at $0.01 a minute as a further add-on and counts phone numbers, including disabled numbers, against the usage credit.",
+   "price_note": "(read 23 December 2026 on whatconverts.com/pricing) Two ladders behind one toggle, and the page opens on the single-account one. Single account: Call Tracking $40 a month ($480 billed annually), Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit. Agency, on the second tab, is three plans rather than one, all with unlimited accounts: Plus $500 a month with $250 of credit, Pro $800 with $300, Elite $1,250 with $400. Every tier carries a 14-day free trial. Past the included credit, the comparison table on the same page prints the usage rates: on the single-account plans additional local numbers $2.50 each, local minutes 4.5 cents each, toll-free numbers $3.50 each and toll-free minutes 6.5 cents each, dropping on the agency plans to $1.75, 4 cents, $3.00 and 6 cents; inbound texts are 3 cents, call transcription 2 cents a minute, Form, Chat and Transaction Tracking 10 cents each on the plans that have it, and white label $50 a month on every tier. The same table puts the included allowance at up to 148 phone call leads on each single-account plan and up to 300 forms, chats and transactions on Plus, Pro and Elite (none on Call Tracking), and at 1,908, 2,325 and 3,158 calls and 2,500, 3,000 and 4,000 other leads on the three agency plans. The billing FAQ adds that minutes are rounded up to the full minute and that a busy or no-answer call still counts once it connected to the tracking number. The billing FAQ in the help center (read 18 November 2026) adds PCI Redaction at $0.01 a minute as a further add-on and counts phone numbers, including disabled numbers, against the usage credit.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "Single account: Call Tracking $30 a month, Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit.",
-     "evidence_excerpt": "Single account: Call Tracking $30 a month, Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30…",
+     "evidence": "Single account: Call Tracking $40 a month ($480 billed annually), Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attribution) — each including $30 of monthly usage credit.",
+     "evidence_excerpt": "Single account: Call Tracking $40 a month ($480 billed annually), Plus $60 (forms, chat, ecommerce), Pro $100 (HIPAA, call flows, report builder), Elite $160 (customer journey, multi-click attributio…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2026-12-23"
     },
     {
      "flag": "addons_extra",
@@ -10095,11 +10103,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2026-12-23"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
+   "price_verified_at": "2026-12-23",
    "first_observed_at": null
   },
   {
