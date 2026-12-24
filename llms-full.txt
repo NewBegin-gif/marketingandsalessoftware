@@ -412,7 +412,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/code-bulk-discounts-review.html
 - Hands-on: tested by us on 2026-11-16. Measured 2026-11-16: Vendor claim "Generate 500 lifetime codes". What we saw: The Free plan card says so and the generator form said Free codes remaining: 500 of 500 before the run of 20 codes. The counter after the run was…
 - Verdict: Code Bulk Discounts: Two plans, billed in USD every 30 days. Read the free plan's number twice, because the word doing the work is 'lifetime'.
-- Price: (prices read 2026-09-06 on apps.shopify.com/code-bulk and re-verified there on 2026-10-31, unchanged) Two plans, billed in USD every 30 days. Free costs nothing and covers 500 lifetime codes with CSV export.
+- Price: (prices read 2026-09-06 on apps.shopify.com/code-bulk and re-read there on 2026-12-24, when the plans had changed) Two plans, billed in USD; recurring and usage-based charges are billed every 30 days. Free is $0 a month plus usage charges: it covers up to 500 codes for the life of the store, with CSV export, and after that you buy codes in bundles as needed, $1.99 for a 500-code bundle or $5.99 for a 2,500-code…
 
 ## Cognism
 - Review: https://marketingandsalessoftware.com/cognism-review.html
@@ -454,7 +454,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/datahawk-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: DataHawk: The terms describe monthly and annual subscriptions, a free version and a 14-day free trial.
-- Price: (read 2026-11-05 on datahawk.co/pricing) DataHawk does not publish a price. The pricing page says "Custom pricing available with annual plans tailored to your business", with a Start for Free button, and the documentation (read by Codex on 15 October 2026) splits the price into a platform base plus Account Analytics and Digital Shelf Analytics.
+- Price: (read 2026-11-05 on datahawk.co/pricing) DataHawk's documentation lists Standard at $299 a month and Growth at $599 a month, with Enterprise on custom pricing (read 24 December 2026). Standard covers up to 100K units sold a year, 50 tracked products, 50 organic keywords and 3 users; Growth up to 500K units, 200 products, 200 keywords and 10 users.
 
 ## Diginius
 - Review: https://marketingandsalessoftware.com/diginius-review.html
@@ -471,7 +471,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Dondy
 - Review: https://marketingandsalessoftware.com/dondy-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Dondy: The listing shows four tiers, Free, Pro at $6.99 a month, Power Automation at $79.99 and Elite at $159.99. The free plan is a chat button.
+- Verdict: Dondy: The listing shows four tiers, Free, Pro at $6.99 a month, Power Automation at $79.99 and Elite at $159.99. The rest is Meta's rulebook, not Dondy's.
 - Price: (read 2026-11-17 on apps.shopify.com/dondy-marketing-ai, listed as “Dondy: WhatsApp Marketing+Chat”, and in our own test session on 17 November 2026) The listing shows four tiers, Free, Pro at $6.99 a month, Power Automation at $79.99 and Elite at $159.99, and the plan screen inside the app adds a fifth, Ultimate at $299 a month. Each paid listing tier has a 7 day free trial, and every listing amount is unchanged…
 
 ## Drip
@@ -892,7 +892,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/klap-review.html
 - Hands-on: tested by us on 2026-10-29. Measured 2026-10-29: Create shorts estimated ~7, but the result is Shorts 4; the clip counter increases by 4.
 - Verdict: Klap, Basic: 100 clips a month, $14.50 a month billed yearly ($174 a year) or $29 month to month. The cheap price is the yearly one.
-- Price: (read 2026-11-17 on klap.app/pricing, US dollars) Three plans, each with AI clipping, captions, scheduling and analytics. Basic: 100 clips a month, $14.50 a month billed yearly ($174 a year) or $29 month to month.
+- Price: (read 2026-12-24 on klap.app/pricing, US dollars) Three plans, each with AI clipping, captions, scheduling and analytics. Basic: 100 clips a month, $14.50 a month billed yearly ($174 a year) or $29 month to month.
 
 ## Koala Bundles
 - Review: https://marketingandsalessoftware.com/koala-bundles-review.html
@@ -975,8 +975,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## lemlist
 - Review: https://marketingandsalessoftware.com/lemlist-review.html
 - Hands-on: tested by us on 2026-10-24. Measured 2026-10-24: The CSV import recognised all six of our columns: email, first and last name, company name, and our test ID and amount as 'Campaign variable', each with a 'Don't overwrite' option. Both leads were imported…
-- Verdict: lemlist: No free plan, 14-day trial. The Multichannel plan is priced per user and contact data is a paid credit add-on.
-- Price: (re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) No free plan, 14-day trial. Email is $69/month, or $55/month on yearly billing, covering unlimited users and 50,000 emails a month.
+- Verdict: lemlist: €29 a month (€21 yearly) for 100 signals. The Multichannel plan is priced per user and contact data is a paid credit add-on.
+- Price: (re-verified 2026-10-05 on www.lemlist.com/en/pricing; euros from a Dutch exit, the same numerals the earlier dollar reading carried — check your own checkout) 14-day trial, then a free Freemium plan that cannot send campaigns. Email is $69/month, or $55/month on yearly billing, covering unlimited users and 50,000 emails a month.
 
 ## Lensmor
 - Review: https://marketingandsalessoftware.com/lensmor-review.html
@@ -1065,7 +1065,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## MarketerHire
 - Review: https://marketingandsalessoftware.com/marketerhire-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: MarketerHire: No rates are published on the pricing page or in the FAQ. Right when a great marketer would pay for themselves, wrong as a budget stopgap.
+- Verdict: MarketerHire: The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026).
 - Price: (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026). The pricing page and the separate FAQ page print no rates.
 
 ## Marketing 360
@@ -1138,7 +1138,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/notify-me-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Notify me via:". What we saw: In the unsaved theme preview a Notify me button took the place of Buy it now on the sold out product after the embed was switched on, about 3 minutes after…
 - Verdict: Notify Me: Preorders above the plan limit are $0.20 each and $0.15 on Standard. If your catalog rarely goes out of stock, you won't see much return.
-- Price: (read 2026-11-17 on the Shopify App Store listing at apps.shopify.com/preorder-back-in-stock, where the older address apps.shopify.com/back-in-stock-notifications now redirects, and in our own test on a development store the same day; earlier reads 2 and 23 September 2026) Four tiers on the listing: Lite free, Kickstart $9.90 a month or $79.21 a year, Starter $19.90 or $159.23 a year and Standard $39.90 or…
+- Price: (read 2026-12-24 on notify-me.io/pricing and on the Shopify App Store listing at apps.shopify.com/preorder-back-in-stock; earlier reads 2 and 23 September and 17 November 2026) Lite is free. Starter is $19.90 a month or $191.04 a year and Standard $39.90 or $383.04 a year.
 
 ## Nutshell
 - Review: https://marketingandsalessoftware.com/nutshell-review.html
@@ -1203,8 +1203,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## PageFly
 - Review: https://marketingandsalessoftware.com/pagefly-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "1 published slot". What we saw: The listing gives Free 1 published slot (1 page or 1 section) and 10 AI credits per month. In our test (18 Nov 2026) the app pop-up showed Free with 1 page…
-- Verdict: PageFly: $0, 1 published page or section, 10 AI credits a month, 320+ templates, demo dashboard, no card. The price depends on how many pages you publish.
-- Price: (read 2026-11-17 on pagefly.io/pages/pricing and apps.shopify.com/pagefly, US dollars, billed monthly unless stated) Free: $0, 1 published page or section, 10 AI credits a month, 320+ templates, demo dashboard, no card. Builder: $24 a month for 5 pages or sections and 80 AI credits; the website says the price moves with a slot slider and the App Store lists $5 per 5 extra pages or sections.
+- Verdict: PageFly, Free: $0, 1 published page or section, 10 AI credits a month, 320+ templates, analytics for that one page, no card.
+- Price: (read 2026-11-17 on pagefly.io/pages/pricing and apps.shopify.com/pagefly, US dollars, billed monthly unless stated) Free: $0, 1 published page or section, 10 AI credits a month, 320+ templates, analytics for that one page, no card. Builder: $24 a month for 5 pages or sections and 80 AI credits; the website says the price moves with a slot slider and the App Store lists $5 per 5 extra pages or sections.
 
 ## PagePulse
 - Review: https://marketingandsalessoftware.com/pagepulse-review.html
@@ -1221,7 +1221,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## PartnerStack
 - Review: https://marketingandsalessoftware.com/partnerstack-review.html
 - Hands-on: tested by us on 2026-08-26
-- Verdict: PartnerStack publishes three plans, Launch, Growth and Enterprise. A record in the Partner API's customers endpoint is a tracked click, not a signup.
+- Verdict: PartnerStack: Only the self-serve Spark option has a public price. A record in the Partner API's customers endpoint is a tracked click, not a signup.
 - Price: (read 2026-08-26 on partnerstack.com/pricing; re-verified unchanged 2026-12-12 together with the SaaS Agreement) Only the self-serve Spark option has a public price: $0 a month plus a 10% processing fee on the commissions you pay out, without recruiting from the PartnerStack Network (read 24 December 2026). The three main plans have none.
 
 ## Pecan AI
@@ -1240,7 +1240,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/pinbee-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: PinBee has a free plan with no time limit and no account. It works on desktop browsers only, and the free plan scans four pages per search.
-- Price: (read 2026-11-10 on pinbee.net) PinBee has a free plan with no time limit and no account, and PinBee Pro on three plans: $9 a month, $49 a year (the page says that is $4.08 a month) or $99 once for a lifetime licence. The yearly plan starts with a 3-day free trial and the page says you are not charged if you cancel before it ends; monthly and lifetime have no trial.
+- Price: (read 2026-11-10 on pinbee.net) PinBee has a free plan with no time limit and no account, and PinBee Pro on three plans: $9 a month, $49 a year (the page says that is $4.08 a month) or $99 once for a lifetime licence. The yearly plan starts with a 1-day free trial (read 24 December 2026) and the page says you are not charged if you cancel before it ends; monthly and lifetime have no trial.
 
 ## Pingtree
 - Review: https://marketingandsalessoftware.com/pingtree-review.html
@@ -1264,7 +1264,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/pixasocial-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Pixasocial sells one suite in four sizes. The pricing is in flux: the plans, names and amounts had changed between our reads in October and November 2026.
-- Price: (read 2026-11-04 on app.pixasocial.com/pricing; prices shown in euros for Germany, tax added at checkout) Pixasocial sells one suite in four sizes. Start costs €29.99 a month, with an opening price of €21.08 a month for the first 3 months, or €299.90 a year on annual billing (€24.99 a month); it includes the audience models, the studio for images, posters and decks, AI image and voice, short hook videos,…
+- Price: (read 2026-12-24 on app.pixasocial.com/pricing; US dollars, tax added at checkout) Pixasocial sells one suite in four sizes. Start costs $49 a month, with an opening price of $39 a month for the first 3 months, or $490 a year on annual billing; it includes the audience models, the studio for images, posters and decks, AI image and voice, short hook videos, captions, AI chat and 300 posts a month across 14 networks.
 
 ## Pixel Union
 - Review: https://marketingandsalessoftware.com/pixel-union-review.html
@@ -1276,7 +1276,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/platmart-bulk-price-editor-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Platmart Bulk Price Editor, Free: 2 sales and 1 price update a month, 100 products per sale or update. We changed only one product with three variants.
-- Price: (read 2026-12-23 on apps.shopify.com/fast-bulk-price-editor, US dollars, billed through Shopify every 30 days) Free: 2 sales and 1 price update a month, 100 products per sale or update. Basic: $14.99 a month or $134 a year, unlimited sales and price updates, 25K products, scheduled sales.
+- Price: (read 2026-12-23 on apps.shopify.com/fast-bulk-price-editor, US dollars, billed through Shopify every 30 days) Free: 2 sales and 1 price update a month, 100 products per sale or update, with the Advanced features inside those limits. Basic: $14.99 a month or $134 a year, unlimited sales and price updates, 25K products, scheduled sales.
 
 ## Ploy
 - Review: https://marketingandsalessoftware.com/ploy-review.html
@@ -1365,7 +1365,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## PushOwl
 - Review: https://marketingandsalessoftware.com/pushowl-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Web Push 500 / month". What we saw: The Pricing page shows Basic bundle as the current plan at $0.00 with web push impressions 0 / 500 for the current month, equal to the 500 pushes a…
-- Verdict: PushOwl, Yearly billing is advertised at 10% off, and 20% on the web push side of Plus: billed yearly, Plus shows $15 a month and Power $71.
+- Verdict: PushOwl: Power is $79/month for 25,000 web push, rising to $999 for 500,000 (read 24 December 2026), with flash-sale and browse-abandonment triggers.
 - Price: (read 2026-11-17 on apps.shopify.com/pushowl and in our own test that day; earlier: prices read 2026-08-17 in a browser and re-read unchanged on 2026-10-04 on pushowl.com/pricing, with both billing toggles) This is priced per channel and then added up, which is the part worth understanding before you compare it with anything. Each bundle sets a separate rate for email, web push and SMS, and the monthly figure is…
 
 ## Pythago
@@ -1419,7 +1419,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## rePete
 - Review: https://marketingandsalessoftware.com/repete-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: RePete is free to install and takes a percentage of the sales it claims to have caused. Most Shopify apps stop charging more once you pass their top tier.
+- Verdict: RePete charges at most $20,000 a month (read 24 December 2026). Most Shopify apps stop charging more once you pass their top tier.
 - Price: (read 19 September 2026 in a live browser on repete.me/pricing and on the App Store listing at apps.shopify.com/reorder-service) There is no subscription and no tier. rePete is free to install and takes a percentage of the sales it claims to have caused, billed in USD, on three rates that are defined by a clock rather than by judgement.
 
 ## Replo
@@ -1564,7 +1564,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/selleasy-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "No plans are available for your store". What we saw: The listing names Free, Starter, Pro and Max with prices; the Select a plan page in the app on our development store showed no plans…
 - Verdict: Selleasy: Billed in USD through Shopify, recurring charges every 30 days. The pricing changed under this review in October 2026.
-- Price: (prices read 2026-10-30 on apps.shopify.com/upsell-cross-sell-kit-1 and on logbase.io/selleasy/pricing; the order-based ladder read on 19 September and 20 October 2026 has been replaced) Billed in USD through Shopify, recurring charges every 30 days. Four flat plans, each with unlimited orders.
+- Price: (prices read 2026-10-30 and re-verified 2026-12-24 on apps.shopify.com/upsell-cross-sell-kit-1 and on logbase.io/selleasy/pricing; the order-based ladder read on 19 September and 20 October 2026 has been replaced) Billed in USD through Shopify, recurring charges every 30 days. Four flat plans, each with unlimited orders.
 
 ## Seller Investigators
 - Review: https://marketingandsalessoftware.com/seller-investigators-review.html
@@ -1708,7 +1708,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/social-snowball-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Social Snowball, Snow Day: $249 a month plus 3% of affiliate revenue. One merchant review from 10 November 2026 says the affiliate side is English only.
-- Price: (read 2026-11-18 on the Shopify App Store listing, US dollars, billed every 30 days) Snow Day: $249 a month plus 3% of affiliate revenue; unlimited affiliates, influencer management, post-purchase referrals, automated payouts, fraud and code-leak prevention, tiers and gamification, live chat support. Blizzard: from $899 a month with a custom plan set up after install; adds TikTok Shop, creator search and…
+- Price: (read 2026-11-18 on the Shopify App Store listing, US dollars, billed every 30 days) Snow Day: $249 a month plus 3% of affiliate revenue; unlimited affiliates, influencer management, post-purchase referrals, automated payouts, fraud and code-leak prevention, tiers and gamification, live chat support. Blizzard: from $749 a month (read 24 December 2026) with a custom plan set up after install; adds TikTok Shop,…
 
 ## SocialBee
 - Review: https://marketingandsalessoftware.com/socialbee-review.html
@@ -1833,8 +1833,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SurveySparrow
 - Review: https://marketingandsalessoftware.com/surveysparrow-review.html
 - Hands-on: tested by us on 2026-11-15. Measured 2026-11-15: The free plan counter read 0/75 with a reset on Feb 15 2027 and 1/75 after one own response, so the app gives 75 responses per quarter, as the plan card says. The FAQ says 50 per month, which would be 150…
-- Verdict: SurveySparrow: Starter €26 against a struck-through €39 and Business €52 against a struck-through €79. The conversational-survey UX is the draw.
-- Price: (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 26 November the yearly Starter and Business cards carry a SALE price: Starter €26 against a struck-through €39 and Business €52 against a struck-through €79, which works out at 33% and 34% off. Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149, and the response allowances and users are…
+- Verdict: SurveySparrow: Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149. The conversational-survey UX is the draw.
+- Price: (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 24 December 2026 the yearly Starter and Business cards carry a SALE price: Starter €30 against a struck-through €39 and Business €60 against a struck-through €79 (€26 and €52 on 26 November). Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149, and the response allowances and users are…
 
 ## Systeme.io
 - Review: https://marketingandsalessoftware.com/systeme-io-review.html
