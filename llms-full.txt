@@ -1198,7 +1198,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/p2cos-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: P2COS: Annual standard prices are $199.99, $399.99 and $699.99. The software needs a paid licence, and several support features are listed as coming soon.
-- Price: (read 2026-11-11 on p2cos.com/pricing, US dollars) P2COS sells three plans. Starter is $19.99 a month for solo operators, with 1 business setup.
+- Price: On 25 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy. We do not know whether or when sales resume, so check the site before you plan around the prices below.
 
 ## PageFly
 - Review: https://marketingandsalessoftware.com/pagefly-review.html
@@ -1287,7 +1287,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Poptin
 - Review: https://marketingandsalessoftware.com/poptin-review.html
 - Hands-on: tested by us on 2026-10-30. Measured 2026-10-30: The free plan needs no card and gives you 1,000 visitors a month on one domain, with Poptin branding.
-- Verdict: Poptin: Free, Growth from $19 a month and Enterprise. Their prices are still in the page's own pricing data, but a visitor no longer sees them.
+- Verdict: Poptin: Free, Growth from $19 a month and Enterprise. The prices of those popup-only plans are still in the page's own pricing data.
 - Price: (read 21 December 2026 in a live browser on poptin.com/pricing; earlier readings 18 September, 10 October and 4 December 2026) On 21 December 2026 the page showed only the combined Emails & Poptins plans: Free, Growth from $19 a month and Enterprise. The “What are you looking for?” question that switched to the popup-only plans was gone.
 
 ## Positive User
@@ -1395,7 +1395,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## RankSlide
 - Review: https://marketingandsalessoftware.com/rankslide-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: RankSlide: Pro covers 5 sites for $106 a year, shown as $8.83 a month. The page text shows no refund or cancellation terms.
+- Verdict: RankSlide: Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year. It only reads Google Search Console.
 - Price: (read 2026-11-11 on rankslide.com/pricing, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites. Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year.
 
 ## Rapid Search
@@ -1450,7 +1450,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/reviewers-com-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Reviewers.com, Campaign: $0, up to 10 video reviews, no plan, no commitment. The fee works out to about $15 per item at $150 for 10.
-- Price: (read 2026-11-28 on reviewers.com/pricing and the home page, USD) First campaign: $0, up to 10 video reviews, no plan, no commitment. One campaign of up to 10 items: $150.
+- Price: (read 2026-12-25 on reviewers.com/pricing, USD) You pay once per campaign or bundle: there is no contract and no subscription, and campaigns never expire. One campaign of up to 10 items costs $200.
 
 ## Revive Social
 - Review: https://marketingandsalessoftware.com/revive-social-review.html
@@ -1624,7 +1624,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/seomatic-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Title length is good". What we saw: The AI title of 59 of 70 characters was saved for Bundle Product #1; the issue Title length is too short went away and the list showed 65% and 4…
 - Verdict: SEOmatic: Starter $15 a month or $144 a year (save 20%). On the same listing page Shopify shows three direct rivals.
-- Price: (read 2026-08-19 on apps.shopify.com/minifier and on seomatic.io, re-verified unchanged on both 2026-09-28 and again on 2026-11-12) Four tiers, and the only thing that changes between the three paid ones is how many products they cover. Free: 10 products, 50 image optimisations, AI SEO audit, auto-pilot AI meta title and description, schema markup, HTML sitemap.
+- Price: (read 2026-08-19 on apps.shopify.com/minifier and on seomatic.io, re-verified unchanged on both 2026-09-28 and again on 2026-11-12) Four tiers, and on the listing the only thing that changes between the three paid ones is how many products they cover. Free: 10 products, 50 image optimisations, AI SEO audit, auto-pilot AI meta title and description, schema markup, HTML sitemap.
 
 ## Serpstat
 - Review: https://marketingandsalessoftware.com/serpstat-review.html
@@ -1947,7 +1947,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Uniqode
 - Review: https://marketingandsalessoftware.com/uniqode-review.html
 - Hands-on: tested by us on 2026-11-02. Measured 2026-11-02: The sidebar counted the 14-day trial down ('Your QR Codes will expire in 13d : 23hr : 58m') and warned that the codes expire when the trial ends: something to plan for before you print anything.
-- Verdict: Uniqode: Essential $9 USD a month, billed yearly. The tier jumps are steep and a lot is gated: analytics are capped at 30 days on the entry plan.
+- Verdict: Uniqode: Essential $9 USD a month, billed yearly. The tier jumps are steep and a lot is gated.
 - Price: (re-verified 2026-11-18 on their own pricing page, plain HTML) The page now shows four plans. Essential $9 USD a month, billed yearly: 1 user, 60 days of scan analytics, 15 dynamic QR codes, 5 Linkpages (read 25 December 2026).
 
 ## Upload-Lift
@@ -2091,7 +2091,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Wiz Email App
 - Review: https://marketingandsalessoftware.com/wiz-email-app-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Wiz Email App, Free plan: up to 500 active contacts. The listing says the Pro and AI Agency prices rise as active contacts grow and does not give the steps.
+- Verdict: Wiz Email App, Free plan: only for development stores, no contact limit shown (read 25 December 2026). We sent no email, so we cannot confirm delivery.
 - Price: (read 2026-11-24 on apps.shopify.com/emailwiz, USD) Free plan: only for development stores, no contact limit shown (read 25 December 2026). Pro: $29 a month, up to 2,000 active contacts, 7 day free trial.
 
 ## Woodpecker

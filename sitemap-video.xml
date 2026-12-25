@@ -221,7 +221,7 @@ One free-tier number is worth holding against the other. The plan table gives Fr
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/xBjHxPGyKDQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Bold Memberships Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Bold Memberships charges for every member, every month: $0.13 each after the first 10, so a free loyalty tier with 10,000 customers costs about $1,300 a month, and the listing does not say whether free members count. Paid tiers run through Stripe rather than Shopify&#x27;s checkout; a January 2026 review notes that sign-ups do not appear as Shopify orders. The newest reviews are warm about support, but the 1- and 2-star reviews describe member tags vanishing and customers locked out (2021, 2022), members still charged after the app was deleted (2022), and a 2022 complaint about compatibility with modern themes. The data access is wide, including viewing sensitive customer data and editing orders and store credit. We set up one free membership plan on a development store on 17 November 2026, but did not see it in the shop.</video:description>
+      <video:description>Bold Memberships charges for every member, every month: $0.13 each after the first 10, so a free loyalty tier with 10,000 customers costs about $1,300 a month: the app counts every member toward your bill, free members included (our test, 17 November 2026). Paid tiers run through Stripe rather than Shopify&#x27;s checkout; a January 2026 review notes that sign-ups do not appear as Shopify orders. The newest reviews are warm about support, but the 1- and 2-star reviews describe member tags vanishing and customers locked out (2021, 2022), members still charged after the app was deleted (2022), and a 2022 complaint about compatibility with modern themes. The data access is wide, including viewing sensitive customer data and editing orders and store credit. We set up one free membership plan on a development store on 17 November 2026, but did not see it in the shop.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/xBjHxPGyKDQ</video:player_loc>
     <video:publication_date>2026-10-12T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1077,7 +1077,7 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/eTVvcVKIXMQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Langwill Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Plans are capped by words a month, and extra words cost $9.99 per 30,000, so a large catalogue gets pricey. Auto-translate and image translation need Growth, and GPT-4 translation needs Premium. Even Premium covers 20 languages. We tested it on one small development store, so translation quality on a full catalogue and speed impact are unknown to us.</video:description>
+      <video:description>Plans are capped by words a month, and 30,000 extra words cost $10 on Starter, $7.70 on Growth and $4.90 on Premium on the Shopify listing (read 25 December 2026), so a large catalogue gets pricey on the lower plans. Auto-translate and image translation need Growth, and GPT-4 translation needs Premium. Even Premium covers 20 languages. We tested it on one small development store, so translation quality on a full catalogue and speed impact are unknown to us.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/eTVvcVKIXMQ</video:player_loc>
     <video:publication_date>2026-12-01T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1537,7 +1537,7 @@ The two pricing pages tell different stories. The Shopify listing stops at Basic
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/JrszFC2--C4/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Reviewers.com Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Reviewers are limited to the US, and you pay for each product and its shipping on top of the campaign fee. A campaign needs at least 15 units in stock. The fee works out to about $15 per item at $150 for 10, and more per received video if some reviewers never post. We stopped before submitting, so we could not check video quality or how many reviewers deliver.</video:description>
+      <video:description>Reviewers are limited to the US, and you pay for each product and its shipping on top of the campaign fee. A campaign needs at least 15 units in stock. The fee works out to $20 per item at $200 for 10, and more per received video if some reviewers never post. We stopped before submitting, so we could not check video quality or how many reviewers deliver.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/JrszFC2--C4</video:player_loc>
     <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1841,7 +1841,7 @@ The star average hides a split. Of 66 ratings, 53 are five stars and 5 are one s
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/nb1hY1rKHMc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>SocialDesk Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The page shows dollar signs without naming a currency, and we could not read the yearly amounts behind the &quot;2 months free&quot; toggle. The page says SocialDesk adheres to SOC 2 and GDPR standards but shows no certificate, and the statistics on the page are the vendor&#x27;s own, not our measurement. Pinterest is not supported yet.</video:description>
+      <video:description>The page shows dollar signs without naming a currency. The page says SocialDesk adheres to SOC 2 and GDPR standards but shows no certificate, and the statistics on the page are the vendor&#x27;s own, not our measurement. Pinterest is not supported yet.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/nb1hY1rKHMc</video:player_loc>
     <video:publication_date>2026-12-03T00:00:00+00:00</video:publication_date>
     </video:video>
