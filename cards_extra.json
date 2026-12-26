@@ -669,7 +669,7 @@
   "price_note": "Pro · per month below $250K of GMV over the last 12 months",
   "verified": "2026-11-17",
   "catch": "The pricing has moved twice in three months.",
-  "best": "Stores already running Klaviyo or Omnisend at volume, with enough traffic for identity resolution to work and enough recovered revenue to cover a plan priced on their GMV.",
+  "best": "Stores already running Klaviyo, Omnisend, MambaSMS or CartSee at volume.",
   "pw": "plans rebuilt Nov 2026",
   "pw_soort": "restructure"
  },
@@ -1764,7 +1764,7 @@
   "price": "€25",
   "price_note": "Starter · per user per month on annual billing",
   "verified": "2026-12-23",
-  "catch": "The per-seat price is only part of it: number rental, outbound minutes and the AI add-ons stack on top, so a call-heavy team's real bill runs above the plan rate.",
+  "catch": "The per-seat price is only part of it: number rental, calls outside your plan's included minutes and the AI add-ons stack on top, so a call-heavy team's real bill can run above the plan rate.",
   "best": "Support and sales teams that want a cloud call center with strong CRM integrations and call analytics.",
   "pw": "plans rebuilt Nov 2026",
   "pw_soort": "restructure"
@@ -2218,7 +2218,7 @@
   "price": "$59",
   "price_note": "from · a month ($590/yr) per workspace",
   "verified": "2026-11-29",
-  "catch": "'Free' self-hosting isn't free: you own the servers, updates and reliability, and model usage bills separately once the included message credits run out.",
+  "catch": "'Free' self-hosting isn't free: you own the servers, updates and reliability, and your own model provider bills model usage from the start; the included message credits come with Dify Cloud.",
   "best": "Technical teams that want to build and ship LLM apps and agents on a source-available platform they can self-host and control."
  },
  "Diginius": {
@@ -4628,7 +4628,7 @@
   "price": "$19",
   "price_note": "from · per month billed annually ($228/yr), 100 projects",
   "verified": "2026-12-17",
-  "catch": "The meter is generation hours per YEAR, not per month: 24 hours sounds generous until you count retakes, because every text edit regenerates the whole sub-block and bills again.",
+  "catch": "On yearly billing the meter is generation hours per year (month to month it is 2 hours a month on Creator and 8 on Business, read 26 December 2026): 24 hours sounds generous until you count retakes, because every text edit regenerates the whole sub-block and bills again.",
   "best": "Creators, trainers and product teams that need studio-quality voiceovers in many languages without booking voice actors: explainers, courses, product videos."
  },
  "Mycroft": {
@@ -5267,11 +5267,6 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$49",
@@ -5917,7 +5912,7 @@
    ]
   ],
   "price": "$29",
-  "price_note": "from · per month billed yearly ($39 monthly)",
+  "price_note": "from · per user a month billed yearly ($39 monthly)",
   "verified": "2026-11-16",
   "catch": "It's deliberately lean: no built-in dialer, no quoting or invoicing, and reporting feels basic unless you export.",
   "best": "Small B2B teams whose reps hate data entry: Salesflare auto-logs emails, meetings and contact details from your inbox and calendar."
@@ -5957,7 +5952,7 @@
   "price": "$33",
   "price_note": "Pro… · billed monthly",
   "verified": "2026-12-23",
-  "catch": "Two things cost money here. First, calling runs on the same meter as texting (1 credit a minute, 2 a minute when forwarding), so voice minutes eat the allowance you budgeted for messages.",
+  "catch": "Two things cost money here. First, calling runs on the same meter as texting (1 credit a minute, 2 a minute when forwarding on a local number, more on toll-free), so voice minutes eat the allowance you budgeted for messages.",
   "best": "Sales and service teams that want two-way texting and calling in one CRM-linked inbox, and can estimate their monthly credit burn, messages plus call minutes.",
   "pw": "plans rebuilt Sep 2026",
   "pw_soort": "restructure"
@@ -6613,7 +6608,7 @@
   "price": "$39.99",
   "price_note": "from · per month (25 products)",
   "verified": "2026-11-17",
-  "catch": "Spocket's pitch is faster-shipping US and EU suppliers, and that's real, but you still pay twice: the monthly subscription and the wholesale product cost, so margins depend on picking items with room to mark up.",
+  "catch": "Spocket's pitch is faster-shipping US and EU suppliers.",
   "best": "Dropshippers who want vetted US and EU suppliers with faster shipping and one-click store integration, prioritizing delivery speed over raw catalog size."
  },
  "Stackable": {
@@ -6634,15 +6629,10 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$23",
-  "price_note": "from · per month at the 200-order volume step (the free plan shows no reviews)",
+  "price_note": "from · per month at the 200-order volume step (no free plan any more)",
   "verified": "2026-12-03",
   "catch": "The ladder climbs at every order step.",
   "best": "Mid-market Shopify brands that want reviews and loyalty in one platform instead of juggling separate apps."
@@ -6832,17 +6822,10 @@
   "best": "Small support teams working out of a shared email inbox who want assignment."
  },
  "Surfer (SurferSEO)": {
-  "flags": [
-   [
-    "📅",
-    "Annual commit",
-    "annual_lock"
-   ]
-  ],
   "price": "$49",
   "price_note": "Discovery · per month, billed yearly",
   "verified": "2026-11-23",
-  "catch": "Every tier quotes its monthly rate on annual billing, so the number you see is a year's commitment rather than a monthly one.",
+  "catch": "The monthly rates on the pricing page are for yearly billing, so paying month by month costs more; Surfer's FAQ puts the yearly discount at up to 17% (read 26 December 2026).",
   "best": "Content marketers, SEO specialists and agencies that need on-page optimization against live SERP data and want to start tracking how often they are cited in AI answers."
  },
  "SurveyMonkey": {
@@ -7014,11 +6997,6 @@
     "🧩",
     "Add-ons extra",
     "addons_extra"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$249",
@@ -7193,7 +7171,7 @@
   ],
   "price_state": "quote-only",
   "verified": "2026-11-20",
-  "catch": "Two costs are easy to miss and both are monthly. The credit system has two rates: $0.03 for credits you buy deliberately and $0.04 for backup credits that fire automatically when you run out: a 33% premium for not noticing.",
+  "catch": "Two costs are easy to miss and both are monthly. The credit system has two rates: $0.03 for credits you buy deliberately and $0.04 for backup credits that are bought automatically when your balance dips below the threshold you set (read 26 December 2026): a 33% premium for not noticing.",
   "best": "Support and sales teams that already text customers from personal phones and need a shared, compliant inbox with a record of who said what."
  },
  "TheTop": {
@@ -7848,7 +7826,7 @@
   ],
   "price": "$6.99",
   "price_note": "Basic Plan · per month for up to 50 store locations, or $67.10 a year",
-  "verified": "2026-11-04",
+  "verified": "2026-12-26",
   "catch": "The pricing page reads like a feature ladder and behaves like a counter.",
   "best": "Retailers and brands with physical stockists who want a Google Maps locator on their Shopify storefront without setting up a Maps API key or paying Google directly: the app handles the key on every tier, including the free one, which removes the developer step."
  },
@@ -8316,7 +8294,7 @@
   "price": "$99",
   "price_note": "Basic · per month for 25 sorted collections and 100,000 serves",
   "verified": "2026-11-17",
-  "catch": "The jump from free to paid is steep at $99 a month and buys capacity rather than capability: search, recommendations and post-purchase are already in the free tier.",
+  "catch": "The jump from free to paid is steep at $99 a month and buys mostly capacity: search, recommendations and post-purchase are already in the free tier, while Customers Also Bought recipes start on Basic.",
   "best": "Shopify stores with large or fast-changing catalogues where product order is a merchandising decision (seasonal ranges, frequent stock-outs."
  },
  "Signitic": {
@@ -9401,10 +9379,10 @@
     "addons_extra"
    ]
   ],
-  "price": "$199",
-  "price_note": "Earth Bundle · per year, first year with the 50% introductory price, 1 active site",
+  "price": "$149",
+  "price_note": "from · per year (read 26 December 2026)",
   "verified": "2026-11-22",
-  "catch": "Checkout add-ons need a paid bundle, and renewals cost double the first year.",
+  "catch": "Checkout needs a paid add-on or bundle; bundle renewals cost double the first year.",
   "best": "Course creators and training businesses already on WordPress who want to own their course site and pay a yearly licence instead of a monthly platform fee."
  },
  "Samsara": {
@@ -9655,7 +9633,7 @@
   "price_note": "from · per month (250 message credits)",
   "verified": "2026-11-16",
   "catch": "You pay in message credits, roughly five per conversation by the page's own estimate, and the terms make fees non-refundable.",
-  "best": "Small and mid-sized businesses, SaaS teams and agencies that want an AI agent trained on their website, docs and connected apps to answer customer questions."
+  "best": "Small and mid-sized businesses, SaaS teams and agencies that want an AI agent trained on their website."
  },
  "PulseMonitor": {
   "flags": [
@@ -9725,11 +9703,6 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$19.99",
@@ -10484,9 +10457,9 @@
     "free_tier"
    ]
   ],
-  "price": "$54.99",
-  "price_note": "UPDF Pro Yearly · per year, Black Friday sale price on 4 November 2026 (list US$89.99), auto-renews…",
-  "verified": "2026-11-04",
+  "price": "$59.99",
+  "price_note": "UPDF Pro Yearly · per year, Holiday Savings sale price on 26 December…",
+  "verified": "2026-12-26",
   "catch": "Sale prices change per campaign; AI is a separate yearly subscription.",
   "best": "Individuals and small teams who want a full PDF editor on Windows, Mac and mobile under one licence, and who like the option to pay once."
  },
@@ -10521,7 +10494,7 @@
     "usage_metered"
    ]
   ],
-  "verified": "2026-11-04",
+  "verified": "2026-12-26",
   "catch": "Early beta; routing fee comes on top of the model price.",
   "best": "Developers running agents or apps on OpenAI- or Anthropic-compatible APIs who want requests routed to cheaper models where that is safe."
  },
@@ -10547,7 +10520,7 @@
  "SeedProd": {
   "price": "$39.50",
   "price_note": "Basic · introductory first-year price, 1 site, normally $79 a year",
-  "verified": "2026-11-04",
+  "verified": "2026-12-26",
   "catch": "Introductory prices; renewals at full price, about double.",
   "best": "WordPress site owners and small businesses who want to build landing pages, coming-soon pages or a full theme with drag and drop instead of code."
  },
@@ -10617,7 +10590,7 @@
    ]
   ],
   "price_state": "quote-only",
-  "verified": "2026-11-05",
+  "verified": "2026-12-26",
   "catch": "From $299 a month; annual plans need two months' notice.",
   "best": "Amazon and Walmart brands and agencies that want sales, advertising, search and inventory data in one analytics platform with daily alerts."
  },
@@ -10885,13 +10858,6 @@
   "best": "Makers and small sellers who want their own store, with two-way Etsy sync, and no platform transaction fees."
  },
  "Movavi": {
-  "flags": [
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
-   ]
-  ],
   "verified": "2026-11-15",
   "catch": "Desktop video editor with AI subtitles, yearly plan.",
   "coupon": {
@@ -11148,11 +11114,6 @@
     "🧮",
     "Usage-metered",
     "usage_metered"
-   ],
-   [
-    "🆓",
-    "Free tier",
-    "free_tier"
    ]
   ],
   "price": "$9",
@@ -11977,7 +11938,7 @@
   "price": "$9",
   "price_note": "Pro+ · Pro+ $9 a month billed $108 yearly on wisestamp.com/pricing, read…",
   "verified": "2026-11-29",
-  "catch": "Email signature maker with a 14 day trial and no card; copying the signature out needs a paid plan or the Chrome extension.",
+  "catch": "Email signature maker with a 14 day trial and no card; in our test, copying the signature out was locked on the trial.",
   "best": "Individuals and small teams who want a designed, consistent email signature without writing HTML."
  },
  "Mozello": {
@@ -12597,5 +12558,12 @@
   "verified": "2026-12-26",
   "catch": "Shopify shipping rate calculator: weight and postcode tables or live carrier rates; from $0.02 per rate shown.",
   "best": "Shopify stores with heavy, large or mixed products that need shipping rates by weight, size or postcode, or live carrier rates."
+ },
+ "Happy Birthday Discounts": {
+  "price": "$10",
+  "price_note": "Base · per month on the Shopify App Store listing, read 26 December 2026",
+  "verified": "2026-12-26",
+  "catch": "Shopify app that collects birthdays and sends a birthday email with a discount code; from $10 a month with a 28 day free trial.",
+  "best": "Small Shopify stores that want an automated birthday email with a discount code and are happy to start a 28 day trial to see it."
  }
 }

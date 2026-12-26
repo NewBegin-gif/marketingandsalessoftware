@@ -231,7 +231,7 @@ One free-tier number is worth holding against the other. The plan table gives Fr
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/xBjHxPGyKDQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Bold Memberships Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Bold Memberships charges for every member, every month: $0.13 each after the first 10, so a free loyalty tier with 5,000 customers costs about $650 a month, and above that the app names Enterprise pricing: the app counts every member toward your bill, free members included (our test, 17 November 2026). Paid tiers run through Stripe rather than Shopify&#x27;s checkout; a January 2026 review notes that sign-ups do not appear as Shopify orders. The newest reviews are warm about support, but the 1- and 2-star reviews describe member tags vanishing and customers locked out (2021, 2022), members still charged after the app was deleted (2022), and a 2022 complaint about compatibility with modern themes. The data access is wide, including viewing sensitive customer data and editing orders and store credit. We set up one free membership plan on a development store on 17 November 2026, but did not see it in the shop.</video:description>
+      <video:description>Bold Memberships charges for every member, every month: $0.13 each after the first 10, so a free loyalty tier with 5,000 customers costs about $650 a month, and above that the app names Enterprise pricing: the app counts every member toward your bill, free members included (our test, 17 November 2026). Paid members join through Shopify&#x27;s checkout, according to the vendor&#x27;s help center (read 26 December 2026), although a January 2026 review said sign-ups did not appear as Shopify orders. The newest reviews are warm about support, but the 1- and 2-star reviews describe member tags vanishing and customers locked out (2021, 2022), members still charged after the app was deleted (2022), and a 2022 complaint about compatibility with modern themes. The data access is wide, including viewing sensitive customer data and editing orders and store credit. We set up one free membership plan on a development store on 17 November 2026, but did not see it in the shop.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/xBjHxPGyKDQ</video:player_loc>
     <video:publication_date>2026-10-12T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -483,7 +483,7 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/dYZl4FpLaPM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Dynasort Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Sorting driven by 40+ blended signals is powerful and opaque in the same breath: a recipe that ranks by margin, velocity and stock at once will sometimes bury a product you wanted seen, and there is real trial and error in getting the recipes to match how you actually merchandise. The jump from free to paid is steep at $99 a month, and it buys capacity rather than capability: search, recommendations and post-purchase are already in the free Demo, and Basic multiplies collections, recipes and serves (100,000 a month against 10,000). Above that the cards were printed under each other&#x27;s headings in September and early October 2026; they read correctly on 17 November 2026, and A/B testing and the connector API sit on the free Demo card. And the evidence base is thin: 14 reviews, with thirteen fives and a single one-star and nothing in between. It is Shopify-only, so it is not an option if any part of your catalogue lives elsewhere.</video:description>
+      <video:description>Sorting driven by 40+ blended signals is powerful and opaque in the same breath: a recipe that ranks by margin, velocity and stock at once will sometimes bury a product you wanted seen, and there is real trial and error in getting the recipes to match how you actually merchandise. The jump from free to paid is steep at $99 a month, and it buys mostly capacity: search, recommendations and post-purchase are already in the free Demo, while Basic adds Customers Also Bought recipes and multiplies collections, recipes and serves (100,000 a month against 10,000). Above that the cards were printed under each other&#x27;s headings in September and early October 2026; they read correctly on 17 November 2026, and A/B testing and the connector API sit on the free Demo card. And the evidence base is thin: 14 reviews, with thirteen fives and a single one-star and nothing in between. It is Shopify-only, so it is not an option if any part of your catalogue lives elsewhere.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/dYZl4FpLaPM</video:player_loc>
     <video:publication_date>2026-10-01T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -845,7 +845,7 @@ One practical hazard came out of the outage and has not gone away. While the app
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/wS-dE1naSS4/hqdefault.jpg</video:thumbnail_loc>
       <video:title>GrapeLeads Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>You are billed per result, not per usable lead: one credit opens the search and one more is charged for every business it returns, so a broad filter burns credits whether or not the results are worth calling. The packs are small enough that this is cheap to test ($28 for 50 credits) but it is the wrong shape if you want volume prospecting at a predictable monthly cost: there is no subscription at all. The site also still 404s its own /pricing link while the real list sits at /buy-credits/, which is an odd look for a tool sold to web professionals. And the niche (Google-Maps businesses without websites) is the real product: judge the data on one pack before you go further.</video:description>
+      <video:description>You are billed per result, not per usable lead: one credit opens the search and one more is charged for every business it returns, so a broad filter burns credits whether or not the results are worth calling. The packs are small enough that this is cheap to test ($28 for 50 credits) but it is the wrong shape if you want volume prospecting at a predictable monthly cost: there is no subscription at all. The site also still 404s its own /pricing link while the real list sits at /buy-credits/, which is an odd look for a tool sold to web professionals. And the niche (Google-Maps businesses without websites) is the real product: judge the data on the 20 free credits before you buy a pack.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/wS-dE1naSS4</video:player_loc>
     <video:publication_date>2026-07-13T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1127,7 +1127,7 @@ The second plan is a trap for anyone who reads the ladder as a feature ladder. P
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Jj9XNfpSUY0/hqdefault.jpg</video:thumbnail_loc>
       <video:title>LifterLMS Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Taking card payments online needs a paid bundle, and every bundle renews at twice the first-year price: Earth $398, Universe $598 and Infinity $1,598 a year. LifterLMS is a WordPress plugin, so hosting, updates, backups and theme compatibility are yours to manage. Earth covers one site and one support user. Our own test of 22 November 2026 is on this page, with what it did not cover.</video:description>
+      <video:description>Taking card payments online needs a paid add-on or bundle (a single Stripe add-on is $149 a year, read 26 December 2026), and every bundle renews at twice the first-year price: Earth $398, Universe $598 and Infinity $1,598 a year. LifterLMS is a WordPress plugin, so hosting, updates, backups and theme compatibility are yours to manage. Earth covers one site and one support user. Our own test of 22 November 2026 is on this page, with what it did not cover.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/Jj9XNfpSUY0</video:player_loc>
     <video:publication_date>2026-10-18T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1915,7 +1915,7 @@ Month-to-month billing costs about a third more than yearly: $39 against $29 on 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/oFtQWbzMYR0/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Spocket Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Spocket&#x27;s pitch is faster-shipping US and EU suppliers, and that&#x27;s real, but you still pay twice: the monthly subscription and the wholesale product cost, so margins depend on picking items with room to mark up. Catalog breadth is narrower than giant AliExpress-based tools (that&#x27;s the trade for vetting and shipping speed), and the low Starter product cap pushes serious stores up to Pro quickly. It reduces, not removes, the usual dropshipping risks.</video:description>
+      <video:description>Spocket&#x27;s pitch is faster-shipping US and EU suppliers. The suppliers are listed, but we placed no order, so delivery speed is unverified. You also pay twice: the monthly subscription and the wholesale product cost, so margins depend on picking items with room to mark up. Catalog breadth is narrower than giant AliExpress-based tools (that&#x27;s the trade for vetting and shipping speed), and the low Starter product cap pushes serious stores up to Pro quickly. It reduces, not removes, the usual dropshipping risks.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/oFtQWbzMYR0</video:player_loc>
     <video:publication_date>2026-12-23T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -2128,6 +2128,16 @@ The features most stores would pay for sit on the $49 tier. Estimated delivery d
     </video:video>
   </url>
   <url>
+    <loc>https://marketingandsalessoftware.com/unbounce-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/R0yqufbBaP4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Unbounce Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>The entry price is high for a landing-page tool, and the visitor caps bite if a campaign takes off. It&#x27;s also oddly behind on basics: no URL import, limited file/code management, and no page export: in our 30 October 2026 test the AI builder produced a page in about 30 seconds, but the only way to take it elsewhere was copying the HTML and CSS out of &#x27;Edit Code&#x27;.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/R0yqufbBaP4</video:player_loc>
+    <video:publication_date>2026-07-16T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://marketingandsalessoftware.com/uniqode-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/AiLWMyFwF-4/hqdefault.jpg</video:thumbnail_loc>
@@ -2260,7 +2270,7 @@ The second thing to be clear about is what the app does and does not take off yo
       <video:title>Way Review (2026) — honest pricing &amp; who should skip it</video:title>
       <video:description>The pricing page reads like a feature ladder and behaves like a counter. Basic, Advanced and Pro list the same eight capabilities, so the $8 and $23 steps above Basic buy nothing but a higher location limit, and the jump from 50 to 500 leaves no tier in between. A chain with 60 or 80 shops pays the 500-location price and uses a tenth of it.
 
-The free plan is usable on a live store, which is worth saying plainly: the same developer&#x27;s Blocky and TiXel listings advertise free plans that turn out to be development stores only, and this one is not that. What it does carry is the app&#x27;s branding on your storefront and a hard limit of one location, so it is a real free tier for a single shop rather than a trial in disguise.</video:description>
+The listing does not limit the free plan to development stores, unlike what we found on the same developer&#x27;s Blocky and TiXel. We saw it only in an unsaved theme preview, so check it on your own store. What it does carry is the app&#x27;s branding on your storefront and a hard limit of one location, so it is a real free tier for a single shop rather than a trial in disguise.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/nIZ_3ir52CQ</video:player_loc>
     <video:publication_date>2026-10-01T00:00:00+00:00</video:publication_date>
     </video:video>

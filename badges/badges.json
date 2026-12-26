@@ -22,14 +22,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/adwave.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#adwave",
   "tested_on": "2026-11-19",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 6",
    "4 confirmed · 1 contradicted · 1 not comparable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Adwave hands-on test by Marketing & Sales Software, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/adwave-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/adwave.svg\" width=\"340\" height=\"115\" alt=\"Adwave hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened\"></a>"
+  "alt": "Adwave sign-up attempt by Marketing & Sales Software, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/adwave-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/adwave.svg\" width=\"340\" height=\"132\" alt=\"Adwave sign-up attempt by Marketing &amp; Sales Software, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 4 confirmed · 1 contradicted · 1 not comparable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "aftersell",
@@ -495,6 +496,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/bss-b2b-solution-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/bss-b2b-solution.svg\" width=\"340\" height=\"81\" alt=\"BSS B2B Solution hands-on test by Marketing &amp; Sales Software, 21 Nov 2026: No claim or export checks recorded\"></a>"
  },
  {
+  "slug": "calcurates",
+  "name": "Calcurates",
+  "review_url": "https://marketingandsalessoftware.com/calcurates-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/calcurates.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#calcurates",
+  "tested_on": "2026-12-22",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Calcurates hands-on test by Marketing & Sales Software, 22 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/calcurates-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/calcurates.svg\" width=\"340\" height=\"81\" alt=\"Calcurates hands-on test by Marketing &amp; Sales Software, 22 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "callrail",
   "name": "CallRail",
   "review_url": "https://marketingandsalessoftware.com/callrail-review.html",
@@ -517,14 +532,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/campaign-monitor.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#campaign-monitor",
   "tested_on": "2026-10-24",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 1",
    "1 confirmed",
    "Data export: file opened, re-import tested"
   ],
-  "alt": "Campaign Monitor hands-on test by Marketing & Sales Software, 24 Oct 2026: Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import tested",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/campaign-monitor-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/campaign-monitor.svg\" width=\"340\" height=\"115\" alt=\"Campaign Monitor hands-on test by Marketing &amp; Sales Software, 24 Oct 2026: Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import tested\"></a>"
+  "alt": "Campaign Monitor sign-up attempt by Marketing & Sales Software, 24 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import tested",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/campaign-monitor-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/campaign-monitor.svg\" width=\"340\" height=\"132\" alt=\"Campaign Monitor sign-up attempt by Marketing &amp; Sales Software, 24 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 1; 1 confirmed; Data export: file opened, re-import tested\"></a>"
  },
  {
   "slug": "carouselbot",
@@ -566,11 +582,11 @@
   "signup_blocked": false,
   "lines": [
    "Vendor claims checked: 13",
-   "6 confirmed · 4 contradicted · 2 not testable · 1 out of date",
+   "7 confirmed · 3 contradicted · 2 not testable · 1 out of date",
    "Data export: route checked, file not opened"
   ],
-  "alt": "ChatGPT AI Product Description hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 13; 6 confirmed · 4 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/chatgpt-ai-product-description-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/chatgpt-ai-product-description.svg\" width=\"340\" height=\"115\" alt=\"ChatGPT AI Product Description hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 13; 6 confirmed · 4 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
+  "alt": "ChatGPT AI Product Description hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 13; 7 confirmed · 3 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/chatgpt-ai-product-description-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/chatgpt-ai-product-description.svg\" width=\"340\" height=\"115\" alt=\"ChatGPT AI Product Description hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 13; 7 confirmed · 3 contradicted · 2 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "circle",
@@ -788,14 +804,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/easy-bundles.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#easy-bundles",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 6",
    "1 confirmed · 1 contradicted · 4 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Easy Bundles hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 6; 1 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/easy-bundles-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/easy-bundles.svg\" width=\"340\" height=\"115\" alt=\"Easy Bundles hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 6; 1 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Easy Bundles sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 1 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/easy-bundles-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/easy-bundles.svg\" width=\"340\" height=\"132\" alt=\"Easy Bundles sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 6; 1 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "easy-popups-on-exit-intent",
@@ -930,14 +947,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/emailoctopus.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#emailoctopus",
   "tested_on": "2026-11-18",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 10",
    "5 confirmed · 1 not comparable · 4 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "EmailOctopus hands-on test by Marketing & Sales Software, 18 Nov 2026: Vendor claims checked 10; 5 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/emailoctopus-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/emailoctopus.svg\" width=\"340\" height=\"115\" alt=\"EmailOctopus hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 10; 5 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "EmailOctopus sign-up attempt by Marketing & Sales Software, 18 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 10; 5 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/emailoctopus-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/emailoctopus.svg\" width=\"340\" height=\"132\" alt=\"EmailOctopus sign-up attempt by Marketing &amp; Sales Software, 18 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 10; 5 confirmed · 1 not comparable · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "engagebay",
@@ -1040,14 +1058,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/essential-loyalty.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#essential-loyalty",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 9",
    "3 confirmed · 2 contradicted · 4 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Essential Loyalty hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/essential-loyalty-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/essential-loyalty.svg\" width=\"340\" height=\"115\" alt=\"Essential Loyalty hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Essential Loyalty sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/essential-loyalty-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/essential-loyalty.svg\" width=\"340\" height=\"132\" alt=\"Essential Loyalty sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "essential-trust-badges",
@@ -1196,14 +1215,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/froonze.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#froonze",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 8",
    "3 confirmed · 1 contradicted · 4 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Froonze hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 8; 3 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/froonze-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/froonze.svg\" width=\"340\" height=\"115\" alt=\"Froonze hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 8; 3 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Froonze sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 8; 3 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/froonze-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/froonze.svg\" width=\"340\" height=\"132\" alt=\"Froonze sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 8; 3 confirmed · 1 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "fullenrich",
@@ -1465,14 +1485,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/instapage.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#instapage",
   "tested_on": "2026-11-19",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 5",
    "4 confirmed · 1 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Instapage hands-on test by Marketing & Sales Software, 19 Nov 2026: Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/instapage-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/instapage.svg\" width=\"340\" height=\"115\" alt=\"Instapage hands-on test by Marketing &amp; Sales Software, 19 Nov 2026: Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Instapage sign-up attempt by Marketing & Sales Software, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/instapage-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/instapage.svg\" width=\"340\" height=\"132\" alt=\"Instapage sign-up attempt by Marketing &amp; Sales Software, 19 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 5; 4 confirmed · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "kartra",
@@ -1978,14 +1999,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/moosend.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#moosend",
   "tested_on": "2026-10-29",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 3",
    "3 confirmed",
    "Data export: file opened, re-import tested"
   ],
-  "alt": "Moosend hands-on test by Marketing & Sales Software, 29 Oct 2026: Vendor claims checked 3; 3 confirmed; Data export: file opened, re-import tested",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/moosend-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/moosend.svg\" width=\"340\" height=\"115\" alt=\"Moosend hands-on test by Marketing &amp; Sales Software, 29 Oct 2026: Vendor claims checked 3; 3 confirmed; Data export: file opened, re-import tested\"></a>"
+  "alt": "Moosend sign-up attempt by Marketing & Sales Software, 29 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 3 confirmed; Data export: file opened, re-import tested",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/moosend-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/moosend.svg\" width=\"340\" height=\"132\" alt=\"Moosend sign-up attempt by Marketing &amp; Sales Software, 29 Oct 2026: Stopped at sign-up; details in the review; Vendor claims checked 3; 3 confirmed; Data export: file opened, re-import tested\"></a>"
  },
  {
   "slug": "mx-ai",
@@ -2136,14 +2158,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/outsends.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#outsends",
   "tested_on": "2026-11-28",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 1",
    "1 confirmed",
    "Data export: route checked, file not opened"
   ],
-  "alt": "OutSends hands-on test by Marketing & Sales Software, 28 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/outsends-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/outsends.svg\" width=\"340\" height=\"115\" alt=\"OutSends hands-on test by Marketing &amp; Sales Software, 28 Nov 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
+  "alt": "OutSends sign-up attempt by Marketing & Sales Software, 28 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/outsends-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/outsends.svg\" width=\"340\" height=\"132\" alt=\"OutSends sign-up attempt by Marketing &amp; Sales Software, 28 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "pagefly",
@@ -2536,12 +2559,12 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/revive-social.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#revive-social",
   "tested_on": "2026-11-24",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
-   "No claim or export checks recorded"
+   "Stopped at sign-up; details in the review"
   ],
-  "alt": "Revive Social hands-on test by Marketing & Sales Software, 24 Nov 2026: No claim or export checks recorded",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/revive-social-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/revive-social.svg\" width=\"340\" height=\"81\" alt=\"Revive Social hands-on test by Marketing &amp; Sales Software, 24 Nov 2026: No claim or export checks recorded\"></a>"
+  "alt": "Revive Social sign-up attempt by Marketing & Sales Software, 24 Nov 2026: Stopped at sign-up; details in the review",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/revive-social-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/revive-social.svg\" width=\"340\" height=\"81\" alt=\"Revive Social sign-up attempt by Marketing &amp; Sales Software, 24 Nov 2026: Stopped at sign-up; details in the review\"></a>"
  },
  {
   "slug": "rewardful",
@@ -3501,14 +3524,15 @@
   "badge_svg": "https://marketingandsalessoftware.com/badges/upsellplus.svg",
   "badge_page": "https://marketingandsalessoftware.com/badges/#upsellplus",
   "tested_on": "2026-11-17",
-  "signup_blocked": false,
+  "signup_blocked": true,
   "lines": [
+   "Stopped at sign-up; details in the review",
    "Vendor claims checked: 12",
    "5 confirmed · 1 contradicted · 5 not testable · 1 out of date",
    "Data export: route checked, file not opened"
   ],
-  "alt": "UpsellPlus hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 12; 5 confirmed · 1 contradicted · 5 not testable · 1 out of date; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/upsellplus-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/upsellplus.svg\" width=\"340\" height=\"115\" alt=\"UpsellPlus hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 12; 5 confirmed · 1 contradicted · 5 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
+  "alt": "UpsellPlus sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 12; 5 confirmed · 1 contradicted · 5 not testable · 1 out of date; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/upsellplus-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/upsellplus.svg\" width=\"340\" height=\"132\" alt=\"UpsellPlus sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 12; 5 confirmed · 1 contradicted · 5 not testable · 1 out of date; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "vendoo",
