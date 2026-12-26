@@ -836,7 +836,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Instapage
 - Review: https://marketingandsalessoftware.com/instapage-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: After cancelling, Subscription said the plan features stay until 3 DEC 2026 and the first billing date became N/A.
 - Verdict: Instapage publishes its plan prices at instapage.com/plans. The 14-day trial needs a card and carries its own cap of 2,500 visitors.
 - Price: (re-verified 27 Nov 2026; amounts unchanged since 4 Sep) Instapage publishes its plan prices at instapage.com/plans. Our 26 August reading landed on the redirect, found no figures and concluded that prices had been withdrawn; the figures below match the last published rates this dossier already held, so the more likely explanation is a moved page rather than a withdrawal.
 
@@ -1078,7 +1078,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/marketerhire-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: MarketerHire: The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026).
-- Price: (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026). The pricing page and the separate FAQ page print no rates.
+- Price: (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 26 December 2026). The pricing page and the separate FAQ page print no rates.
 
 ## Marketing 360
 - Review: https://marketingandsalessoftware.com/marketing-360-review.html
@@ -1233,7 +1233,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## PartnerStack
 - Review: https://marketingandsalessoftware.com/partnerstack-review.html
 - Hands-on: tested by us on 2026-08-26
-- Verdict: PartnerStack: Only the self-serve Spark option has a public price. A record in the Partner API's customers endpoint is a tracked click, not a signup.
+- Verdict: PartnerStack: The three main plans have none. A record in the Partner API's customers endpoint is a tracked click, not a signup.
 - Price: (read 2026-08-26 on partnerstack.com/pricing; re-verified unchanged 2026-12-12 together with the SaaS Agreement) Only the self-serve Spark option has a public price, on its own page (partnerstack.com/platform/spark): $0 a month plus a 10% processing fee on the commissions you pay out, without recruiting from the PartnerStack Network (read 24 December 2026). The three main plans have none.
 
 ## Pecan AI
@@ -1707,7 +1707,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Smarty Discounts
 - Review: https://marketingandsalessoftware.com/smarty-discounts-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The app shows Free, Pro at $9.99 a month with unlimited discount rules, all discount types and a 7 day trial, and Custom at $99 a month. Our research lists Lite at $9.99 and Pro at $25.99 and says Buy X…
-- Verdict: Smarty Discounts, Two plans, billed in USD: Free and Pro. The app launched on 14 January 2025 and carried six reviews on 4 September 2026, all five stars.
+- Verdict: Smarty Discounts, The listing and the docs show two plans, billed in USD: Free and Pro. At the bottom of the ladder the support is thin.
 - Price: (read 2026-09-04 on apps.shopify.com/smarty-discount; the plan structure changed by 17 November 2026 and was re-read on 19 December 2026) The listing and the docs show two plans, billed in USD: Free and Pro. The app itself also showed a Custom plan at $99 a month in our test of 17 November 2026.
 
 ## Social Bar
@@ -1846,7 +1846,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/surveysparrow-review.html
 - Hands-on: tested by us on 2026-11-15. Measured 2026-11-15: The free plan counter read 0/75 with a reset on Feb 15 2027 and 1/75 after one own response, so the app gives 75 responses per quarter, as the plan card says. The FAQ says 50 per month, which would be 150…
 - Verdict: SurveySparrow: Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149. The conversational-survey UX is the draw.
-- Price: (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 24 December 2026 the yearly Starter and Business cards carry a SALE price: Starter €30 against a struck-through €39 and Business €60 against a struck-through €79 (€26 and €52 on 26 November). Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149, and the response allowances and users are…
+- Price: (re-read 26 November 2026 from a European server, so in euros; the dollar page was not re-read) On 24 and 26 December 2026 the yearly Starter and Business cards carry a SALE price: Starter €30 against a struck-through €39 and Business €60 against a struck-through €79 (€26 and €52 on 26 November). Basic stays €19 on yearly billing, the quarterly prices stay €39, €59 and €149, and the response allowances and users…
 
 ## Systeme.io
 - Review: https://marketingandsalessoftware.com/systeme-io-review.html
