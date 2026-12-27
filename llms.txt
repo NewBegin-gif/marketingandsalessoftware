@@ -1,6 +1,6 @@
 # Marketing & Sales Software
 
-> Independent reviews of marketing, sales, e-commerce and growth software. 353 full reviews live here as the canonical version, 179 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-27.
+> Independent reviews of marketing, sales, e-commerce and growth software. 355 full reviews live here as the canonical version, 179 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-27.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -203,7 +203,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Nextify.ai](https://marketingandsalessoftware.com/nextify-ai-review.html): tested 2026-09-07
 - [PartnerStack](https://marketingandsalessoftware.com/partnerstack-review.html): tested 2026-08-26
 
-## Reviews (353) — canonical versions
+## Reviews (355) — canonical versions
 - [24-7PressRelease Review (2026): $29 to $479 per Release](https://marketingandsalessoftware.com/24-7pressrelease-review.html): 24-7PressRelease: Visibility Boost is $49, described as structured regional online distribution. Every release is paid separately, from $29 to $479.
 - [ActiveCampaign Review (2026): From $15/mo, Tested Sep 2026](https://marketingandsalessoftware.com/activecampaign-review.html): ActiveCampaign: Starter $15 at 1,000, $39 at 2,500, $79 at 5,000, $109 at 7,500, $149 at 10,000, $231 at 15,000, $311 at 20,000, $391 at 25,000 contac
 - [AdCreative.ai Review (2026): $39/mo, Pay Per Download](https://marketingandsalessoftware.com/adcreative-ai-review.html): AdCreative.ai: $999 for 300 credits, $1,099 for 450 and $1,399 for 600. The meter counts downloads, not campaigns.
@@ -279,6 +279,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Content Raptor Review (2026): Closed to New Signups](https://marketingandsalessoftware.com/content-raptor-review.html): Content Raptor has closed to new signups and is winding down, checked on 25 December 2026. What it did, what it cost and where to look instead.
 - [Convert Review (2026): $299/mo for 100K Tested Users](https://marketingandsalessoftware.com/convert-review.html) (tested hands-on): Convert: Growth $399/mo, or $299/mo paid annually ($3,588/yr, which the page calls a 25% saving). The meter is tested users, and it keeps running.
 - [Crazy Egg Review (2026): Free Tier, Then $29/mo](https://marketingandsalessoftware.com/crazy-egg-review.html): Crazy Egg: A Free plan, no card required, covers web analytics, instant heatmaps, conversion analytics and surveys.
+- [CS Export Product Images Review (2026): Free to 100](https://marketingandsalessoftware.com/cs-export-product-images-review.html): CS Export Product Images: $29 a month, up to 1,000 images. You select by status, collection, vendor or date, and a reviewer wished for picking single 
 - [DataHawk Review (2026): Amazon Analytics From $299 a Month](https://marketingandsalessoftware.com/datahawk-review.html): DataHawk: The terms describe monthly and annual subscriptions, a free version and a 14-day free trial.
 - [Diginius Review (2026): From $75/mo, Checked Nov 2026](https://marketingandsalessoftware.com/diginius-review.html): Diginius: Essential $75 USD a month, Pro $250, Core $500 and marked Most Popular, Business by contact with sales.
 - [Doba Review (Tested): Dropshipping Plans From $29.99 a Month](https://marketingandsalessoftware.com/doba-review.html) (tested hands-on): Doba: Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. The subscription only buys access.
@@ -331,6 +332,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Grapevine Review (2026): From $25/mo, Tested Nov 2026](https://marketingandsalessoftware.com/grapevine-review.html) (tested hands-on): Grapevine: The self-serve plan, called Complete, at $25 a month, billed in USD every 30 days, with a 14-day free trial and no free tier.
 - [Guideflow Review (2026): Interactive Demos, Tested](https://marketingandsalessoftware.com/guideflow-review.html): Guideflow, Free: $0, 5 guideflows, 7 days of analytics, watermark. We tested only the screenshot route.
 - [Gushwork Review (2026): From $900/mo, Checked Dec 2026](https://marketingandsalessoftware.com/gushwork-review.html): Gushwork: The page states “Pricing starts at $900 /month”, billed monthly, cancel anytime. One published number, and it is the floor.
+- [Hagl Review (2026): No Monthly Fee, 1% of Sales](https://marketingandsalessoftware.com/hagl-review.html): Hagl, One plan, Pay As You Grow: $0 a month plus 1% of each sale made through Hagl. In our test the offer slider started at $13 although our minimum w
 - [Happy Birthday Discounts Review (2026): $10, Not Tested](https://marketingandsalessoftware.com/happy-birthday-discounts-review.html): Happy Birthday Discounts, Base: $10 a month, up to 1,000 members. When we installed it on a development store on 15 December 2026.
 - [Hello Bar Review (Tested 2026): Billed on Views, Not Signups](https://marketingandsalessoftware.com/hello-bar-review.html) (tested hands-on): Hello Bar: Growth is $39 a month billed monthly or $29 billed annually, up to 50,000 views a month. The meter is views, not results.
 - [HighLevel Review (2026): Agency CRM & Automation From $97/mo](https://marketingandsalessoftware.com/highlevel-review.html) (tested hands-on): HighLevel: Starter costs $97 a month and is meant for one business or a few clients. The headline plan price is only part of the bill.
