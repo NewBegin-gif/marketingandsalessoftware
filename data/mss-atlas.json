@@ -531,9 +531,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/apollo-review/",
    "from_price_usd_mo": 49.0,
    "entry_price": "$49",
-   "entry_price_terms": "per seat per month billed annually ($65 month to month, last read 1 October 2026)",
+   "entry_price_terms": "per seat/mo billed annually ($65 month to month, read 27 December 2026)",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
+   "price_note": "(re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they are $65 and $99 (read 27 December 2026), and the page still advertises a 24% saving on annual billing. Organization no longer has a list price: on 17 December 2026 its card read \"Custom Pricing billed annually\" with custom credits, where on 1 October it was $119 per seat ($149 monthly) with a three-seat minimum. Two team add-ons are priced on the same page, each per team per month billed annually: Inbound at $119 (Essentials) or $639 (Max), and the Advanced Dialer with international calling at $119. Credit-based limits mean the effective cost often runs higher.",
    "flags": [
     {
      "flag": "per_seat",
@@ -561,7 +561,7 @@
     },
     {
      "flag": "annual_lock",
-     "evidence": "Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing.",
+     "evidence": "Month to month they are $65 and $99 (read 27 December 2026), and the page still advertises a 24% saving on annual billing.",
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
@@ -1319,7 +1319,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Starter · per month for 400 activations a month…",
    "pricing_status": "public",
-   "price_note": "(plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month and how long data is kept. One activation is one full chat conversation, however many messages, one quiz submission, or one question a shopper asks in the Reviews block, and all three draw on the same allowance (read 24 December 2026). Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing). Starter is $19 a month for 400 activations with 30 days of data. Growth is $49 for 1,000 with 60 days. Pro is $89 for 2,000 with 90 days. Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000, all with unlimited data history; Enterprise is custom above 11,000. Paid plans have a 14-day free trial, and yearly billing is 20% off (the Shopify listing shows $182.40, $470.40 and $854.40 a year for Starter, Growth and Pro). On paid plans you can switch on extra activations at $0.10 each, capped at the plan's monthly price. The Shopify listing shows only Free, Starter, Growth and Pro; the vendor's pricing page adds Advanced, Business, Scale and Enterprise. Brandye is billed through Shopify, in USD every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 13 reviews, all five stars (read 9 Dec 2026).",
+   "price_note": "(plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month and how long data is kept. One activation is one full chat conversation, however many messages, one quiz submission, or one question a shopper asks in the Reviews block, and all three draw on the same allowance (read 24 December 2026). Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing). Starter is $19 a month for 400 activations with 30 days of data. Growth is $49 for 1,000 with 60 days. Pro is $89 for 2,000 with 90 days. Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000, all with unlimited data history; Enterprise is custom above 11,000. Paid plans have a 14-day free trial, and yearly billing is 20% off (the Shopify listing shows $182.40, $470.40 and $854.40 a year for Starter, Growth and Pro; on brandye.com the yearly setting shows Advanced at $119, Business at $199 and Scale at $359 a month, read 27 December 2026). On paid plans you can switch on extra activations at $0.10 each, capped at the plan's monthly price. The Shopify listing shows only Free, Starter, Growth and Pro; the vendor's pricing page adds Advanced, Business, Scale and Enterprise. Brandye is billed through Shopify, in USD every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 13 reviews, all five stars (read 9 Dec 2026).",
    "flags": [
     {
      "flag": "free_tier",
@@ -4259,19 +4259,19 @@
    "entry_price": "$10",
    "entry_price_terms": "Starter · Starter is $10 a month or $100 a year",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-11 on the Shopify App Store listing, US dollars) Kedra has a Free plan and three paid plans. Free covers an AI visibility check on 5 AI engines, 3 AI fixes drafted and applied for you, llms.txt and agents.md files, and visits from ChatGPT and other AI assistants for the last 30 days. Starter costs $10 a month or $100 a year and adds a weekly visibility check, 15 AI fixes a month and 90 days of AI traffic and sales analytics. Grow costs $25 a month or $216 a year and adds daily tracking in 1 market, 12 buyer questions on ChatGPT and Gemini, 40 AI fixes a month with a fix autopilot, and 5 AI blog posts a month. Pro costs $79 a month or $708 a year and adds tracking in 3 markets, 30 buyer questions, unlimited AI fixes and 15 blog posts a month. The listing shows a 10-day free trial on Starter and Grow. Charges run through your Shopify bill, and we approved no payment, so any tax or currency conversion is not known. An earlier reading on 18 October 2026 also showed a Scale plan at $199 a month; it is not on the listing now.",
+   "price_note": "(read 2026-11-11 on the Shopify App Store listing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) Kedra has a Free plan and three paid plans. Free covers an AI visibility check on 5 AI engines, 3 AI fixes drafted and applied for you, llms.txt and agents.md files, and visits from ChatGPT and other AI assistants for the last 30 days. Starter costs $10 a month or $100 a year and adds a weekly visibility check, 15 AI fixes a month and 90 days of AI traffic and sales analytics. Grow costs $25 a month or $216 a year and adds daily tracking in 1 market, 12 buyer questions on ChatGPT and Gemini, 40 AI fixes a month with a fix autopilot, and 5 AI blog posts a month. Pro costs $79 a month or $708 a year and adds tracking in 3 markets, 30 buyer questions, unlimited AI fixes and 15 blog posts a month. The listing shows a 10-day free trial on Starter and Grow. Charges run through your Shopify bill, and we approved no payment, so any tax or currency conversion is not known. An earlier reading on 18 October 2026 also showed a Scale plan at $199 a month; it is not on the listing now.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-11 on the Shopify App Store listing, US dollars) Kedra has a Free plan and three paid plans.",
+     "evidence": "(read 2026-11-11 on the Shopify App Store listing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) Kedra has a Free plan and three paid plans.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/kedra-ai-index",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-27"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-11",
+   "price_verified_at": "2026-12-27",
    "first_observed_at": "2026-11-11"
   },
   {
@@ -4714,7 +4714,7 @@
    "entry_price": "$18.75",
    "entry_price_terms": "a month billed yearly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial. The pricing page shows only the three paid tiers, but Later's help centre also documents a Free plan with 12 posts per profile a month and a Link in Bio page (read 24 December 2026). Included per plan: Starter 1 Social Set (one profile on each of eight networks), 1 user, 30 posts per profile a month and 5 AI credits; Growth 2 sets, 2 users, 180 posts and 50 credits; Scale 6 sets, 4 users, unlimited posts and 100 credits. Add-ons are sold on Growth and Scale only; the Starter card says extra Social Sets, users and AI credits are not available. On Growth and Scale extra Social Sets are $11.25 a month each, extra users $3.75 a month each, and extra AI credits $3.75 a month per 100 credits. Starter covers casual scheduling; Growth adds the inbox, approvals and longer analytics; Scale is aimed at enterprise-level analytics without an enterprise contract. Platform analytics reach back up to 3 months on Starter, a year on Growth and two years on Scale (read 29 November 2026). Prices are in USD and taxes are extra.",
+   "price_note": "(re-verified 2026-08-17, 2026-10-07 and 2026-11-29) Starter $18.75/month, Growth $37.50 and Scale $82.50, all billed yearly, which Later advertises as three months free and 25% off against monthly. Every plan opens with a 14-day trial. The pricing page shows only the three paid tiers, but Later's help centre also documents a Free plan with 12 posts per profile a month and a Link in Bio page (read 24 December 2026). Included per plan: Starter 1 Social Set (one profile on each of eight networks), 1 user, 30 posts per profile a month and 5 AI credits; Growth 2 sets, 2 users, 180 posts and 50 credits; Scale 6 sets, 4 users, unlimited posts and 100 credits. Add-ons are sold on Growth and Scale only; the Starter card says extra Social Sets, users and AI credits are not available. On Growth and Scale extra Social Sets are $11.25 a month each, extra users $3.75 a month each on yearly billing; billed monthly the plans are $25, $50 and $110, extra Social Sets $15 and extra users $5 (read 27 December 2026), and extra AI credits $3.75 a month per 100 credits. Starter covers casual scheduling; Growth adds the inbox, approvals and longer analytics; Scale is aimed at enterprise-level analytics without an enterprise contract. Platform analytics reach back up to 3 months on Starter, a year on Growth and two years on Scale (read 29 November 2026). Prices are in USD and taxes are extra.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -5457,7 +5457,7 @@
      "evidence_excerpt": "Instead of a subscription you can buy email credits outright with no expiry: 350,000 for $350, 500,000 for $500, 750,000 for $750 and 1,000,000 for $1,000 — a flat $0.001 per email with no volume dis…",
      "source_url": "https://moosend.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-27"
     },
     {
      "flag": "addons_extra",
@@ -5465,11 +5465,11 @@
      "evidence_excerpt": "Above Pro the page shows Moosend+ (a custom plan assembled from add-ons: dedicated IPs, transactional emails, audience discovery, custom dashboards, hosted files, extra team members, SSO and SAML) an…",
      "source_url": "https://moosend.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-30"
+     "verified_at": "2026-12-27"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-30",
+   "price_verified_at": "2026-12-27",
    "first_observed_at": "2026-09-06"
   },
   {
@@ -6015,7 +6015,7 @@
    "entry_price": "$19.99",
    "entry_price_terms": "Starter · Standard monthly prices",
    "pricing_status": "public",
-   "price_note": "On 25 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy. We do not know whether or when sales resume, so check the site before you plan around the prices below. (read 2026-11-11 on p2cos.com/pricing, US dollars) At that time P2COS sold three plans. Starter is $19.99 a month for solo operators, with 1 business setup. Pro is $39.99 a month with up to 2 business setups and the discovery, research and outreach workflows. Power is $69.99 a month with up to 3 business setups and the commercial workflow, documents and analytics. Annual standard prices are $199.99, $399.99 and $699.99. The page shows Early Access discounts of 70%, 35% and 25%, which bring the monthly prices to $6.00, $25.99 and $52.49 with a code applied at checkout; those are Early Access prices, so plan on the standard price later. A separate Founder Lifetime licence costs $399.99 once, is limited to the first 500 verified buyers and covers desktop software, updates and major upgrades; the page says charges from third-party services, email or model providers are not included, and it offers a 14-day full refund on Founder Lifetime only. Checkout runs through Lemon Squeezy. A free account is available, but the page says a valid licence is needed to use the software. We did not open checkout, so the tax added is not known.",
+   "price_note": "On 25 and 27 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy. We do not know whether or when sales resume, so check the site before you plan around the prices below. (read 2026-11-11 on p2cos.com/pricing, US dollars) At that time P2COS sold three plans. Starter is $19.99 a month for solo operators, with 1 business setup. Pro is $39.99 a month with up to 2 business setups and the discovery, research and outreach workflows. Power is $69.99 a month with up to 3 business setups and the commercial workflow, documents and analytics. Annual standard prices are $199.99, $399.99 and $699.99. The page shows Early Access discounts of 70%, 35% and 25%, which bring the monthly prices to $6.00, $25.99 and $52.49 with a code applied at checkout; those are Early Access prices, so plan on the standard price later. A separate Founder Lifetime licence costs $399.99 once, is limited to the first 500 verified buyers and covers desktop software, updates and major upgrades; the page says charges from third-party services, email or model providers are not included, and it offers a 14-day full refund on Founder Lifetime only. Checkout runs through Lemon Squeezy. A free account is available, but the page says a valid licence is needed to use the software. We did not open checkout, so the tax added is not known.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-11",
@@ -6530,7 +6530,7 @@
    "entry_price": "€69",
    "entry_price_terms": "Campaigns · per month billed annually, 1 seat included",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-07 on user.com/pricing in a browser render, prices in EUR as the page prints them, billed annually; re-verified 2026-11-13 with a plain fetch) Positive User, the platform formerly called User.com and now part of the French Positive group, sells a Marketing Suite in three plans. Campaigns is €69 a month billed annually with 1 seat: email, SMS and WhatsApp marketing, the drag-and-drop editor, a library of ready-made workflows, unlimited contacts, up to 60,000 emails a year, up to 6,000 WhatsApp messages a year and 5 active workflows. Marketing Automation Suite is €199 a month with 2 seats and adds real-time visitor tracking, website personalisation, pop-ups (web and event tracking starts on the €499 plan, read 26 December 2026), a 360-degree contact view, advanced segmentation and AI agents, with 24,000 WhatsApp messages a year, 20 active workflows, 50 forms and 50 landing pages. Customer Engagement Platform is €499 a month with 2 seats and adds product recommendations, web push and the advanced data platform, with up to 120,000 WhatsApp messages a year, 100 workflows, 100 forms and 100 landing pages. Every plan includes up to 60,000 emails a year. Extra seats cost €69, €99 or €199 a seat a month billed annually, depending on the plan. Add-ons: Loyalty Program €199 a month, Sales €59, Customer Service €59 and Mobile App Marketing €59, all billed annually; on Campaigns, forms and landing pages were €29 a month each on 7 October (€49 each on 13 November). A separate Data & Activation Suite for teams of 10 or more users was not priced on the page on 7 October. The FAQ says monthly billing exists, but the page prints only annual prices; the free trial lasts 7 days with no card, auto-renewal is on by default, and cancelling stops the renewal without a refund. Re-read on 13 November 2026: the three Marketing Suite prices, included seats and extra-seat prices are unchanged. The page now gives the allowances per month, 5,000 emails on every Marketing Suite plan and 500, 2,000 or 10,000 WhatsApp messages, the same totals as the yearly figures above. Three things changed. Forms and landing pages on Campaigns now cost €49 a month each, and the Marketing Automation Suite lists a Website Experience add-on at €59 a month. The Data & Activation Suite now has a published plan: Performance at €999 a month billed annually with 10 seats (extra seats €199 a seat a month), up to 300,000 emails a month, up to 100,000 marketing contacts and 10,000 WhatsApp messages a month; Limitless, with unlimited seats and sending, is priced through sales. The same page also sells a Newsletter Suite of rapidmail plans: Essential €15 and Professional €25 a month, or €20 for a single pay-as-you-go send. The FAQ now says add-ons are billed per seat, and that switching off auto-renewal on a Data & Activation plan takes 90 days' notice before the annual renewal date. Read again on 18 November 2026 during our own test: the pricing page now has a Monthly toggle, showing €89, €239 and €599 a month for the three plans with 5,000 emails a month, and on Campaigns forms and landing pages were back at €29 a month each. Our trial account showed 'Emails left: 10' above the campaign list.",
+   "price_note": "(read 2026-10-07 on user.com/pricing in a browser render, prices in EUR as the page prints them, billed annually; re-verified 2026-11-13 with a plain fetch) Positive User, the platform formerly called User.com and now part of the French Positive group, sells a Marketing Suite in three plans. Campaigns is €69 a month billed annually with 1 seat: email, SMS and WhatsApp marketing, the drag-and-drop editor, a library of ready-made workflows, unlimited contacts, up to 60,000 emails a year, up to 6,000 WhatsApp messages a year and 5 active workflows. Marketing Automation Suite is €199 a month with 2 seats and adds real-time visitor tracking, website personalisation, pop-ups (web and event tracking starts on the €499 plan, read 26 December 2026), a 360-degree contact view, advanced segmentation and AI agents, with 24,000 WhatsApp messages a year, 20 active workflows, 50 forms and 50 landing pages. Customer Engagement Platform is €499 a month with 2 seats and adds product recommendations, web push and the advanced data platform, with up to 120,000 WhatsApp messages a year, 100 workflows, 100 forms and 100 landing pages. Every plan includes up to 60,000 emails a year. Extra seats cost €69, €99 or €199 a seat a month billed annually, depending on the plan, or €89, €119 or €239 on monthly billing (read 27 December 2026). Add-ons: Loyalty Program €199 a month, Sales €59, Customer Service €59 and Mobile App Marketing €59, all billed annually; on Campaigns, forms and landing pages were €29 a month each on 7 October (€49 each on 13 November). A separate Data & Activation Suite for teams of 10 or more users was not priced on the page on 7 October. The FAQ says monthly billing exists, but the page prints only annual prices; the free trial lasts 7 days with no card, auto-renewal is on by default, and cancelling stops the renewal without a refund. Re-read on 13 November 2026: the three Marketing Suite prices, included seats and extra-seat prices are unchanged. The page now gives the allowances per month, 5,000 emails on every Marketing Suite plan and 500, 2,000 or 10,000 WhatsApp messages, the same totals as the yearly figures above. Three things changed. Forms and landing pages on Campaigns now cost €49 a month each, and the Marketing Automation Suite lists a Website Experience add-on at €59 a month. The Data & Activation Suite now has a published plan: Performance at €999 a month billed annually with 10 seats (extra seats €199 a seat a month), up to 300,000 emails a month, up to 100,000 marketing contacts and 10,000 WhatsApp messages a month; Limitless, with unlimited seats and sending, is priced through sales. The same page also sells a Newsletter Suite of rapidmail plans: Essential €15 and Professional €25 a month, or €20 for a single pay-as-you-go send. The FAQ now says add-ons are billed per seat, and that switching off auto-renewal on a Data & Activation plan takes 90 days' notice before the annual renewal date. Read again on 18 November 2026 during our own test: the pricing page now has a Monthly toggle, showing €89, €239 and €599 a month for the three plans with 5,000 emails a month (extra seats there cost €89, €119 or €239, read 27 December 2026), and on Campaigns forms and landing pages were back at €29 a month each. Our trial account showed 'Emails left: 10' above the campaign list.",
    "flags": [
     {
      "flag": "per_seat",
@@ -7002,10 +7002,10 @@
    "entry_price": "$48",
    "entry_price_terms": "Starter yearly · Starter is $48 a year for 1 site",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-11 on rankslide.com/pricing, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites. Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year. Pro covers 5 sites for $106 a year, shown as $8.83 a month. Agency covers 25 sites for $278 a year, shown as $23.17 a month. Scale is for more than 25 sites and is priced per site: the page shows $331.20 a year for 30 sites, and the per-site price on monthly billing falls from $5.00 for one site to $1.15 at the largest tier. Yearly billing is 20% cheaper than monthly. Every plan starts with a 14-day free trial and the page says no card is needed. We did not open checkout, so the tax added is not known.",
+   "price_note": "(read 2026-11-11 on rankslide.com/pricing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites. Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year. Pro covers 5 sites for $106 a year, shown as $8.83 a month. Agency covers 25 sites for $278 a year, shown as $23.17 a month. Scale is for more than 25 sites and is priced per site: the page shows $331.20 a year for 30 sites, and the per-site price on monthly billing falls from $5.00 for one site to $1.15 at the largest tier. Yearly billing is 20% cheaper than monthly. Every plan starts with a 14-day free trial and the page says no card is needed. We did not open checkout, so the tax added is not known.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-11",
+   "price_verified_at": "2026-12-27",
    "first_observed_at": "2026-11-11"
   },
   {
@@ -8171,7 +8171,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Starter · per monthly, Starter is $49 a month, listed against a $100 regular price…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan, a Pro plan and a custom Enterprise plan. Free costs $0 and covers an SEO audit of up to 100 pages (up to 5,000 on paid plans, read 26 December 2026), site health and page speed monitoring, an AI business profile, checks for broken links, duplicates and missing meta tags, an AI-search readiness check, Search Console and GA4 analytics, and one AI article once your site is connected (read 24 December 2026). Starter costs $49 a month, shown against a $100 regular price, or $470 a year shown against $1,200. It includes 1 website project, 30 AI articles a month, 100 AI images a month on top of the cover every article gets (read 24 December 2026), auto-publish on a schedule, keyword research, the site audit and support. Pro is $129 a month, or $1,238 a year (read 24 December 2026). Enterprise is priced through sales and lists unlimited projects and content generation. The page mentions no free trial. First-time subscribers can ask for a refund within 14 days of the first payment, but only if nothing has been generated on the account. Monthly article limits do not roll over, and cancelling keeps access to the end of the paid period with no prorated refund. We did not pay for Starter: the vendor set it to free for our test, and we generated one article, so we cannot judge the other 29. Re-read on 15 November 2026 with a plain fetch of seonix.ai/pricing: Free $0, Starter $49 a month or $470 a year, Enterprise through sales, unchanged. The Yearly toggle says \"Save 20%\": $470 against 12 x $49 = $588 is a 20% saving.",
+   "price_note": "(read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan, a Pro plan and a custom Enterprise plan. Free costs $0 and covers an SEO audit of up to 100 pages (up to 5,000 on paid plans, read 26 December 2026), site health and page speed monitoring, an AI business profile, checks for broken links, duplicates and missing meta tags, an AI-search readiness check, Search Console and GA4 analytics, and one AI article once your site is connected (read 24 December 2026). Starter costs $49 a month, shown against a $100 regular price, or $470 a year shown against $1,200. It includes 1 website project, 30 AI articles a month, 100 AI images a month on top of the cover every article gets (read 24 December 2026), auto-publish on a schedule, keyword research, the site audit and support. Pro is $129 a month, or $1,238 a year (read 24 December 2026). For many sites Seonix offers custom volume and an account manager through sales (read 27 December 2026). The page mentions no free trial. First-time subscribers can ask for a refund within 14 days of the first payment, but only if nothing has been generated on the account. Monthly article limits do not roll over, and cancelling keeps access to the end of the paid period with no prorated refund. We did not pay for Starter: the vendor set it to free for our test, and we generated one article, so we cannot judge the other 29. Re-read on 15 November 2026 with a plain fetch of seonix.ai/pricing: Free $0, Starter $49 a month or $470 a year, Enterprise through sales, unchanged. The Yearly toggle says \"Save 20%\": $470 against 12 x $49 = $588 is a 20% saving.",
    "flags": [
     {
      "flag": "free_tier",
@@ -9102,7 +9102,7 @@
    "entry_price": "$17",
    "entry_price_terms": "Startup · per month for 5,000 contacts, 10 funnels and 5 courses",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-18 on systeme.io/pricing, US dollars a month; earlier: read 2026-11-17) Free $0: 2,000 contacts, 3 sales funnels with 15 funnel steps, 1 website, 1 blog, 1 course, 1 affiliate program, 1 custom domain, 1 automation rule, 1 workflow, 1 tag, 1 CRM pipeline, 1 email campaign, 500 students, no evergreen webinars, no card. The page structured data says Free processes up to $10,000 in total sales, then payment pages stop taking new sales until you upgrade (read 24 December 2026), and that accounts with no login or activity for 6 months are deactivated. Startup $17: 5,000 contacts, 10 funnels, 5 courses. Webinar $47: 10,000 contacts, 50 funnels, 20 courses, evergreen webinars. Unlimited $97: unlimited contacts, funnels, courses and automation rules. All plans: unlimited email sends, unlimited sub-accounts, 0% transaction fees. If you go over a limit, you get warnings for 3 days. From day 4 a paid plan moves up to the next plan automatically and a free account is restricted (read 26 December 2026). Annual billing is offered with 2 months free; the page prints no yearly total. Payments are non-refundable. A team tier is sold by call. In our test (18 Nov 2026) a new funnel was Active and public on the default systeme.io subdomain at once, the opt-in form refused addresses on a domain with no MX or A record, the templates offered were website templates with lorem ipsum text and no opt-in template, and Free pages showed \"Powered by systeme.io\". We have not paid for a plan.",
+   "price_note": "(read 2026-11-18 on systeme.io/pricing, US dollars a month; earlier: read 2026-11-17) Free $0: 2,000 contacts, 3 sales funnels with 15 funnel steps, 1 website, 1 blog, 1 course, 1 affiliate program, 1 custom domain, 1 automation rule, 1 workflow, 1 tag, 1 CRM pipeline, 1 email campaign, 500 students, no evergreen webinars, no card. The page structured data says Free processes up to $10,000 in total sales, then payment pages stop taking new sales until you upgrade (read 24 December 2026), and that accounts with no login or activity for 6 months are deactivated. Startup $17: 5,000 contacts, 10 funnels, 5 courses. Webinar $47: 10,000 contacts, 50 funnels, 20 courses, evergreen webinars. Unlimited $97: unlimited contacts, funnels, courses and automation rules. All plans: unlimited email sends, unlimited sub-accounts, 0% transaction fees. If you go over a limit, you get warnings for 3 days. From day 4 a paid plan moves up to the next plan automatically and a free account is restricted (read 26 December 2026). Annual billing is offered with 2 months free; on the yearly setting Startup is $170, Webinar $470 and Unlimited $970 a year (read 27 December 2026). Payments are non-refundable. A team tier is sold by call. In our test (18 Nov 2026) a new funnel was Active and public on the default systeme.io subdomain at once, the opt-in form refused addresses on a domain with no MX or A record, the templates offered were website templates with lorem ipsum text and no opt-in template, and Free pages showed \"Powered by systeme.io\". We have not paid for a plan.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -9114,7 +9114,7 @@
     },
     {
      "flag": "annual_lock",
-     "evidence": "Annual billing is offered with 2 months free; the page prints no yearly total.",
+     "evidence": "Annual billing is offered with 2 months free; on the yearly setting Startup is $170, Webinar $470 and Unlimited $970 a year (read 27 December 2026).",
      "evidence_excerpt": null,
      "source_url": "https://systeme.io/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -10005,7 +10005,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Basic · per month for 10,000 storefront clicks and 50 videos, billed through…",
    "pricing_status": "public",
-   "price_note": "(read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11) The Shopify listing shows four tiers, the vendor site six. Free: 500 storefront clicks a month and up to 5 video uploads, with every feature and AI product tagging included; the vendor site labels it Trial, $0 forever. Basic is $19 a month, or $182 a year, for 10,000 clicks and 50 videos. Growth is $49 a month, or $470 a year, for 30,000 clicks and 150 videos with priority email support. Pro is $79 a month, or $758 a year, for 75,000 clicks and 300 videos with priority email support. Two more tiers appear only on vy-reel.com: Scale at $129 a month for 150,000 clicks, 500 videos, advanced AI product tagging and priority in-app chat, and Enterprise at $199 a month for unlimited clicks and videos with dedicated support. Every paid tier starts with a 14-day free trial. Annual billing saves 20%; the listing quotes it as a yearly figure, while the vendor's own billing note says annual plans are charged as monthly payments at the discount rather than as one upfront charge. All charges are in USD through Shopify's billing, every 30 days.",
+   "price_note": "(read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11 and again on 2026-12-27) The Shopify listing shows four tiers, the vendor site six. Free: 500 storefront clicks a month and up to 5 video uploads, with every feature and AI product tagging included; the vendor site labels it Trial, $0 forever. Basic is $19 a month, or $182 a year, for 10,000 clicks and 50 videos. Growth is $49 a month, or $470 a year, for 30,000 clicks and 150 videos with priority email support. Pro is $79 a month, or $758 a year, for 75,000 clicks and 300 videos with priority email support. Two more tiers appear only on vy-reel.com: Scale at $129 a month for 150,000 clicks, 500 videos, advanced AI product tagging and priority in-app chat, and Enterprise at $199 a month for unlimited clicks and videos with dedicated support. Every paid tier starts with a 14-day free trial. Annual billing saves 20%; the listing quotes it as a yearly figure, while the vendor's own billing note says annual plans are charged as monthly payments at the discount rather than as one upfront charge. All charges are in USD through Shopify's billing, every 30 days.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -10013,7 +10013,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/vyreel",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-27"
     },
     {
      "flag": "annual_lock",
@@ -10021,7 +10021,7 @@
      "evidence_excerpt": "Annual billing saves 20%; the listing quotes it as a yearly figure, while the vendor's own billing note says annual plans are charged as monthly payments at the discount rather than as one upfront ch…",
      "source_url": "https://apps.shopify.com/vyreel",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-27"
     },
     {
      "flag": "free_tier",
@@ -10029,11 +10029,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/vyreel",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-11"
+     "verified_at": "2026-12-27"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-11",
+   "price_verified_at": "2026-12-27",
    "first_observed_at": "2026-09-24"
   },
   {

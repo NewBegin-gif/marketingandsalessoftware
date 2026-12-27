@@ -559,6 +559,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/carouselbot-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/carouselbot.svg\" width=\"340\" height=\"115\" alt=\"CarouselBot hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 9; 2 confirmed · 4 contradicted · 2 not comparable · 1 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "cartie-cart-drawer-upsell",
+  "name": "Cartie: Cart Drawer & Upsell",
+  "review_url": "https://marketingandsalessoftware.com/cartie-cart-drawer-upsell-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/cartie-cart-drawer-upsell.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#cartie-cart-drawer-upsell",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Cartie: Cart Drawer & Upsell hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/cartie-cart-drawer-upsell-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/cartie-cart-drawer-upsell.svg\" width=\"340\" height=\"81\" alt=\"Cartie: Cart Drawer &amp; Upsell hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "cartly",
   "name": "Cartly",
   "review_url": "https://marketingandsalessoftware.com/cartly-review.html",

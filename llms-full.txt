@@ -880,7 +880,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/kedra-ai-index-review.html
 - Hands-on: tested by us on 2026-11-16. Measured 2026-11-16: Vendor claim "All 6 AI engines checked". What we saw: The Free plan line says all 6 AI engines are checked. On the AI visibility page the checks AI shopping agents and Live crawler check read Not measured…
 - Verdict: Kedra AI Index: Kedra has a Free plan and three paid plans. It works only on Shopify, and the visibility results come from the vendor's own tests.
-- Price: (read 2026-11-11 on the Shopify App Store listing, US dollars) Kedra has a Free plan and three paid plans. Free covers an AI visibility check on 5 AI engines, 3 AI fixes drafted and applied for you, llms.txt and agents.md files, and visits from ChatGPT and other AI assistants for the last 30 days.
+- Price: (read 2026-11-11 on the Shopify App Store listing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) Kedra has a Free plan and three paid plans. Free covers an AI visibility check on 5 AI engines, 3 AI fixes drafted and applied for you, llms.txt and agents.md files, and visits from ChatGPT and other AI assistants for the last 30 days.
 
 ## Kedra Checkout Rules & Upsells
 - Review: https://marketingandsalessoftware.com/kedra-checkout-rules-upsells-review.html
@@ -1222,7 +1222,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/p2cos-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: P2COS: We do not know whether or when sales resume. On 25 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy.
-- Price: On 25 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy. We do not know whether or when sales resume, so check the site before you plan around the prices below.
+- Price: On 25 and 27 December 2026 p2cos.com showed only a Coming Soon page, with no prices and no plan to buy. We do not know whether or when sales resume, so check the site before you plan around the prices below.
 
 ## PageFly
 - Review: https://marketingandsalessoftware.com/pagefly-review.html
@@ -1420,7 +1420,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/rankslide-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: RankSlide: Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year. It only reads Google Search Console.
-- Price: (read 2026-11-11 on rankslide.com/pricing, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites. Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year.
+- Price: (read 2026-11-11 on rankslide.com/pricing and re-verified there on 2026-12-27 with every amount unchanged, US dollars) RankSlide sells four plans and says every plan includes every feature; the plans differ by the number of sites. Starter covers 1 site and costs $48 a year, shown as $4 a month on yearly billing against $60 a year.
 
 ## Rapid Search
 - Review: https://marketingandsalessoftware.com/rapid-search-review.html
@@ -2068,7 +2068,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/vyreel-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Billing page shows six plans: the four on the App Store listing plus Scale at $129 a month (150,000 clicks, 500 videos) and Enterprise at $199 a month (unlimited clicks and videos). The listing shows…
 - Verdict: VyReel: The vendor site labels it Trial, $0 forever. The meter is clicks, and nobody says what happens when you run out.
-- Price: (read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11) The Shopify listing shows four tiers, the vendor site six. Free: 500 storefront clicks a month and up to 5 video uploads, with every feature and AI product tagging included; the vendor site labels it Trial, $0 forever.
+- Price: (read 2026-09-24 on apps.shopify.com/vyreel and on the vendor's own pricing section at vy-reel.com; re-read unchanged on 2026-11-11 and again on 2026-12-27) The Shopify listing shows four tiers, the vendor site six. Free: 500 storefront clicks a month and up to 5 video uploads, with every feature and AI product tagging included; the vendor site labels it Trial, $0 forever.
 
 ## Warmup Inbox
 - Review: https://marketingandsalessoftware.com/warmup-inbox-review.html
