@@ -118,7 +118,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/apollo-review.html
 - Hands-on: tested by us on 2026-10-31. Measured 2026-10-31: A new account starts on a Professional trial; the add-on page showed '14 days left'. No card was needed.
 - Verdict: Apollo: A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually. The credit and export caps are the catch.
-- Price: (re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they were $65 and $99 when we last read that tab on 1 October 2026, and the page still advertises a 24% saving on annual billing.
+- Price: (re-verified 2026-12-17 on apollo.io/pricing in a rendered browser) A free plan (900 credits, 2 sequences); paid Basic $49 and Professional $79 per seat/mo billed annually, with 30,000 and 48,000 credits a seat. Month to month they are $65 and $99 (read 27 December 2026), and the page still advertises a 24% saving on annual billing.
 
 ## Assortion
 - Review: https://marketingandsalessoftware.com/assortion-review.html
