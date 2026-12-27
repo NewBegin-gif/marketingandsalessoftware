@@ -750,6 +750,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/convert-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/convert.svg\" width=\"340\" height=\"115\" alt=\"Convert hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 14; 7 confirmed · 2 contradicted · 5 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "cs-export-product-images",
+  "name": "CS Export Product Images",
+  "review_url": "https://marketingandsalessoftware.com/cs-export-product-images-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/cs-export-product-images.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#cs-export-product-images",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "CS Export Product Images hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/cs-export-product-images-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/cs-export-product-images.svg\" width=\"340\" height=\"81\" alt=\"CS Export Product Images hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "doba",
   "name": "Doba",
   "review_url": "https://marketingandsalessoftware.com/doba-review.html",
@@ -1348,6 +1362,20 @@
   ],
   "alt": "Guideflow hands-on test by Marketing & Sales Software, 26 Nov 2026: No claim or export checks recorded",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/guideflow-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/guideflow.svg\" width=\"340\" height=\"81\" alt=\"Guideflow hands-on test by Marketing &amp; Sales Software, 26 Nov 2026: No claim or export checks recorded\"></a>"
+ },
+ {
+  "slug": "hagl",
+  "name": "Hagl",
+  "review_url": "https://marketingandsalessoftware.com/hagl-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/hagl.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#hagl",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Hagl hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/hagl-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/hagl.svg\" width=\"340\" height=\"81\" alt=\"Hagl hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "hello-bar",
