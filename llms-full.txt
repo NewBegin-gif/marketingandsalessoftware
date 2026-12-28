@@ -1108,7 +1108,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/mktg-ai-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Mktg.ai/pricing no longer returns 404: it now serves a page titled 'mktg.ai pricing | What it costs and what you get'. The price is still not readable.
-- Price: No readable public price (re-verified 18 November 2026). mktg.ai/pricing no longer returns 404: it now serves a page titled 'mktg.ai pricing | What it costs and what you get', and the site also has an 'Enterprise Pricing' page, but both load their content in the browser and the served HTML carries no figure, so we publish no amount.
+- Price: (read 2026-12-28 on www.mktg.ai/pricing) Starter $99 a month: 1 brand, 1 channel, 2 seats, up to $100K a year in tracked media, 25,000 creative assets a year, 7-day free trial. Pro $399 a month: 1 brand, all channels, 5 seats, up to $2M a year in tracked media, 100,000 creative assets a year, Ask mktg.ai and real-time alerts, free trial.
 
 ## Moosend
 - Review: https://marketingandsalessoftware.com/moosend-review.html
@@ -1150,7 +1150,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/nicejob-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: NiceJob: Sites, a fully managed website, is an add-on on either plan at $99 a month plus a one-off $199 setup. Reporting and customization are fairly basic.
-- Price: (read 2026-12-24 on their own pricing page) Two software plans, both USD per month with a 14-day free trial, no contract and cancel anytime: Starter at $95 (SMS and email review requests, review widgets, social sharing, a team leaderboard and a reviews microsite) and Pro at $135 (everything in Starter plus Repeats, Referrals, Broadcasts, AI Replies, Gifts, NPS Surveys and Competitive Intel). Billing starts the…
+- Price: (read 2026-12-24 on their own pricing page) Two software plans, both USD per month with a 14-day free trial, no contract and cancel anytime: Starter at $95 (SMS and email review requests, review widgets, social sharing, a team leaderboard and a reviews microsite) and Pro at $135 (everything in Starter plus Repeats, Referrals, Broadcasts, AI Replies, NPS Surveys and Competitive Intel). Billing starts the day the…
 
 ## noCRM
 - Review: https://marketingandsalessoftware.com/nocrm-review.html
@@ -1198,7 +1198,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/optis-product-options-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: OPTIS Product Options, Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support, watermark removed.
-- Price: (read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support, watermark removed. Advanced is $9.99 a month: unlimited option sets, 15+ option types, price add-on, conditional logic, import and export, 5 file uploads per button and option styling, with a 14 day free trial.
+- Price: (read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support (read 28 December 2026). Advanced is $9.99 a month: unlimited option sets, 15+ option types, price add-on, conditional logic, import and export, 5 file uploads per button and option styling, with a 14 day free trial.
 
 ## Optizen
 - Review: https://marketingandsalessoftware.com/optizen-review.html
@@ -1737,8 +1737,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## SocialBee
 - Review: https://marketingandsalessoftware.com/socialbee-review.html
 - Hands-on: tested by us on 2026-11-05. Measured 2026-11-05: After sign-up the onboarding screen 'Connect social accounts' offers Facebook, Instagram, Threads, LinkedIn, TikTok, YouTube, Google, Pinterest, X and Bluesky. 'Continue' stays disabled until an account is…
-- Verdict: SocialBee: $2,148, $3,948 and $5,388 for the agency tiers. You are billed per social profile, not per person.
-- Price: (re-verified 2026-11-27 on socialbee.com/pricing/; first re-verified 2026-09-22. The monthly amounts are unchanged to the cent.
+- Verdict: SocialBee: Yearly billing is $290, $490 and $990 for Bootstrap, Accelerate and Pro, shown as 16% off. You are billed per social profile, not per person.
+- Price: (re-verified 2026-12-28 on socialbee.com/pricing/; first re-verified 2026-09-22. The monthly amounts are unchanged to the cent.
 
 ## SocialDesk
 - Review: https://marketingandsalessoftware.com/socialdesk-review.html
@@ -1960,7 +1960,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/ueni-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: UENI: Every tier carries the same setup fee of $599, currently promoted at $79 (the page banner reads 'EARLY BLACK FRIDAY' and 'SAVE $520').
-- Price: (re-verified 2026-11-18 on ueni.com/en-us/pricing and ueni.com/llms.txt; the separate Ecommerce tier recorded on 2026-09-09 and 2026-09-26 is no longer offered) A done-for-you website, now sold in three tiers. Every tier carries the same setup fee of $599, currently promoted at $79 (the page banner reads 'EARLY BLACK FRIDAY' and 'SAVE $520').
+- Price: (re-verified 2026-11-18 on ueni.com/en-us/pricing and ueni.com/llms.txt; the separate Ecommerce tier recorded on 2026-09-09 and 2026-09-26 is no longer offered) A done-for-you website, now sold in three tiers. Every tier carries the same setup fee of $599, currently promoted at $79 (the page banner reads 'DECEMBER SALE' and 'SAVE $520', read 28 December 2026).
 
 ## Unbounce
 - Review: https://marketingandsalessoftware.com/unbounce-review.html

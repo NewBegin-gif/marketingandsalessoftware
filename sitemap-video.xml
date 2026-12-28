@@ -25,7 +25,7 @@
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/M06vql51EmY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>AddressHero Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Minimal does not validate against address databases or correct automatically. Pay per Order bills every order it checks, including correct ones, and the docs say you cannot set a spending stop lower than the default. Pay per Address depends on the shipping country: $0.01 US and Canada, $0.02 Germany, Austria and Switzerland, $0.04 UK and $0.03 elsewhere (read 26 December 2026). Our size table uses the $0.01 rate. Prices exclude taxes.</video:description>
+      <video:description>Minimal does not validate against address databases or correct automatically. Pay per Order bills every order it checks, including correct ones, and the pricing page and the docs disagree on whether you can set the usage cap below its $2,500 default (read 28 December 2026). Pay per Address depends on the shipping country: $0.01 US and Canada, $0.02 Germany, Austria and Switzerland, $0.04 UK and $0.03 elsewhere (read 26 December 2026). Our size table uses the $0.01 rate. Prices exclude taxes.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/M06vql51EmY</video:player_loc>
     <video:publication_date>2026-12-08T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -35,7 +35,7 @@
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PiRRQwuxZE8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Adwave Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Most of the product sits behind an account, so we could not see the ad formats, targeting options or reporting before signing up. Agencies need a separate licence from $499 a month (read 24 December 2026).</video:description>
+      <video:description>Most of the product sits behind an account, so we could not see the ad formats, targeting options or reporting before signing up. Agencies that pay for client ads need a paid plan: 15% of the first $25,000 of ad cost a month, with a minimum of $250 (read 28 December 2026).</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/PiRRQwuxZE8</video:player_loc>
     <video:publication_date>2026-12-03T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1243,7 +1243,7 @@ Two smaller things worth knowing before you install. The &quot;Free plan availab
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/NTU0Lns-w_o/hqdefault.jpg</video:thumbnail_loc>
       <video:title>MailVeri Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The accuracy and savings figures come from MailVeri’s own pricing page and comparison tables. Credits are one-time purchases, so there is no plan for monthly cleaning. The page does not name refund terms. The site promises files of up to 1,000,000 rows and 100 MB, but in our test on 18 November 2026 the Free Plan&#x27;s upload screen allowed 100,000 emails per list and 10 MB. MailVeri&#x27;s co-founder told us in writing on 19 November 2026 that the 10 MB cap applies only to the Free Plan and that paid packs unlock 100 MB; we did not buy a pack, so we could not check that.</video:description>
+      <video:description>The accuracy and savings figures come from MailVeri’s own pricing page and comparison tables. Credits are one-time purchases, so there is no plan for monthly cleaning. All credit purchases are final and non-refundable (pricing page, read 28 December 2026), so test with the free credits first. The site promises files of up to 1,000,000 rows and 100 MB, but in our test on 18 November 2026 the Free Plan&#x27;s upload screen allowed 100,000 emails per list and 10 MB. MailVeri&#x27;s co-founder told us in writing on 19 November 2026 that the 10 MB cap applies only to the Free Plan and that paid packs unlock 100 MB; we did not buy a pack, so we could not check that.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/NTU0Lns-w_o</video:player_loc>
     <video:publication_date>2026-12-04T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1343,7 +1343,7 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/1WXDCACS9tM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>OPTIS Product Options Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The free plan lets you use price add-ons and conditional logic on one product only; import and export need a paid plan (help centre, read 26 December 2026). For add-ons or logic on more products you need a paid plan. The listing says the free plan has no watermark, but a Powered by OPTIS Product Options badge showed under our field on the free plan. The app editor showed in Dutch and ignored our request for English. The app edits what shoppers see through an app embed that you switch on in the theme.</video:description>
+      <video:description>The free plan lets you use price add-ons and conditional logic on one product only; import and export need a paid plan (help centre, read 26 December 2026). For add-ons or logic on more products you need a paid plan. On the free plan a Powered by OPTIS Product Options badge showed under our field, and the listing does not promise to remove it (read 28 December 2026). The app editor showed in Dutch and ignored our request for English. The app edits what shoppers see through an app embed that you switch on in the theme.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/1WXDCACS9tM</video:player_loc>
     <video:publication_date>2026-12-17T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1493,7 +1493,7 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/dUubCltBHPY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Postplanify Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Every plan starts at $99 a month, and the trial needs a card and renews itself. In our 8 December test YouTube stopped at &#x27;No channels found&#x27;; it connected on 11 December, but we never posted there. The media library had no delete option in our 8 December test; it was fixed afterwards (retested 11 December 2026). We ran no bulk upload, inbox or report.</video:description>
+      <video:description>Every plan starts at $99 a month, and the trial needs a card and renews itself. In our 8 December test YouTube stopped at &#x27;No channels found&#x27;; it connected on 11 December, but we never posted there. The media library had no delete option in our 8 December test; it was fixed afterwards (retested 11 December 2026). We ran no bulk upload and did not use the inbox.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/dUubCltBHPY</video:player_loc>
     <video:publication_date>2026-12-10T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -2185,6 +2185,16 @@ The features most stores would pay for sit on the $49 tier. Estimated delivery d
       <video:description>The tier jumps are steep and a lot is gated: analytics are capped at 60 days on the entry plan (read 25 December 2026), only the first three plans have fixed prices, a second user means $99 a month, and reaching a plan&#x27;s scan limit stops your dynamic codes. It&#x27;s a real QR platform, but overkill if you just want the occasional code.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/AiLWMyFwF-4</video:player_loc>
     <video:publication_date>2026-08-26T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marketingandsalessoftware.com/upload-lift-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/NPzrg1Xwa8A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Upload-Lift Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>The free plan limits files to 10 MB and links only 50 uploads to orders, and files are stored for 30 days. The AI setup wrote the customer label in Dutch although our prompt and the app were English. We did not test a placed order, the paid plans or the extensions, which cost $9 a month each.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/NPzrg1Xwa8A</video:player_loc>
+    <video:publication_date>2026-12-28T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
