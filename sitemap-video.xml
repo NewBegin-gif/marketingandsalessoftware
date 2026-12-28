@@ -139,7 +139,7 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/AlwntK-GrWQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>AutoWrite Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The honest thing to say about this one is that there is nothing to judge yet: on 18 August 2026 the App Store listing showed a rating of 0.0 from zero reviews, and on 9 October 2026 it still did. Not one merchant has publicly reported using it. That is not a criticism of the product, it is a statement about the evidence: an AI blog writer that nobody has reviewed is a bet, and it should be priced as one. The category it sits in is also crowded with tools that have years of track record behind them.</video:description>
+      <video:description>The honest thing to say about this one is that there is nothing to judge yet: on 18 August 2026 the App Store listing showed a rating of 0.0 from zero reviews, and on 9 October 2026 it still did. AutoWrite&#x27;s homepage quotes named merchants, but the App Store listing showed no reviews when we read it on 9 October 2026. That is not a criticism of the product, it is a statement about the evidence: an AI blog writer that nobody has reviewed is a bet, and it should be priced as one. The category it sits in is also crowded with tools that have years of track record behind them.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/AlwntK-GrWQ</video:player_loc>
     <video:publication_date>2026-09-14T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -159,7 +159,7 @@ And the billing unit is defined by the party doing the billing. You pay per &#x2
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gH0jqxj9Usc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Ava AI Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>The monthly price is a minutes allowance, not a flat fee: every minute past the bucket bills at $0.07 to $0.10, so a busy support line can cost far more than the headline. And keep the vendor&#x27;s marketing at arm&#x27;s length: Ava launched in September 2025 with just six App Store reviews, and the promoted 21–24x ROAS figures are the vendor&#x27;s own, not independently verified. There is no free plan, only a 7-day trial.</video:description>
+      <video:description>The monthly price is a minutes allowance, not a flat fee: every minute past the bucket bills at $0.07 to $0.10, so a busy support line can cost far more than the headline. And keep the vendor&#x27;s marketing at arm&#x27;s length: Ava launched in September 2025 with just six App Store reviews, and its 37x average ROAS for outbound abandoned-cart voice calls is an internal merchant average, not independently verified (read 28 December 2026). There is no free plan, only a 7-day trial.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/gH0jqxj9Usc</video:player_loc>
     <video:publication_date>2026-09-23T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -569,7 +569,7 @@ And its numbers are only as good as your cost prices. Gross margin comes out of 
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/9IznyxVhiaU/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Elite Site Optimizer Review (2026) — honest pricing &amp; who should skip it</video:title>
-      <video:description>Payments are non-refundable unless you cancel a new subscription within 24 hours of buying it, say the pricing FAQ and the refund policy (read 24 December 2026), so use the trial first. The page shows dollar signs without naming a currency. The AI Citation Report&#x27;s scope is not published, and usage overages are billed after the period and remain payable on cancellation.</video:description>
+      <video:description>Payments are non-refundable under any circumstances (read 28 December 2026), say the pricing FAQ and the refund policy (read 24 December 2026), so use the trial first. The page shows dollar signs without naming a currency. The AI Citation Report&#x27;s scope is not published, and usage overages are billed after the period and remain payable on cancellation.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/9IznyxVhiaU</video:player_loc>
     <video:publication_date>2026-11-16T00:00:00+00:00</video:publication_date>
     </video:video>
@@ -1436,6 +1436,16 @@ The vendor&#x27;s own pages also disagree on price: the llms.txt file lists Pro 
       <video:description>A premium theme is a strong starting point, not a finished store. The conversion lift comes from how you configure, populate and optimize it -- a $360 theme on a store with weak product pages or slow images still converts weakly. Heavily customized premium themes can also be more work to keep updated and can add page weight if you switch on every feature. Buy it for the design system and speed-to-launch, not as a magic conversion switch.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/INQB81BYmTQ</video:player_loc>
     <video:publication_date>2026-08-21T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marketingandsalessoftware.com/platmart-bulk-price-editor-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/E_gxJSxUVA8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Platmart Bulk Price Editor Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>The Free plan on the listing did not show up on the plan page inside our development store, and on Basic the scheduled price updates and cost fields were greyed out. We changed only one product with three variants. We did not test scheduling, many products, Markets or a real billing cycle.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/E_gxJSxUVA8</video:player_loc>
+    <video:publication_date>2026-12-26T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
   <url>
