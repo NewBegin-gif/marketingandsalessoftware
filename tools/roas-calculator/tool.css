@@ -353,3 +353,11 @@ footer nav[aria-label="Sister sites"] { max-width: none !important; text-align: 
 nav.snav a.snav-merk, nav.snav a.snav-cta, nav.snav a.snav-cta2 { align-items: center; }
 nav.snav a.snav-merk, nav.snav a.snav-cta { display: inline-flex; }
 @media (min-width: 1051px) { nav.snav a.snav-cta2 { display: inline-flex; } nav.snav .snav-links a, nav.snav .snav-meer > button { min-height: 44px; display: inline-flex; align-items: center; } } }
+
+/* strook */
+@media screen and (max-width: 760px) {
+  .instrument .readout { top: var(--nav-h, 60px); }
+  .bc .bc-nu { display: none; }
+  .bc { margin-bottom: 4px; }
+}
+body[data-brand="roas"] a { text-decoration-color: var(--signal) !important; }

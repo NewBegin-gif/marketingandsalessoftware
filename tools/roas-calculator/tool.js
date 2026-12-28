@@ -499,6 +499,7 @@ function paymentAdapter({ $, field, apply }) {
   }
 
   return {
+    grouping: true,
     calculate: calculatePayment,
     overflow: (_, model) => !Number.isFinite(model.feeShare) || !Number.isFinite(model.yearFee ?? 0) ? "fixed" : null,
     readHash(params) {
@@ -752,5 +753,17 @@ if (typeof document !== "undefined") {
   if (calculator) setupCalculator(calculator);
   document.documentElement.classList.add("enhanced");
 }
+
+// De uitkomstbalk plakt onder het menu, hoe hoog dat ook is (CEO 28 dec 2026).
+(() => {
+  const zet = () => {
+    const n = document.querySelector("nav.snav");
+    const h = n && /sticky|fixed/.test(getComputedStyle(n).position) ? n.getBoundingClientRect().height : 0;
+    document.documentElement.style.setProperty("--nav-h", h + "px");
+  };
+  zet();
+  addEventListener("load", zet);
+  addEventListener("resize", zet);
+})();
 
 document.addEventListener('input',function(e){if(window.__tg||!e.target.closest('.instrument')||typeof window.gtag!=='function')return;window.__tg=1;window.gtag('event','tool_use',{event_label:'roas'});});
