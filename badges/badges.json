@@ -1090,11 +1090,11 @@
   "lines": [
    "Stopped at sign-up; details in the review",
    "Vendor claims checked: 9",
-   "3 confirmed · 2 contradicted · 4 not testable",
+   "3 confirmed · 1 contradicted · 5 not testable",
    "Data export: route checked, file not opened"
   ],
-  "alt": "Essential Loyalty sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened",
-  "snippet": "<a href=\"https://marketingandsalessoftware.com/essential-loyalty-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/essential-loyalty.svg\" width=\"340\" height=\"132\" alt=\"Essential Loyalty sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 2 contradicted · 4 not testable; Data export: route checked, file not opened\"></a>"
+  "alt": "Essential Loyalty sign-up attempt by Marketing & Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 1 contradicted · 5 not testable; Data export: route checked, file not opened",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/essential-loyalty-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/essential-loyalty.svg\" width=\"340\" height=\"132\" alt=\"Essential Loyalty sign-up attempt by Marketing &amp; Sales Software, 17 Nov 2026: Stopped at sign-up; details in the review; Vendor claims checked 9; 3 confirmed · 1 contradicted · 5 not testable; Data export: route checked, file not opened\"></a>"
  },
  {
   "slug": "essential-trust-badges",

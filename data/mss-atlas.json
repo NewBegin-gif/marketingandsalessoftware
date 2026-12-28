@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 375 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 377 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 375,
-  "flags": 550,
+  "tools": 377,
+  "flags": 551,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -96,7 +96,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Minimal · Minimal $9.99 a month flat",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-25 on addresshero.com/pricing, US dollars) AddressHero sells three plans for Shopify stores, each with a 14-day free trial. Minimal costs $9.99 a month flat. Pay per Address costs from $0.01 per address, and the rate differs by region: on 17 November 2026 the Shopify listing gave $0.01 for the US and Canada, $0.02 for Germany, Austria and Switzerland, $0.04 for the UK and $0.03 elsewhere. Pay per Order costs $0.04 per order and is the plan the page recommends. Enterprise has no listed price and is for stores from 50,000 orders a month. The plans we read as Lite and Pro on 13 November are now called Minimal and Pay per Order. The terms say prices are net of applicable taxes, all charges are billed in USD, and recurring and usage-based charges are billed every 30 days. Minimal does not validate against address databases and does not correct automatically. Both usage-based plans do (feature table, read 25 December 2026). Per the vendor's docs, read 15 October 2026, the per-order plan adds post-checkout validation, automatic correction, customer prompts on the Thank You and Order Status pages, order tagging, on-hold workflows, customer emails and a Klaviyo integration. The per-order plan bills every validated order, whether the address was right or wrong; orders without a shipping address are not validated or billed. The docs say a self-configurable spending stop below the default limit does not exist today. We tested it on a development store, so we do not know the real cost for a store of your size.",
+   "price_note": "(read 2026-12-25 on addresshero.com/pricing, US dollars) AddressHero sells three plans for Shopify stores, each with a 14-day free trial. Minimal costs $9.99 a month flat. Pay per Address costs from $0.01 per address, and the rate differs by region: on 17 November 2026 the Shopify listing gave $0.01 for the US and Canada, $0.02 for Germany, Austria and Switzerland, $0.04 for the UK and $0.03 elsewhere. Pay per Order costs $0.04 per order and is the plan the page recommends. Enterprise has no listed price and is for stores from 50,000 orders a month. The plans we read as Lite and Pro on 13 November are now called Minimal and Pay per Order. The terms say prices are net of applicable taxes, all charges are billed in USD, and recurring and usage-based charges are billed every 30 days. Minimal does not validate against address databases and does not correct automatically. Both usage-based plans do (feature table, read 25 December 2026). Per the vendor's docs, read 15 October 2026, the per-order plan adds post-checkout validation, automatic correction, customer prompts on the Thank You and Order Status pages, order tagging, on-hold workflows, customer emails and a Klaviyo integration. The per-order plan bills every validated order, whether the address was right or wrong; orders without a shipping address are not validated or billed. The pricing page puts the usage cap at $2,500 per billing period by default and says you can set it from $10 to $25,000; the docs still say a stop below the default does not exist (read 28 December 2026). Check the setting in the app before you rely on it. We tested it on a development store, so we do not know the real cost for a store of your size.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -120,7 +120,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-11-09 on waverunner.adwave.com/pricing, the wallet and billing help page) Adwave has no subscription for businesses: you fund a prepaid wallet and live campaigns charge their daily budget from it. A top-up can be any amount from $30 to $50,000, with presets of $100, $250 and $1,000. The pricing page now says there is no card fee, so what you pay is what goes into your wallet (read 24 December 2026). In our session on 19 November 2026 a $50 card top-up still showed $1.81 on top, so check the total at checkout. Auto-refill is optional, with a default and minimum refill of $100. The page says the daily budget is the whole media bill, there are no hidden fees, and tracking, reporting and API access are free. For businesses the first campaign comes with free starter ads; making the full set up front and Ad Library extras use published unit prices, and agencies pay for every ad, including the first sample (read 26 December 2026). Agencies pay a monthly licence: the agencies guide read on 15 November 2026 lists Agency $499, Growth $1,999 and Scale $4,999 a month; managed client media is billed at cost from the agency wallet. Re-read on 15 November 2026 with a plain fetch of the wallet and billing page: top-ups $30 to $50,000, presets $100, $250 and $1,000, auto-refill default and minimum $100, unchanged.",
+   "price_note": "(read 2026-11-09 on waverunner.adwave.com/pricing, the wallet and billing help page) Adwave has no subscription for businesses: you fund a prepaid wallet and live campaigns charge their daily budget from it. A top-up can be any amount from $30 to $50,000, with presets of $100, $250 and $1,000. The pricing page now says there is no card fee, so what you pay is what goes into your wallet (read 24 December 2026). In our session on 19 November 2026 a $50 card top-up still showed $1.81 on top, so check the total at checkout. Auto-refill is optional, with a default and minimum refill of $100. The page says the daily budget is the whole media bill, there are no hidden fees, and tracking, reporting and API access are free. For businesses the first campaign comes with free starter ads; making the full set up front and Ad Library extras use published unit prices, and agencies pay for every ad, including the first sample (read 26 December 2026). Agencies can start free on Open, where clients pay the standard price by their own card. Paid agency plans charge 15% of the first $25,000 of ad cost in a month, 10% up to $100,000 and from 5% above that, or the plan minimum if that is higher: Pro $250, Scale $2,500 and Enterprise $7,500 a month (read 28 December 2026). In November the guide still listed fixed licences of $499, $1,999 and $4,999; managed client media is billed at cost from the agency wallet. Re-read on 15 November 2026 with a plain fetch of the wallet and billing page: top-ups $30 to $50,000, presets $100, $250 and $1,000, auto-refill default and minimum $100, unchanged.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-15",
@@ -135,7 +135,7 @@
    "entry_price": "$49",
    "entry_price_terms": "per month (read 26 December 2026)",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/adwisely and adwisely.com/pricing; earlier: price re-verified 2026-09-10, re-read unchanged 2026-09-27) Read on adwisely.com/pricing; every figure below stood unchanged from our previous reading on 2 August 2026. Both plans charge a monthly base fee plus 10% of ad spend above a set amount: $49 covering the first $500 of spend on Self-Serve and $249 covering the first $2,500 on Concierge (managed). At $5,000 of monthly spend the Self-Serve fee is therefore $499, not $549, and total monthly fees are capped at $3,249 on Concierge and $3,049 on Self-Serve (read 25 December 2026). 7-day free trial, no setup fee. Read again on 17 November 2026: adwisely.com/pricing still says the fee is 10% of ad spend with a minimum of $49 a month on Self-Serve and $249 on Concierge, and that the total monthly fee never exceeds $3,250, with a 7 day free trial. The Shopify listing (4.4 from 189 reviews) words it differently: Self-Serve is $49 a month and includes $500 of ad spend every 30 days, then 10% of the rest, up to $3,000 more; Concierge is $249 a month and includes $2,500 of ad spend every 30 days, then 10% of the rest, up to $3,000 more; ad spend is paid to Meta and Google; both carry a 7 day free trial. On the listing's wording $5,000 of monthly spend costs $499 on either plan, the same as the vendor's pricing page gives, and the ceilings come to $3,049 and $3,249 (our arithmetic). On 26 December 2026 the pricing page itself showed that formula: $49 a month plus 10% of ad spend over $500, and $249 a month plus 10% of ad spend over $2,500. We did not test the billing.",
+   "price_note": "(read 2026-11-17 on apps.shopify.com/adwisely and adwisely.com/pricing; earlier: price re-verified 2026-09-10, re-read unchanged 2026-09-27) Read on adwisely.com/pricing; every figure below stood unchanged from our previous reading on 2 August 2026. Both plans charge a monthly base fee plus 10% of ad spend above a set amount: $49 covering the first $500 of spend on Self-Serve and $249 covering the first $2,500 on Concierge (managed). At $5,000 of monthly spend the Self-Serve fee is therefore $499, not $549, and total monthly fees are capped at $3,249 on both plans (read 28 December 2026). 7-day free trial, no setup fee. Read again on 17 November 2026: adwisely.com/pricing still says the fee is 10% of ad spend with a minimum of $49 a month on Self-Serve and $249 on Concierge, and that the total monthly fee never exceeds $3,250, with a 7 day free trial. The Shopify listing (4.4 from 189 reviews) words it differently: Self-Serve is $49 a month and includes $500 of ad spend every 30 days, then 10% of the rest, up to $3,000 more; Concierge is $249 a month and includes $2,500 of ad spend every 30 days, then 10% of the rest, up to $3,000 more; ad spend is paid to Meta and Google; both carry a 7 day free trial. On the listing's wording $5,000 of monthly spend costs $499 on either plan, the same as the vendor's pricing page gives, and the ceilings come to $3,049 and $3,249 (our arithmetic). On 26 December 2026 the pricing page itself showed that formula: $49 a month plus 10% of ad spend over $500, and $249 a month plus 10% of ad spend over $2,500. We did not test the billing.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -183,7 +183,7 @@
    "entry_price": "$20",
    "entry_price_terms": "per client a month, billed annually ($25 month to month); from 25 clients it is a quote",
    "pricing_status": "public",
-   "price_note": "One published rate: $20 USD per client / month billed annually, with no clients included in the base, so cost scales directly with your roster (24 clients cost $480 a month; from 25 clients the vendor points to volume pricing on request). Month to month is $25 per client: the card never prints it, but the page's own schema.org block publishes an AggregateOffer with lowPrice $20 and highPrice $25, which is exactly the advertised \"Save 20% annually\". Add-ons on top: Rank Tracker $41.67/mo per 500 keywords, AI Tracker $20.83/mo per 250 credits. From 25 clients the vendor offers volume pricing on request instead of publishing a rate (re-verified 2026-09-11).",
+   "price_note": "One published rate: $20 USD per client / month billed annually, with no clients included in the base, so cost scales directly with your roster (24 clients cost $480 a month; from 25 clients the vendor points to volume pricing on request). Month to month is $25 per client: the card never prints it, but the page's own schema.org block publishes an AggregateOffer with lowPrice $20 and highPrice $25, which is exactly the advertised \"Save 20% annually\". Add-ons on top: Rank Tracker $41.67/mo per 500 keywords, AI Tracker $20.83/mo per 250 credits. From 25 clients the vendor offers volume pricing on request instead of publishing a rate (re-verified 2026-09-11). Re-read 28 December 2026 with a plain fetch: the page's schema.org block still gives Core at $20 per client and an AggregateOffer of $20 to $25 in USD, with 'Save 20% annually' and the 25+ clients volume pricing on request. That fetch showed the EUR view (EUR 17 per client billed annually, AI Tracker EUR 16.67 per 250 credits, Rank Tracker EUR 33.33 per 500 keywords), so the USD add-on amounts were not on the page we read that day.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -191,7 +191,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "addons_extra",
@@ -199,11 +199,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-26"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-26",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -2385,7 +2385,7 @@
    "entry_price": "$29.99",
    "entry_price_terms": "Limited · billed monthly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; prices in USD) Doba sells four subscription tiers. Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month); Enterprise is sold monthly or annually only. Basic has a 7-day trial and Standard a 5-day trial, each for US$0.99. The fees policy says the full fee of the chosen tier is charged automatically when the trial ends, and the terms limit trials to first-time users. The subscription is not the whole bill: the fees policy says product costs, shipping, drop or order handling fees and transaction charges are paid separately at the time of purchase. Paid add-ons such as the AI Store Builder renew on their own cycle. On refunds Doba's own pages disagree: the help centre says a full refund is issued automatically if you cancel within 72 hours of payment, the fees policy excludes trial subscriptions, and the terms say all fees, including subscription fees, are non-refundable.",
+   "price_note": "(read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; re-read 28 December 2026 with a plain fetch, all monthly, quarterly and annual amounts and both $0.99 trials unchanged; prices in USD) Doba sells four subscription tiers. Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month); Enterprise is sold monthly or annually only. Basic has a 7-day trial and Standard a 5-day trial, each for US$0.99. The fees policy says the full fee of the chosen tier is charged automatically when the trial ends, and the terms limit trials to first-time users. The subscription is not the whole bill: the fees policy says product costs, shipping, drop or order handling fees and transaction charges are paid separately at the time of purchase. Paid add-ons such as the AI Store Builder renew on their own cycle. On refunds Doba's own pages disagree: the help centre says a full refund is issued automatically if you cancel within 72 hours of payment, the fees policy excludes trial subscriptions, and the terms say all fees, including subscription fees, are non-refundable.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -2393,7 +2393,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.doba.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-03"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "annual_lock",
@@ -2401,11 +2401,11 @@
      "evidence_excerpt": "Quarterly billing takes 5% off (Limited $28.67, Basic $57.00, Standard $142.67 a month) and annual billing 15% (Limited $25.50, Basic $51.00, Standard $127.50 a month); Enterprise is sold monthly or …",
      "source_url": "https://www.doba.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-03"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-03",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": "2026-10-22"
   },
   {
@@ -3794,16 +3794,7 @@
    "entry_price_terms": null,
    "pricing_status": "see_details",
    "price_note": "(read 2026-12-27 on apps.shopify.com/hagl, US dollars) One plan, Pay As You Grow: $0 a month plus 1% of each sale made through Hagl. The listing says you only pay when Hagl helps you make a sale. On our development store the plan showed as Free to test, a test charge that is not billed, and we did not pay anything.",
-   "flags": [
-    {
-     "flag": "free_tier",
-     "evidence": "(read 2026-12-27 on apps.shopify.com/hagl, US dollars) One plan, Pay As You Grow: $0 a month plus 1% of each sale made through Hagl.",
-     "evidence_excerpt": null,
-     "source_url": "https://apps.shopify.com/hagl",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-27"
-    }
-   ],
+   "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-12-27",
    "first_observed_at": "2026-12-27"
@@ -4000,11 +3991,11 @@
    "entry_price": "$9",
    "entry_price_terms": "per month at 500 contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-29, every contact band read on their own pricing page; previously verified 2026-08-17) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24; Standard then climbs through $14, $28, $45, $73, $110, $180, $250 and $350 at the 1,000, 2,500, 5,000, 10,000, 15,000, 25,000, 35,000 and 50,000-contact bands. Premium steps through $27, $41, $73, $109, $159, $229, $309 and $399 at the same bands. Ultimate steps through $38, $53, $84, $128, $183, $258, $338 and $427. Standard covers templates, landing pages and automations; Premium adds unlimited users, social posting and the AI content assistant; Ultimate adds email verification, dynamic content and AI templates and images. Larger lists are quoted.",
+   "price_note": "(re-verified 2026-12-28, every contact band read on their own pricing page and unchanged since 2026-09-29) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. Paid yearly, the 500-contact plans cost $92, $163 and $245 a year; all other amounts here are for paying monthly. At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24; Standard then climbs through $14, $28, $45, $73, $110, $180, $250 and $350 at the 1,000, 2,500, 5,000, 10,000, 15,000, 25,000, 35,000 and 50,000-contact bands. Premium steps through $27, $41, $73, $109, $159, $229, $309 and $399 at the same bands. Ultimate steps through $38, $53, $84, $128, $183, $258, $338 and $427. Standard covers templates, landing pages and automations; Premium adds unlimited users, social posting and the AI content assistant; Ultimate adds email verification, dynamic content and AI templates and images. Larger lists are quoted.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-09-29",
-   "first_observed_at": "2026-09-29"
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "Imgify",
@@ -4395,7 +4386,7 @@
    "entry_price": "$7.99",
    "entry_price_terms": "per month (10 charts, no watermark)",
    "pricing_status": "public",
-   "price_note": "(read 5 September 2026 and re-read 19 September and 4 November 2026 on apps.shopify.com/kiwi-sizing, no amount changed) Four tiers, and the interesting line is not the price but the sentence under it. Free publishes up to three size charts with 24 templates (read 25 December 2026) and unlimited CSV import, and puts a Kiwi watermark on your storefront. Premium is $7.99 a month for up to ten charts, removes the watermark, adds Google Analytics and auto-translation into 34 languages (read 24 December 2026), and states plainly: no additional monthly charges. Plus, the tier the store marks Popular, is $14.99 for up to twenty charts and ten size recommenders. Ultimate is $26.99 for unlimited charts and recommenders. Both Plus and Ultimate carry the same caveat that Premium does not: additional charges apply based on order volume. The listing does not say how much, but the pricing page on kiwisizing.com does: Plus comes to $14.99 a month under 100 orders, $19.99 for 100 to 500, $34.99 for 500 to 2,000, $74.99 for 2,000 to 6,000, $134.99 for 6,000 to 10,000, $214.99 for 10,000 to 20,000 and $364.99 above 20,000 orders; Ultimate runs from $26.99 to $726.99 on the same steps (read 27 December 2026). Import credits are an optional add-on on every paid tier, and all three come with a 14-day free trial. The listing adds that all charges are billed in USD and that recurring and usage-based charges are billed every 30 days. So the cheapest paid plan is the only one with a flat bill; the other two follow your order count.",
+   "price_note": "(read 5 September 2026 and re-read 19 September, 4 November and 28 December 2026 on apps.shopify.com/kiwi-sizing, no amount changed) Four tiers, and the interesting line is not the price but the sentence under it. Free publishes up to three size charts with 24 templates (read 25 December 2026) and unlimited CSV import, and puts a Kiwi watermark on your storefront. Premium is $7.99 a month for up to ten charts, removes the watermark, adds Google Analytics and auto-translation into 34 languages (read 24 December 2026), and states plainly: no additional monthly charges. Plus, the tier the store marks Popular, is $14.99 for up to twenty charts and ten size recommenders. Ultimate is $26.99 for unlimited charts and recommenders. Both Plus and Ultimate carry the same caveat that Premium does not: additional charges apply based on order volume. The listing does not say how much, but the pricing page on kiwisizing.com does: Plus comes to $14.99 a month under 100 orders, $19.99 for 100 to 500, $34.99 for 500 to 2,000, $74.99 for 2,000 to 6,000, $134.99 for 6,000 to 10,000, $214.99 for 10,000 to 20,000 and $364.99 above 20,000 orders; Ultimate runs from $26.99 to $726.99 on the same steps (read 27 December 2026). Import credits are an optional add-on on every paid tier, and all three come with a 14-day free trial. The listing adds that all charges are billed in USD and that recurring and usage-based charges are billed every 30 days. So the cheapest paid plan is the only one with a flat bill; the other two follow your order count.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -4403,7 +4394,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/kiwi-sizing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-04"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "addons_extra",
@@ -4411,7 +4402,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/kiwi-sizing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-04"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "free_tier",
@@ -4419,11 +4410,11 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/kiwi-sizing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-04"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-04",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": null
   },
   {
@@ -5217,7 +5208,7 @@
    "entry_price": "$9",
    "entry_price_terms": "10,000 credits · per one-time, 10,000 credits $9",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-18 on mailveri.com and its pricing page and in our own test that day; earlier: read 2026-11-13 on mailveri.com/pricing, US dollars) MailVeri sells pay-as-you-go credit packs with no subscription, and the page says credits never expire. A new account gets 1,000 free credits. Packs cost $9 for 10,000 credits, $19 for 25,000, $39 for 50,000 (shown with a 20% bonus, 60,000 credits in total), $59 for 100,000, $119 for 250,000, $199 for 500,000, $299 for 1,000,000, $599 for 2,500,000 and $999 for 5,000,000. Above 5 million credits the page points to custom enterprise pricing. Every pack includes the same features: syntax, domain and SMTP checks, disposable, role-based, catch-all and full-inbox detection, file upload (the site says up to 1 million rows and 100 MB per file; the app's own upload screen in our test on 18 November 2026 said a maximum of 100,000 emails per list and 10 MB, so check the limit before you plan a one million row clean), a REST API and MCP server, webhooks and a 7-status report. The page compares its prices with other verifiers, and those figures are the vendor’s own. We did not buy credits, so we do not know the tax added or the refund terms. Read again on 18 November 2026: the pack prices and the 1,000 free credits are unchanged on the site and on the app's Buy Credits screen (nine packs from $9 for 10,000 credits to $999 for 5,000,000, with 60,000 credits in the $39 pack). The homepage and its FAQ still say files of up to 1,000,000 rows and 100 MB, and up to 1,000,000 emails per list. In our own test the same day the app's Upload Files screen said Maximum emails per list: 100,000 and Maximum file size is 10 MB. We did not upload anything larger, so we cannot say which limit is enforced. A test file of 20 invented addresses came back from the upload as 16 unique emails, with 4 rows without a valid email skipped. Verification took about 19 seconds and used 16 credits (1,000 down to 984); the results were 13 invalid and 3 disposable and none deliverable, risky, role account, catch all, full inbox or unknown, so those categories were not exercised. Lists are deleted automatically after 30 days. MailVeri's co-founder wrote to us on 19 November 2026 that every verified address uses 1 credit, including invalid and disposable ones, that Delete List only removes the uploaded file from their servers (it does not refund credits), and that the 10 MB file cap is only on the Free Plan while paid packs unlock 100 MB.",
+   "price_note": "(read 2026-11-18 on mailveri.com and its pricing page and in our own test that day; earlier: read 2026-11-13 on mailveri.com/pricing, US dollars) MailVeri sells pay-as-you-go credit packs with no subscription, and the page says credits never expire. A new account gets 1,000 free credits. Packs cost $9 for 10,000 credits, $19 for 25,000, $39 for 50,000 (shown with a 20% bonus, 60,000 credits in total), $59 for 100,000, $119 for 250,000, $199 for 500,000, $299 for 1,000,000, $599 for 2,500,000 and $999 for 5,000,000. Above 5 million credits the page points to custom enterprise pricing. Every pack includes the same features: syntax, domain and SMTP checks, disposable, role-based, catch-all and full-inbox detection, file upload (the site says up to 1 million rows and 100 MB per file; the app's own upload screen in our test on 18 November 2026 said a maximum of 100,000 emails per list and 10 MB, so check the limit before you plan a one million row clean), a REST API and MCP server, webhooks and a 7-status report. The page compares its prices with other verifiers, and those figures are the vendor’s own. We did not buy credits, so we do not know the tax added. The pricing page says all credit purchases are final and non-refundable (read 28 December 2026). Read again on 18 November 2026: the pack prices and the 1,000 free credits are unchanged on the site and on the app's Buy Credits screen (nine packs from $9 for 10,000 credits to $999 for 5,000,000, with 60,000 credits in the $39 pack). The homepage and its FAQ still say files of up to 1,000,000 rows and 100 MB, and up to 1,000,000 emails per list. In our own test the same day the app's Upload Files screen said Maximum emails per list: 100,000 and Maximum file size is 10 MB. We did not upload anything larger, so we cannot say which limit is enforced. A test file of 20 invented addresses came back from the upload as 16 unique emails, with 4 rows without a valid email skipped. Verification took about 19 seconds and used 16 credits (1,000 down to 984); the results were 13 invalid and 3 disposable and none deliverable, risky, role account, catch all, full inbox or unknown, so those categories were not exercised. Lists are deleted automatically after 30 days. MailVeri's co-founder wrote to us on 19 November 2026 that every verified address uses 1 credit, including invalid and disposable ones, that Delete List only removes the uploaded file from their servers (it does not refund credits), and that the 10 MB file cap is only on the Free Plan while paid packs unlock 100 MB.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -5305,19 +5296,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "quote_only",
-   "price_note": "(price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 26 December 2026). The pricing page and the separate FAQ page print no rates. The pricing page says there is \"no plan to pick and no retainer to guess at\" and that after one call you are matched with a marketer \"at a budget you agreed to\". Published terms: a free consultation with no obligation, a match within 24-48 hours, a two-week refundable trial, and month-to-month billing you can cancel at any time. The FAQ adds how it works: engagements are structured as a monthly retainer, with the marketer working to agreed priorities and outcomes instead of tracked hours; you are billed at project kick-off; if the first person does not work out during the initial two weeks you are rematched with another candidate, as part of the Service Contract signed at the start; invoices are monthly and can be reviewed before they are processed, by card or ACH. The hiring form routes you by budget, either to a call with a Growth Manager or to a further job brief with a follow-up.",
+   "price_note": "(price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23 and 2026-12-28, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 28 December 2026). The pricing page and the separate FAQ page print no rates. The pricing page says there is \"no plan to pick and no retainer to guess at\" and that after one call you are matched with a marketer \"at a budget you agreed to\". Published terms: a free consultation with no obligation, a match within 24-48 hours, a two-week refundable trial, and month-to-month billing you can cancel at any time. The FAQ adds how it works: engagements are structured as a monthly retainer, with the marketer working to agreed priorities and outcomes instead of tracked hours; you are billed at project kick-off; if the first person does not work out during the initial two weeks you are rematched with another candidate, as part of the Service Contract signed at the start; invoices are monthly and can be reviewed before they are processed, by card or ACH. The hiring form routes you by budget, either to a call with a Growth Manager or to a further job brief with a follow-up.",
    "flags": [
     {
      "flag": "quote_only",
-     "evidence": "Typical range $5,000 to $20,000+ a month on the homepage FAQ (read 24 December 2026), no fixed rate; matched to a marketer 'at a budget you agreed to' after a call, billed as a monthly retainer (re-verified 23 Oct 2026)",
+     "evidence": "Typical range $5,000 to $20,000+ a month on the homepage FAQ (read 28 December 2026), no fixed rate; matched to a marketer 'at a budget you agreed to' after a call, billed as a monthly retainer (re-verified 28 Dec 2026)",
      "evidence_excerpt": null,
      "source_url": "https://www.marketerhire.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-23"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-23",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": "2026-09-23"
   },
   {
@@ -5389,24 +5380,15 @@
    "category": "Marketing",
    "domain": "mktg.ai",
    "review_url": "https://aibuildermarketplace.com/b2b/mktg-ai-review/",
-   "from_price_usd_mo": null,
-   "entry_price": null,
-   "entry_price_terms": null,
-   "pricing_status": "quote_only",
-   "price_note": "No readable public price (re-verified 18 November 2026). mktg.ai/pricing no longer returns 404: it now serves a page titled 'mktg.ai pricing | What it costs and what you get', and the site also has an 'Enterprise Pricing' page, but both load their content in the browser and the served HTML carries no figure, so we publish no amount. The FAQ names Growth and Enterprise above the entry level: both include a dedicated customer success manager, SLA-backed response times and quarterly business reviews, and email support is on every plan. EU data residency is Enterprise-only, with US data centres the default. The site offers a pilot (one brand, one or two paid channels, one reporting cycle) and does not say whether it is paid. The llms.txt describes the product and carries no price.",
-   "flags": [
-    {
-     "flag": "quote_only",
-     "evidence": "No readable price: /pricing and /enterprise-pricing load their content in the browser and the served HTML has no figure (re-verified 18 Nov 2026)",
-     "evidence_excerpt": null,
-     "source_url": "https://mktg.ai/",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
-    }
-   ],
+   "from_price_usd_mo": 99.0,
+   "entry_price": "$99",
+   "entry_price_terms": "Starter · per month on monthly billing: one brand, one channel, 2 seats",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-28 on www.mktg.ai/pricing) Starter $99 a month: 1 brand, 1 channel, 2 seats, up to $100K a year in tracked media, 25,000 creative assets a year, 7-day free trial. Pro $399 a month: 1 brand, all channels, 5 seats, up to $2M a year in tracked media, 100,000 creative assets a year, Ask mktg.ai and real-time alerts, free trial. Both offer two months free when billed yearly. Enterprise is a flat yearly price set by your media spend, for brands above $2M in tracked media. Until November the page showed no figure. The FAQ names Growth and Enterprise above the entry level: both include a dedicated customer success manager, SLA-backed response times and quarterly business reviews, and email support is on every plan. EU data residency is Enterprise-only, with US data centres the default. The site offers a pilot (one brand, one or two paid channels, one reporting cycle) and does not say whether it is paid. The llms.txt describes the product and carries no price.",
+   "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
-   "first_observed_at": null
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "Modelize",
@@ -5639,7 +5621,7 @@
    "entry_price": "$95",
    "entry_price_terms": "Starter · per month for Starter",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-24 on their own pricing page) Two software plans, both USD per month with a 14-day free trial, no contract and cancel anytime: Starter at $95 (SMS and email review requests, review widgets, social sharing, a team leaderboard and a reviews microsite) and Pro at $135 (everything in Starter plus Repeats, Referrals, Broadcasts, AI Replies, Gifts, NPS Surveys and Competitive Intel). Billing starts the day the trial ends, and a plan change in either direction takes effect on the next billing cycle. Sites, a fully managed website, is an add-on on either plan at $99 a month plus a one-off $199 setup; an extra landing page is $145 one-time plus $15 a month, and a CMS for blogs, services or locations is $245 one-time plus $15 a month. Front Desk, an AI agent that handles leads on your website and phone, is an add-on at $99 USD a month, and enterprise, franchise and multi-location pricing is on request.",
+   "price_note": "(read 2026-12-24 on their own pricing page) Two software plans, both USD per month with a 14-day free trial, no contract and cancel anytime: Starter at $95 (SMS and email review requests, review widgets, social sharing, a team leaderboard and a reviews microsite) and Pro at $135 (everything in Starter plus Repeats, Referrals, Broadcasts, AI Replies, NPS Surveys and Competitive Intel). Billing starts the day the trial ends, and a plan change in either direction takes effect on the next billing cycle. Sites, a fully managed website, is an add-on on either plan at $99 a month plus a one-off $199 setup; an extra landing page is $145 one-time plus $15 a month, and a CMS for blogs, services or locations is $245 one-time plus $15 a month. Front Desk, an AI agent that handles leads on your website and phone, is an add-on at $99 USD a month, and enterprise, franchise and multi-location pricing is on request.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -5887,7 +5869,7 @@
    "entry_price": "$9.99",
    "entry_price_terms": "Advanced · per month, Advanced, the first paid plan, as listed on the Shopify App Store…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support, watermark removed. Advanced is $9.99 a month: unlimited option sets, 15+ option types, price add-on, conditional logic, import and export, 5 file uploads per button and option styling, with a 14 day free trial. Platinum is $19.99 a month: unlimited option types and features, 20 file uploads, option quantity, calendar language, editing options on the cart page and prioritised support, with a 14 day trial. Unlimited is $49.99 a month, for Shopify Plus: customisation service and 1-1 support, with a 14 day trial. All charges are billed in USD every 30 days. On our development store Shopify showed the Advanced Plan as a test charge of $9.99 every 30 days and we paid nothing.",
+   "price_note": "(read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support (read 28 December 2026). Advanced is $9.99 a month: unlimited option sets, 15+ option types, price add-on, conditional logic, import and export, 5 file uploads per button and option styling, with a 14 day free trial. Platinum is $19.99 a month: unlimited option types and features, 20 file uploads, option quantity, calendar language, editing options on the cart page and prioritised support, with a 14 day trial. Unlimited is $49.99 a month, for Shopify Plus: customisation service and 1-1 support, with a 14 day trial. All charges are billed in USD every 30 days. On our development store Shopify showed the Advanced Plan as a test charge of $9.99 every 30 days and we paid nothing.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -5899,7 +5881,7 @@
     },
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support, watermark removed.",
+     "evidence": "(read 2026-11-22 on apps.shopify.com/product-options-by-bss) Free plan: 10 variant option sets, 10+ product option types, analytics, email and live support (read 28 December 2026).",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/product-options-by-bss",
      "evidence_field": "dossier pricing notes and honest knock",
@@ -8509,7 +8491,7 @@
    "entry_price": "$29",
    "entry_price_terms": "per month, 5 profiles, 1 workspace, 1 user",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-11-27 on socialbee.com/pricing/; first re-verified 2026-09-22. The monthly amounts are unchanged to the cent. The yearly line is not consistent on this reading: the plan cards and the comparison table print yearly prices of $348, $588 and $1,188 for Bootstrap, Accelerate and Pro, and $2,148, $3,948 and $5,388 for the agency tiers, which is exactly twelve monthly payments, while the FAQ on the same page still says annual plans 'come with a discount of 16%'. On 22 September 2026 the page gave $290, $490 and $990 a year, and our 5 November 2026 hands-on test saw the same three figures in the app. The page was running a Black Friday offer at the time: code SOCIALBEEBF26 'by December 1' for 70% off monthly plans for 3 months ($8.70, $14.70 and $29.70 a month) or 50% off yearly plans for 1 year ($174, $294 and $594). Header terms: free 14-day trial with full Pro access and no card, and no contracts; the 30-day money-back guarantee we read in September is no longer on the page. Analytics history is capped at 3 months on Bootstrap against 2 years on every tier above it; content categories run 10 / 50 / unlimited and content sources 10 / 30 / unlimited. The add-on prices are printed on the pricing page again, unchanged from 30 August, and you buy them in the app) Bootstrap $29/month: 5 profiles, 1 workspace, 1 user. Accelerate $49/month: 10 profiles, 1 workspace, 1 user. Pro $99/month: 25 profiles, 5 workspaces, 3 users per workspace. Agency tiers billed monthly: Pro50 $179, Pro100 $329, Pro150 $449 for 50, 100 and 150 profiles, with 10, 20 and 30 workspaces and 5 users per workspace. Add-ons: 5 extra profiles $15/month or $150/year, an extra user $10/month or $100/year, an extra workspace $10/month or $100/year. AI generation is unlimited on every tier.",
+   "price_note": "(re-verified 2026-12-28 on socialbee.com/pricing/; first re-verified 2026-09-22. The monthly amounts are unchanged to the cent. Yearly billing is $290, $490 and $990 for Bootstrap, Accelerate and Pro, shown as 16% off. On 27 November 2026 the plan cards and the comparison table printed $348, $588 and $1,188 instead, and $2,148, $3,948 and $5,388 for the agency tiers, which is exactly twelve monthly payments, while the FAQ on the same page said annual plans 'come with a discount of 16%'. On 22 September 2026 the page gave $290, $490 and $990 a year, and our 5 November 2026 hands-on test saw the same three figures in the app. The page was running a Black Friday offer at the time: code SOCIALBEEBF26 'by December 1' for 70% off monthly plans for 3 months ($8.70, $14.70 and $29.70 a month) or 50% off yearly plans for 1 year ($174, $294 and $594). Header terms: free 14-day trial with full Pro access and no card, no contracts and a 30-day money-back guarantee. Analytics history is capped at 3 months on Bootstrap against 2 years on every tier above it; content categories run 10 / 50 / unlimited and content sources 10 / 30 / unlimited. The add-on prices are printed on the pricing page again, unchanged from 30 August, and you buy them in the app) Bootstrap $29/month: 5 profiles, 1 workspace, 1 user. Accelerate $49/month: 10 profiles, 1 workspace, 1 user. Pro $99/month: 25 profiles, 5 workspaces, 3 users per workspace. Agency tiers billed monthly: Pro50 $179, Pro100 $329, Pro150 $449 for 50, 100 and 150 profiles, with 10, 20 and 30 workspaces and 5 users per workspace. Add-ons: 5 extra profiles $15/month or $150/year, an extra user $10/month or $100/year, an extra workspace $10/month or $100/year. AI generation is unlimited on every tier.",
    "flags": [
     {
      "flag": "addons_extra",
@@ -8517,12 +8499,12 @@
      "evidence_excerpt": null,
      "source_url": "https://socialbee.com/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-27"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-27",
-   "first_observed_at": "2026-11-27"
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "SocialDesk",
@@ -8699,7 +8681,7 @@
    "entry_price": "$23",
    "entry_price_terms": "per month at the 200-order volume step (no free plan any more)",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and Stamped has removed its free plan (help centre, read 26 December 2026). The page now shows two product cards, Repeat and Reviews. Reviews is $23 a month at 200 orders, $99 at 1,000, $199 at 5,000, $399 at 20,000, $599 at 50,000 and $799 on Unlimited. Repeat shows no price at 200 or 1,000 orders and costs $299 at 5,000, $499 at 20,000, $999 at 50,000 and $1,999 on Unlimited. On 12 September 2026 the 5,000 step listed Repeat at $499 and Loyalty at $299 with a Multi-Product Bundle at $798, and every step from 20,000 up read \"Custom plan — Talk to Sales\". On 16 November there is no Loyalty card and no bundle card, while the FAQ on the same page still says plans start at $199 a month for a single product and $798 a month for multi-product access, and that all plans include unlimited orders. A pop-up offers 50% off a Stamped plan until the end of 2026, for new customers only and only after a call with the sales team. Plans include up to two domains, each additional store gets its first month free, and additional domains are $100/month each. Stamped's terms say fees exclude taxes. The page says nothing about overage charges. The Shopify listing, not available on 25 December 2026, showed four Reviews steps only on 17 November 2026: $23 for up to 200 orders a month, $99 for 1,000, $199 for 5,000 and $399 for 20,000. In our own test on 17 November 2026, a new install of the app started on a free plan, “Reviews (Lite)” at $0, with a banner saying “Upgrade your plan to process platform data and display reviews on site”: no products synced and no reviews could be shown. The app's plan screen sells Reviews from $23 up to $799 on Unlimited, and Loyalty on its own tab at $299 a month for up to 5,000 orders, $499 for 20,000, $699 for 50,000 and $899 on Unlimited. Shopify's approval screen for the $23 plan added an app spending limit of up to $56 per 30 days for charges based on use, and asked for a payment method; the plan screen says “Contact us to cancel”.",
+   "price_note": "(re-read 2026-12-03 on apps.shopify.com/product-reviews-addon and in our own test on a development store the same day; stamped.io/pricing read 16 November 2026 by plain fetch, the amount for each order step in the page's own HTML) Reviews starts at $23 a month for 200 orders, the bill follows monthly order volume per product, and Stamped has removed its free plan (help centre, read 26 December 2026). The page now shows two product cards, Repeat and Reviews. Reviews is $23 a month at 200 orders, $99 at 1,000, $199 at 5,000, $399 at 20,000, $599 at 50,000 and $799 on Unlimited. Repeat shows no price at 200 or 1,000 orders and costs $299 at 5,000, $499 at 20,000, $999 at 50,000 and $1,999 on Unlimited. On 12 September 2026 the 5,000 step listed Repeat at $499 and Loyalty at $299 with a Multi-Product Bundle at $798, and every step from 20,000 up read \"Custom plan — Talk to Sales\". On 16 November there is no Loyalty card and no bundle card, while the FAQ on the same page still says plans start at $199 a month for a single product and $798 a month for multi-product access, and that all plans include unlimited orders. A pop-up offers 50% off a Stamped plan until the end of 2026, for new customers only and only after a call with the sales team. Regional domains of one brand are bundled into one price based on total monthly orders, and each additional brand gets 20% off (read 28 December 2026). Stamped's terms say fees exclude taxes. The page says nothing about overage charges. The Shopify listing, not available on 25 December 2026, showed four Reviews steps only on 17 November 2026: $23 for up to 200 orders a month, $99 for 1,000, $199 for 5,000 and $399 for 20,000. In our own test on 17 November 2026, a new install of the app started on a free plan, “Reviews (Lite)” at $0, with a banner saying “Upgrade your plan to process platform data and display reviews on site”: no products synced and no reviews could be shown. The app's plan screen sells Reviews from $23 up to $799 on Unlimited, and Loyalty on its own tab at $299 a month for up to 5,000 orders, $499 for 20,000, $699 for 50,000 and $899 on Unlimited. Shopify's approval screen for the $23 plan added an app spending limit of up to $56 per 30 days for charges based on use, and asked for a payment method; the plan screen says “Contact us to cancel”.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -9552,7 +9534,7 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(re-verified 2026-11-18 on ueni.com/en-us/pricing and ueni.com/llms.txt; the separate Ecommerce tier recorded on 2026-09-09 and 2026-09-26 is no longer offered) A done-for-you website, now sold in three tiers. Every tier carries the same setup fee of $599, currently promoted at $79 (the page banner reads 'EARLY BLACK FRIDAY' and 'SAVE $520'). Launch is $24.99/mo and covers a custom-designed site, domain and SSL, hosting, one professional email address and 30 days of done-for-you edits. Plus is $59.00/mo and adds unlimited done-for-you edits, four email addresses, advanced SEO, Google Business Profile setup and management, calendar-synced online bookings, online payments for services, integrations such as live chat and lead forms, promotion on Google, Facebook and Instagram, and VIP phone support. Growth is $124.99/mo and adds a dedicated VIP Growth Team, a custom marketing plan, monthly one-on-one sessions, marketing across email, social, ads, SEO and reputation, and 2,000 words of fresh content a month. In the comparison table a basic shopping cart is ticked on all three tiers, while the full online store, abandoned cart recovery, product subscriptions, advanced bookings and deposits, and loyalty and reviews are ticked only on Growth. The yearly toggle ('Save ~17%') shows $20.83 a month ($249.90 billed annually) on Launch, $49.17 ($590) on Plus and $104.16 ($1,249.90) on Growth, which checks out at about 17% against twelve monthly payments. The two-year toggle says 'Save ~34%' and shows $18.74 ($449.82), $44.25 ($1,062) and $93.74 ($2,249.82); against twenty-four monthly payments ($599.76, $1,416 and $2,999.76) that is 25% off on every tier, not 34%. Transaction fees are 0% on every tier and there is a 30-day money-back guarantee.",
+   "price_note": "(re-verified 2026-11-18 on ueni.com/en-us/pricing and ueni.com/llms.txt; the separate Ecommerce tier recorded on 2026-09-09 and 2026-09-26 is no longer offered) A done-for-you website, now sold in three tiers. Every tier carries the same setup fee of $599, currently promoted at $79 (the page banner reads 'DECEMBER SALE' and 'SAVE $520', read 28 December 2026). Launch is $24.99/mo and covers a custom-designed site, domain and SSL, hosting, one professional email address and 30 days of done-for-you edits. Plus is $59.00/mo and adds unlimited done-for-you edits, four email addresses, advanced SEO, Google Business Profile setup and management, calendar-synced online bookings, online payments for services, integrations such as live chat and lead forms, promotion on Google, Facebook and Instagram, and VIP phone support. Growth is $124.99/mo and adds a dedicated VIP Growth Team, a custom marketing plan, monthly one-on-one sessions, marketing across email, social, ads, SEO and reputation, and 2,000 words of fresh content a month. In the comparison table a basic shopping cart is ticked on all three tiers, while the full online store, abandoned cart recovery, product subscriptions, advanced bookings and deposits, and loyalty and reviews are ticked only on Growth. The yearly toggle ('Save ~17%') shows $20.83 a month ($249.90 billed annually) on Launch, $49.17 ($590) on Plus and $104.16 ($1,249.90) on Growth, which checks out at about 17% against twelve monthly payments. The two-year toggle says 'Save ~34%' and shows $18.74 ($449.82), $44.25 ($1,062) and $93.74 ($2,249.82); against twenty-four monthly payments ($599.76, $1,416 and $2,999.76) that is 25% off on every tier, not 34%. Transaction fees are 0% on every tier and there is a 30-day money-back guarantee.",
    "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-18",
@@ -9605,6 +9587,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-11-18",
    "first_observed_at": "2026-11-18"
+  },
+  {
+   "name": "Upfluence",
+   "category": "Marketing",
+   "domain": "upfluence.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/upfluence-review/",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "quote_only",
+   "price_note": "(read 2026-12-28 on upfluence.com/pricing) No published price. Three modules, Find Creators, Scale Programs and Autopilot, are custom quoted by module, team size and program volume. The fee is fixed and the page says Upfluence takes no percentage of sales. Minimum contract 12 months. No mandatory setup fee. The free trial is set up after an initial call. We did not pay for or trial any plan.",
+   "flags": [
+    {
+     "flag": "quote_only",
+     "evidence": "No published price: all three modules are custom quoted after a demo call; minimum contract 12 months (pricing page read 28 December 2026)",
+     "evidence_excerpt": null,
+     "source_url": "https://upfluence.com/pricing/",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-28"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "Upload-Lift",
@@ -10249,6 +10255,38 @@
    "first_observed_at": "2026-09-18"
   },
   {
+   "name": "Ymq Product Options",
+   "category": "E-commerce",
+   "domain": "ymq.cool",
+   "review_url": "https://aibuildermarketplace.com/b2b/ymq-product-options-review/",
+   "from_price_usd_mo": 9.99,
+   "entry_price": "$9.99",
+   "entry_price_terms": "Basic · per month on the Shopify App Store listing, read 28 December 2026",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-28 on apps.shopify.com/ymq-options, US dollars, billed through Shopify every month) Free: $0, unlimited option sets, products and orders, 16 option types. Basic: $9.99 a month, 20+ option types, price add-ons, conditional logic, file upload, date picker. Advanced: $16.99 a month, 30+ option types, order limit, font picker, cart edit, negative price, weight and SKU. Plus: $26.99 a month, volume discounts, percentage and market price, price formula builder. A 14 day free trial on each paid plan. We tested only the Free plan and paid nothing.",
+   "flags": [
+    {
+     "flag": "addons_extra",
+     "evidence": "Basic: $9.99 a month, 20+ option types, price add-ons, conditional logic, file upload, date picker.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/ymq-options",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-28"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-28 on apps.shopify.com/ymq-options, US dollars, billed through Shopify every month) Free: $0, unlimited option sets, products and orders, 16 option types.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/ymq-options",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-28"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
+  },
+  {
    "name": "Zendrop",
    "category": "E-commerce",
    "domain": "zendrop.com",
@@ -10313,7 +10351,7 @@
    "entry_price": "€29",
    "entry_price_terms": "Starter · billed monthly",
    "pricing_status": "public",
-   "price_note": "(read 2026-10-06 on zoviz.com/pricing from a Netherlands connection; the page says prices are shown in EUR based on your location) Three paid plans, monthly or yearly (on 22 Nov 2026 a new account opened on a Free plan with 5 credits; downloads need a paid plan), with yearly marked -43%. Starter is €29 a month or €199 a year, for 1 brand, 10GB storage, 300 AI credits a month, 1 link-in-bio page, 1 digital business card, the website builder and 1 team member with email support. Pro is €49 a month or €339 a year, for up to 5 brands, 500GB, 800 credits, 5 link-in-bio pages and cards, 1 website with a custom domain, 3 team members and priority support. Business is €99 a month or €679 a year, for up to 15 brands, 2TB, 2,000 credits, unlimited bio pages and cards, up to 5 websites with custom domains and up to 50 team members. Enterprise is on request. Every plan includes the 5,000+ templates, the logo tools, background removal and upscaling, the AI editor and text-to-image. The FAQ says you can design and preview for free and pay only to download; credits reset each billing cycle and do not roll over, extra credit packs can be bought, and each task uses a different number of credits that the page does not list. The page's own savings table prices the Pro plan's first year at $399 in US dollars. Re-read on 28 October 2026 with a plain fetch from a Netherlands connection: the pricing page still opens with 'Starting at €29 per month' and shows yearly savings of €149, €249 and €509, which match the Starter €199, Pro €339 and Business €679 yearly prices read on 6 October (the plan amounts themselves load by script). The help centre's plans page (last updated 15 October 2026) says plans start at $29 a month in the US and does not list other prices. Two numbers differ between Zoviz's own pages: the pricing page gives Business up to 50 team members, the help centre's plan table and team page up to 10. One-off purchases are gone except the Elite Logo Kit, which transfers ownership of the logo icon to you; its price is not on the pages we read. Enterprise credit packages are sold on the Microsoft Azure Marketplace from $4,000 a year.",
+   "price_note": "(read 2026-10-06 on zoviz.com/pricing from a Netherlands connection; the page says prices are shown in EUR based on your location) Three paid plans, monthly or yearly (on 22 Nov 2026 a new account opened on a Free plan with 5 credits; downloads need a paid plan), with yearly marked -43%. Starter is €29 a month or €199 a year, for 1 brand, 10GB storage, 300 AI credits a month, 1 link-in-bio page, 1 digital business card, the website builder and 1 team member with email support. Pro is €49 a month or €339 a year, for up to 5 brands, 500GB, 800 credits, 5 link-in-bio pages and cards, 1 website with a custom domain, 3 team members and priority support. Business is €99 a month or €679 a year, for up to 15 brands, 2TB, 2,000 credits, unlimited bio pages and cards, up to 5 websites with custom domains and up to 50 team members. Enterprise is on request. Every plan includes the 5,000+ templates, the logo tools, background removal and upscaling, the AI editor and text-to-image. The FAQ says you can design and preview for free and pay only to download; credits reset each billing cycle and do not roll over, extra credit packs can be bought, and each task uses a different number of credits that the page does not list. The page's own savings table prices the Pro plan's first year at $399 in US dollars. Re-read on 28 October 2026 with a plain fetch from a Netherlands connection: the pricing page still opens with 'Starting at €29 per month' and shows yearly savings of €149, €249 and €509, which match the Starter €199, Pro €339 and Business €679 yearly prices read on 6 October (the plan amounts themselves load by script). The help centre's plans page (last updated 15 October 2026) says plans start at $29 a month in the US and does not list other prices. Two numbers differ between Zoviz's own pages: the pricing page gives Business up to 50 team members, the help centre's plan table and team page up to 10. One-off purchases are gone except the Elite Logo Kit, which transfers ownership of the logo icon to you; its price is not on the pages we read. Enterprise credit packages are sold on the Microsoft Azure Marketplace from $4,000 a year. Re-read 28 December 2026 with a plain fetch (the page opened in German, prices in EUR): the plan amounts are now in the served page and unchanged, Starter €29 a month or €199 a year, Pro €49 or €339, Business €99 or €679, yearly savings of €149, €249 and €509, 300, 800 and 2,000 credits a month, Business up to 50 team members, and the $399 first-year Pro figure in the savings table.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -10321,7 +10359,7 @@
      "evidence_excerpt": "(read 2026-10-06 on zoviz.com/pricing from a Netherlands connection; the page says prices are shown in EUR based on your location) Three paid plans, monthly or yearly (on 22 Nov 2026 a new account op…",
      "source_url": "https://zoviz.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-28"
     },
     {
      "flag": "free_tier",
@@ -10329,11 +10367,11 @@
      "evidence_excerpt": "(read 2026-10-06 on zoviz.com/pricing from a Netherlands connection; the page says prices are shown in EUR based on your location) Three paid plans, monthly or yearly (on 22 Nov 2026 a new account op…",
      "source_url": "https://zoviz.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-28"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-28",
+   "price_verified_at": "2026-12-28",
    "first_observed_at": "2026-10-06"
   }
  ]

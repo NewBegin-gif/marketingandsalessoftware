@@ -334,7 +334,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/campaign-monitor-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Campaign Monitor: We could not re-verify a plan amount on 2026-09-14 either. A large, quiet list still costs as much as a large, active one on the same plan.
-- Price: Contact-based, on three tiers - Lite (with a monthly send cap of five times your contact count), Essentials (unlimited sends) and Premier (priority and phone support). We could not re-verify a plan amount on 2026-09-14 either: the page prints the euro sign and the words '/month' with nothing between them until you pick a contact count in its slider.
+- Price: Contact-based, on three tiers - Lite (with a monthly send cap of five times your contact count), Essentials (unlimited sends) and Premier (priority and phone support). The Website Builder is an add-on at EUR 9 a month from an EU address.
 
 ## Campaigner
 - Review: https://marketingandsalessoftware.com/campaigner-review.html
@@ -814,7 +814,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/icontact-review.html
 - Hands-on: tested by us on 2026-11-13. Measured 2026-11-13: The dashboard showed 30 days left and no card was requested. The trial limits were 100 contacts and 200 emails.
 - Verdict: iContact: At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24. Pricing feels a touch high for what you get.
-- Price: (re-verified 2026-09-29, every contact band read on their own pricing page; previously verified 2026-08-17) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24; Standard then climbs through $14, $28, $45, $73, $110, $180, $250 and $350 at the 1,000, 2,500, 5,000, 10,000,…
+- Price: (re-verified 2026-12-28, every contact band read on their own pricing page and unchanged since 2026-09-29) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. Paid yearly, the 500-contact plans cost $92, $163 and $245 a year; all other amounts here are for paying monthly.
 
 ## Imgify
 - Review: https://marketingandsalessoftware.com/imgify-review.html
@@ -910,7 +910,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/kiwi-sizing-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Matched with 23 products". What we saw: A size chart from the template Tops (product) was made for all products in about 3 minutes and 5 steps and showed Matched with 23 products and the…
 - Verdict: Kiwi Sizing: Four tiers, and the interesting line is not the price but the sentence under it. Three charts is generous for a small catalogue.
-- Price: (read 5 September 2026 and re-read 19 September and 4 November 2026 on apps.shopify.com/kiwi-sizing, no amount changed) Four tiers, and the interesting line is not the price but the sentence under it. Free publishes up to three size charts with 24 templates (read 25 December 2026) and unlimited CSV import, and puts a Kiwi watermark on your storefront.
+- Price: (read 5 September 2026 and re-read 19 September, 4 November and 28 December 2026 on apps.shopify.com/kiwi-sizing, no amount changed) Four tiers, and the interesting line is not the price but the sentence under it. Free publishes up to three size charts with 24 templates (read 25 December 2026) and unlimited CSV import, and puts a Kiwi watermark on your storefront.
 
 ## Klap
 - Review: https://marketingandsalessoftware.com/klap-review.html
