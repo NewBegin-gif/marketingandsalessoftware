@@ -1,6 +1,6 @@
 # Marketing & Sales Software — Full Review Catalog
 
-> All 355 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-28.
+> All 357 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-28.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -478,7 +478,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/doba-review.html
 - Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: With Quarterly selected the pricing page shows Basic at $57.00 a month, billed quarterly, with a 7-day Trial for US$ 0.99. The trial window from Add to Inventory List showed Basic, Billed quarterly, 7-day…
 - Verdict: Doba: Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99. The subscription only buys access.
-- Price: (read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; prices in USD) Doba sells four subscription tiers. Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99.
+- Price: (read 2026-10-22 on doba.com/pricing with the Monthly, Quarterly and Annually toggles; re-read 28 December 2026 with a plain fetch, all monthly, quarterly and annual amounts and both $0.99 trials unchanged; prices in USD) Doba sells four subscription tiers. Billed monthly, Limited is $29.99 a month, Basic $59.99, Standard $149.99 and Enterprise $299.99.
 
 ## Dondy
 - Review: https://marketingandsalessoftware.com/dondy-review.html
@@ -1090,7 +1090,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/marketerhire-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: MarketerHire: The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026).
-- Price: (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 26 December 2026). The pricing page and the separate FAQ page print no rates.
+- Price: (price re-verified 2026-09-23 against marketerhire.com/pricing and the vendor's FAQ at marketerhire.com/faqs/all; re-read 2026-10-23 and 2026-12-28, same wording and still no rates) The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 28 December 2026). The pricing page and the separate FAQ page print no rates.
 
 ## Marketing 360
 - Review: https://marketingandsalessoftware.com/marketing-360-review.html
@@ -1974,6 +1974,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Uniqode: Essential $9 USD a month, billed yearly. The tier jumps are steep and a lot is gated.
 - Price: (re-verified 2026-11-18 on their own pricing page, plain HTML) The page now shows four plans. Essential $9 USD a month, billed yearly: 1 user, 60 days of scan analytics, 15 dynamic QR codes, 5 Linkpages (read 25 December 2026).
 
+## Upfluence
+- Review: https://marketingandsalessoftware.com/upfluence-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Upfluence: The fee is fixed and the page says Upfluence takes no percentage of sales. The pricing page shows no price at all: you book a demo for a quote.
+- Price: (read 2026-12-28 on upfluence.com/pricing) No published price. Three modules, Find Creators, Scale Programs and Autopilot, are custom quoted by module, team size and program volume.
+
 ## Upload-Lift
 - Review: https://marketingandsalessoftware.com/upload-lift-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
@@ -2123,6 +2129,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Woodpecker, Free trial: the pricing page and its FAQ put it at 14 days or 500 cold emails, whichever comes first (read 24 December 2026).
 - Price: (price re-verified 2026-09-18 and again 2026-10-05 against woodpecker.co/pricing) Free trial: the pricing page and its FAQ put it at 14 days or 500 cold emails, whichever comes first (read 24 December 2026), and Woodpecker's partner team told us the same day that sign-ups through a partner link such as ours start on 30 days instead — their statement, dated, not something we have run through a fresh account.…
+
+## Ymq Product Options
+- Review: https://marketingandsalessoftware.com/ymq-product-options-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Ymq Product Options, Free: $0, unlimited option sets, products and orders, 16 option types. Price add-ons start on the Basic plan.
+- Price: (read 2026-12-28 on apps.shopify.com/ymq-options, US dollars, billed through Shopify every month) Free: $0, unlimited option sets, products and orders, 16 option types. Basic: $9.99 a month, 20+ option types, price add-ons, conditional logic, file upload, date picker.
 
 ## Zendrop
 - Review: https://marketingandsalessoftware.com/zendrop-review.html
