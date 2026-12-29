@@ -1,5 +1,19 @@
 [
  {
+  "slug": "adcreative-ai",
+  "name": "AdCreative.ai",
+  "review_url": "https://marketingandsalessoftware.com/adcreative-ai-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/adcreative-ai.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#adcreative-ai",
+  "tested_on": "2026-12-29",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "AdCreative.ai hands-on test by Marketing & Sales Software, 29 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/adcreative-ai-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/adcreative-ai.svg\" width=\"340\" height=\"81\" alt=\"AdCreative.ai hands-on test by Marketing &amp; Sales Software, 29 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "addresshero",
   "name": "AddressHero",
   "review_url": "https://marketingandsalessoftware.com/addresshero-review.html",
@@ -372,6 +386,20 @@
   ],
   "alt": "Bold Upsell hands-on test by Marketing & Sales Software, 17 Nov 2026: Vendor claims checked 7; 3 confirmed · 1 not comparable · 3 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/bold-upsell-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/bold-upsell.svg\" width=\"340\" height=\"115\" alt=\"Bold Upsell hands-on test by Marketing &amp; Sales Software, 17 Nov 2026: Vendor claims checked 7; 3 confirmed · 1 not comparable · 3 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "bookyourdata",
+  "name": "Bookyourdata",
+  "review_url": "https://marketingandsalessoftware.com/bookyourdata-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/bookyourdata.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#bookyourdata",
+  "tested_on": "2026-12-29",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Bookyourdata hands-on test by Marketing & Sales Software, 29 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/bookyourdata-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/bookyourdata.svg\" width=\"340\" height=\"81\" alt=\"Bookyourdata hands-on test by Marketing &amp; Sales Software, 29 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "bot-it-ai",
