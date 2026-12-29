@@ -1,12 +1,12 @@
 # Marketing & Sales Software
 
-> Independent reviews of marketing, sales, e-commerce and growth software. 357 full reviews live here as the canonical version, 176 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-29.
+> Independent reviews of marketing, sales, e-commerce and growth software. 359 full reviews live here as the canonical version, 176 of them tested hands-on by us (listed below with the date and what we measured); prices are read on the vendor's page and dated. Last updated 2026-12-29.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
 ## Best evidence first: our strongest hands-on reviews
 - [Seobility](https://marketingandsalessoftware.com/seobility-review.html): tested hands-on 2026-11-18.
-- [Serpstat](https://marketingandsalessoftware.com/serpstat-review.html): tested hands-on 2026-11-19.
+- [Serpstat](https://marketingandsalessoftware.com/serpstat-review.html): tested hands-on 2026-11-19. From $50 · Individual · per month on annual billing · read 2026-11-20; our finding: The thing you are actually buying is data coverage, and that is the one thing you cannot verify: Serpstat's own published figures do not agree with each other.
 - [IndieMade](https://marketingandsalessoftware.com/indiemade-review.html): tested hands-on 2026-11-19. Essential is $15 a month billed monthly, or $12 a month billed annually. Plus is $25 a month billed monthly, or $20 a month billed annually · read 23 December 2026; our finding: IndieMade's AI page says the AI connection is part of every plan at no extra AI charge, but two help pages disagree on the plan, so confirm it…
 - [noCRM](https://marketingandsalessoftware.com/nocrm-review.html): tested hands-on 2026-10-23. Best for Solo sellers working a list of leads; from €11 · Starter · per user per month on annual billing · read 2026-12-14; not for founders wanting a free CRM that grows with them; our finding: The pitch is that salespeople hate CRMs, and the answer is a tool built around the next action rather than the form.
 - [RocketReach](https://marketingandsalessoftware.com/rocketreach-review.html): tested hands-on 2026-11-06. Best for Sales and recruiting teams with a name but no contact; from $19 · Essentials · per month on an annual term, billed $229 USD annually · read 2026-12-25; not for outbound teams that need sending more than data; our finding: The published prices are annual rates, and the annual term is doing more work than the page lets on.
@@ -200,7 +200,7 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [Nextify.ai](https://marketingandsalessoftware.com/nextify-ai-review.html): tested 2026-09-07
 - [PartnerStack](https://marketingandsalessoftware.com/partnerstack-review.html): tested 2026-08-26
 
-## Reviews (357) — canonical versions
+## Reviews (359) — canonical versions
 - [24-7PressRelease Review (2026): $29 to $479 per Release](https://marketingandsalessoftware.com/24-7pressrelease-review.html): 24-7PressRelease: Visibility Boost is $49, described as structured regional online distribution. Every release is paid separately, from $29 to $479.
 - [ActiveCampaign Review (2026): From $15/mo, Tested Sep 2026](https://marketingandsalessoftware.com/activecampaign-review.html): ActiveCampaign: Starter $15 at 1,000, $39 at 2,500, $79 at 5,000, $109 at 7,500, $149 at 10,000, $231 at 15,000, $311 at 20,000, $391 at 25,000 contac
 - [AdCreative.ai Review (2026): $39/mo, Pay Per Download](https://marketingandsalessoftware.com/adcreative-ai-review.html): AdCreative.ai: $999 for 300 credits, $1,099 for 450 and $1,399 for 600. The meter counts downloads, not campaigns.
@@ -381,8 +381,10 @@ We signed up and ran these tools ourselves. The date is the test date; the line 
 - [MailVeri Review (2026): Bulk Email Verification, Pay as You Go](https://marketingandsalessoftware.com/mailveri-review.html) (tested hands-on): MailVeri sells pay-as-you-go credit packs with no subscription. The accuracy and savings figures come from MailVeri’s own pricing page and comparison 
 - [Mangools Review (2026): KWFinder and SEO Tools, Tested](https://marketingandsalessoftware.com/mangools-review.html): Mangools, Free: EUR 0, 5 keyword and 5 SERP lookups and 2 site lookups per 24 hours (read 24 December 2026), no card.
 - [ManyChat Review (2026): The Free Plan Is 25 Contacts](https://marketingandsalessoftware.com/manychat-review.html): ManyChat, Free: $0, 25 active contacts, 2 channels, 1 user. Natural-language handling sits behind that add-on, $29/month on top of Pro only.
+- [Market Sync Review (2026): What We Saw Before the Sync](https://marketingandsalessoftware.com/market-sync-review.html): Market Sync: $9.99 a month per marketplace until 31 January 2027, new customers only, unlimited orders. We could not test the part you would buy it fo
 - [MarketerHire Review (2026): No Rate Card, Only a Retainer](https://marketingandsalessoftware.com/marketerhire-review.html): MarketerHire: The homepage FAQ gives a typical range of $5,000 to $20,000+ a month (read 24 December 2026).
 - [Marketing 360 Review (2026): Quote Only, Design Extra](https://marketingandsalessoftware.com/marketing-360-review.html): Marketing 360: Quote-based, and deliberately so (verified on their own site on 6 September, 25 September and 23 October 2026).
+- [MBC Bundles Review (2026): Tested in Our Store](https://marketingandsalessoftware.com/mbc-bundles-review.html): MBC Bundles: $15.99 a month, up to 250 store orders. We did not see the offer block on a product page, because we did not switch the app on in the the
 - [Meeri Review (Tested Nov 2026): Free Tier, Then $4.99/mo](https://marketingandsalessoftware.com/meeri-review.html) (tested hands-on): Meeri: Developer MEERI TECH L.L.C-FZ, Dubai. Start with the numbers on the vendor’s own homepage, because they do not match the App Store.
 - [Mktg.ai Review (2026): Pilot First, No Readable Price](https://marketingandsalessoftware.com/mktg-ai-review.html): Mktg.ai/pricing no longer returns 404: it now serves a page titled 'mktg.ai pricing | What it costs and what you get'. The price is still not readable
 - [Moosend Review (2026): $7/mo Buys 500 Contacts](https://marketingandsalessoftware.com/moosend-review.html): Moosend: A 30-day free trial with no credit card. The friendly $7-9 headline is the entry rate at the smallest list size (500 contacts).

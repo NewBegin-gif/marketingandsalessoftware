@@ -2019,6 +2019,34 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/mangools-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/mangools.svg\" width=\"340\" height=\"115\" alt=\"Mangools hands-on test by Marketing &amp; Sales Software, 2 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "market-sync",
+  "name": "Market Sync",
+  "review_url": "https://marketingandsalessoftware.com/market-sync-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/market-sync.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#market-sync",
+  "tested_on": "2026-12-02",
+  "signup_blocked": true,
+  "lines": [
+   "Stopped at sign-up; details in the review"
+  ],
+  "alt": "Market Sync sign-up attempt by Marketing & Sales Software, 2 Dec 2026: Stopped at sign-up; details in the review",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/market-sync-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/market-sync.svg\" width=\"340\" height=\"81\" alt=\"Market Sync sign-up attempt by Marketing &amp; Sales Software, 2 Dec 2026: Stopped at sign-up; details in the review\"></a>"
+ },
+ {
+  "slug": "mbc-bundles",
+  "name": "MBC Bundles",
+  "review_url": "https://marketingandsalessoftware.com/mbc-bundles-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/mbc-bundles.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#mbc-bundles",
+  "tested_on": "2026-12-14",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "MBC Bundles hands-on test by Marketing & Sales Software, 14 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/mbc-bundles-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/mbc-bundles.svg\" width=\"340\" height=\"81\" alt=\"MBC Bundles hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "meeri",
   "name": "Meeri",
   "review_url": "https://marketingandsalessoftware.com/meeri-review.html",
