@@ -3073,6 +3073,20 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/shorby-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/shorby.svg\" width=\"340\" height=\"115\" alt=\"Shorby hands-on test by Marketing &amp; Sales Software, 12 Nov 2026: Vendor claims checked 4; 4 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "signitic",
+  "name": "Signitic",
+  "review_url": "https://marketingandsalessoftware.com/signitic-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/signitic.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#signitic",
+  "tested_on": "2026-12-29",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Signitic hands-on test by Marketing & Sales Software, 29 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/signitic-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/signitic.svg\" width=\"340\" height=\"81\" alt=\"Signitic hands-on test by Marketing &amp; Sales Software, 29 Dec 2026: No claim or export checks recorded\"></a>"
+ },
+ {
   "slug": "skip-to-checkout",
   "name": "Skip To Checkout",
   "review_url": "https://marketingandsalessoftware.com/skip-to-checkout-review.html",
