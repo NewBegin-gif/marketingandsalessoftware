@@ -772,7 +772,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/gushwork-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Gushwork: The page states “Pricing starts at $900 /month”, billed monthly, cancel anytime. One published number, and it is the floor.
-- Price: (read 21 September 2026 on www.gushwork.ai/pricing) Gushwork publishes one number and no ladder. The page states “Pricing starts at $900 /month”, billed monthly, cancel anytime, and the FAQ on the same page repeats it: “$900 is the starting point, with every feature switched on.” Above that rung the pricing page prints no figure, although Gushwork's alternatives page gives $900 to $2,200 a month (read 26 December…
+- Price: (read 29 December 2026 on www.gushwork.ai/pricing) Gushwork publishes one number and no ladder. The page states “Starts at $900 a month”, billed monthly, and the FAQ on the same page repeats it: “$900 is the starting point, with every feature switched on.” Above that rung the pricing page prints no figure, although Gushwork's alternatives page gives $900 to $2,200 a month (read 26 December 2026), and the exact…
 
 ## Hagl
 - Review: https://marketingandsalessoftware.com/hagl-review.html
