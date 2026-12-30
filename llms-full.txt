@@ -771,7 +771,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Gushwork
 - Review: https://marketingandsalessoftware.com/gushwork-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Gushwork: The page states “Pricing starts at $900 /month”, billed monthly, cancel anytime. One published number, and it is the floor.
+- Verdict: Gushwork publishes one number and no ladder. $900 a month is where Gushwork starts and the pricing page never says where it stops.
 - Price: (read 29 December 2026 on www.gushwork.ai/pricing) Gushwork publishes one number and no ladder. The page states “Starts at $900 a month”, billed monthly, and the FAQ on the same page repeats it: “$900 is the starting point, with every feature switched on.” Above that rung the pricing page prints no figure, although Gushwork's alternatives page gives $900 to $2,200 a month (read 26 December 2026), and the exact…
 
 ## Hagl
@@ -1287,7 +1287,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Pingtree
 - Review: https://marketingandsalessoftware.com/pingtree-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Pingtree: Self Service is “From $499” per month with a free trial included. We get paid whether or not you ever spend a cent with them.
+- Verdict: Pingtree: Self Service is “From $499” per month with a free trial included. The pricing page says overage is billed after month close.
 - Price: (2026-10-07, read on their own pricing page; unchanged on 2026-10-15) Self Service is “From $499” per month with a free trial included, and Managed Services carries a starting cost of $2,500, “scoped with your account team”. The Self Service floor read “From $199” on our 27 August and 1 September readings; our 1 October capture and the live page on 7 October both say $499, the figure the old Startup tier carried…
 
 ## Pipedrive

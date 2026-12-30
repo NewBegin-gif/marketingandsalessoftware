@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 379 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 381 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 379,
-  "flags": 566,
+  "tools": 381,
+  "flags": 567,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -5077,6 +5077,30 @@
    "first_observed_at": "2026-11-18"
   },
   {
+   "name": "Live Product Options",
+   "category": "E-commerce",
+   "domain": "cloudlift.app",
+   "review_url": "https://aibuildermarketplace.com/b2b/live-product-options-review/",
+   "from_price_usd_mo": 9.0,
+   "entry_price": "$9",
+   "entry_price_terms": "Startup · per month on the Shopify App Store listing, up to 100 orders a month",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-28 on apps.shopify.com/live-product-options, US dollars, billed through Shopify every 30 days) Build: free while you build your store, all features. Startup: $9 a month, 100 orders. Basic: $19, 200 orders. Pro: $29, 300 orders. All paid plans have the same options and a 14 day free trial. On 22 December 2026 the app also showed Unlimited at $49 and extensions at $9 a month each for formulas, export, bundles and AI.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "Free while you build your store",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/live-product-options",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-28"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
+  },
+  {
    "name": "Livestorm",
    "category": "Growth & Revenue",
    "domain": "livestorm.com",
@@ -6545,6 +6569,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-12-23",
    "first_observed_at": "2026-12-23"
+  },
+  {
+   "name": "Platmart Color Swatches",
+   "category": "E-commerce",
+   "domain": "platmart.io",
+   "review_url": "https://aibuildermarketplace.com/b2b/platmart-color-swatches-review/",
+   "from_price_usd_mo": 14.99,
+   "entry_price": "$14.99",
+   "entry_price_terms": "Standard · per month on the Shopify App Store listing, 100 product groups…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-28 on apps.shopify.com/fast-product-colors, US dollars, billed through Shopify every 30 days) Developers: free, only for development stores. Standard: $14.99 a month, 100 product groups, unlimited variant swatches. Advanced: $24.99, 500 groups, automatic groups and Shopify Markets. Premium: $49.99, 5,000 groups and an API. Paid plans have a 14 day free trial.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-28",
+   "first_observed_at": "2026-12-28"
   },
   {
    "name": "Ploy",
