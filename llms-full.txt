@@ -20,7 +20,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## AdCreative.ai
 - Review: https://marketingandsalessoftware.com/adcreative-ai-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Hands-on: tested by us on 2026-12-29. Measured 2026-12-29: The 7 day trial asked for a card, and the plan after the trial was already set to Professional 450 at $339 a month, not the cheapest plan.
 - Verdict: AdCreative.ai: $999 for 300 credits, $1,099 for 450 and $1,399 for 600. The meter counts downloads, not campaigns.
 - Price: (re-verified 2026-11-26 on their own homepage pricing table and FAQ) Credit-metered: the FAQ says a credit is used when you download a generated ad creative, that plans include a set number of monthly credits which renew every month, and that generating is unlimited. No free plan; the 7-day trial includes 20 credits.
 
@@ -254,7 +254,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Bookyourdata
 - Review: https://marketingandsalessoftware.com/bookyourdata-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Hands-on: tested by us on 2026-12-29. Measured 2026-12-29: The free account came with 10 credits and asked for no card. One contact cost 1 credit.
 - Verdict: Bookyourdata: Pay-as-you-go, no subscription. The model is honest (no subscription, credits keep, bad data refunded) so the real scrutiny belongs on usage.
 - Price: (re-verified 2026-08-13 and again unchanged on 2026-09-28, 2026-10-06 and 2026-12-18, read on their own pricing page) Pay-as-you-go, no subscription: one credit is one full contact. The published pack table runs 250 credits for $99 ($0.40 each), 500 for $159, 1,000 for $299 ($0.30), 2,500 for $599 and 5,000 for $799 ($0.16).
 
@@ -716,7 +716,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Froonze
 - Review: https://marketingandsalessoftware.com/froonze-review.html
-- Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Free plans worked on the development store. Loyalty Advanced could not be tried: the Shopify approval screen asked for a payment method, its Approve button was greyed out and it carried no notice that…
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Froonze: Free, then $10, $20 and $40 by order volume. Modular pricing is cheap per plugin but adds up.
 - Price: (read 2026-10-25 on the Shopify App Store listing apps.shopify.com/customer-accounts and on froonze.com/pricing, where we stepped through every plan in the price simulator) Froonze is one app with separate plugins, and each plugin is priced on its own, billed in USD through Shopify every 30 days. Loyalty: Free for shops with fewer than 100 orders a month, Advanced $10 a month up to 500 monthly orders (VIP tiers,…
 
@@ -1712,7 +1712,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Signitic
 - Review: https://marketingandsalessoftware.com/signitic-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Hands-on: tested by us on 2026-12-29. Measured 2026-12-29: The 14 day trial asked for no card. The signature with banner was ready about 5 minutes after the first setup screen.
 - Verdict: Signitic's own pricing page, read in euros from a European connection, carries three tiers. The homepage sells deployment 'without going through IT'.
 - Price: (price read 2026-09-14; re-verified 2026-10-19 and 2026-12-13 on signitic.com/en/pricing, unchanged) Signitic's own pricing page, read in euros from a European connection, carries three tiers. Free covers organisations up to 19 employees and gives one signature template, one banner campaign, and a Signitic badge at the bottom of every signature that the plan does not let you remove.
 
