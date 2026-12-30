@@ -981,7 +981,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Leadfeeder
 - Review: https://marketingandsalessoftware.com/leadfeeder-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: Leadfeeder: Lite is free forever with a 14-day full trial, seven days of visitor history and the last 100 companies a month.
+- Verdict: Leadfeeder: Lite is free forever with a 14-day full trial and seven days of visitor history. The words doing the work are 'starting at'.
 - Price: (read 2026-08-26 on leadfeeder.com/pricing over a US connection) Lite is free forever with a 14-day full trial and seven days of visitor history; the pricing page gives the last 100 companies a month, while Leadfeeder's free page says the last 100 companies from the past 7 days (read 28 December 2026). Discover starts at $79 a month, Activate at $369 and Scale at $599, all billed annually, which the page marks as…
 
 ## Leadpages
