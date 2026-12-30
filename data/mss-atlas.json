@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 381,
-  "flags": 567,
+  "flags": 566,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2763,16 +2763,7 @@
    "entry_price_terms": null,
    "pricing_status": "see_details",
    "price_note": "(re-checked 22 December 2026: the Shopify App Store listing says the app is not currently available, so neither plan can be started there; the vendor's own site still showed $29 a month for Pro that day) (re-verified 21 November 2026 on apps.shopify.com/ecomxray; unchanged since 21 August 2026) Two tiers. Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a revenue rank for top products. Pro is $29 a month, with a 14-day free trial. It carries everything in Free plus editing product name, description and price in place, SEO fields with automatic URL redirects, publishing to channels and managing collections. There is also a full product activity log, and a Chrome extension showing stock value and editing on your storefront product pages. There is no annual rate on the listing. All charges are billed in USD and recur every 30 days. Developer aMemory ApS, Ellegardvej 36, Sonderborg, Denmark; the app launched 20 July 2026 and, four months on, still carries a 0.0 rating from zero reviews. The listing's own summary bullets put in-place editing and the audit log among the app's five headline features without marking them Pro, which is the one place the listing reads as more generous than the plan table it sits above.",
-   "flags": [
-    {
-     "flag": "free_tier",
-     "evidence": "Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a revenue rank for top products.",
-     "evidence_excerpt": "Free: product analytics inside Shopify, cost price and gross margin, net units sold over 30, 90 and 365 days with refunds, cancellations and test orders excluded, 30-day restock recommendations and a…",
-     "source_url": "https://apps.shopify.com/ecomxray",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-22"
-    }
-   ],
+   "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-12-22",
    "first_observed_at": null
