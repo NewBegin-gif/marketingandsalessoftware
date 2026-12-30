@@ -5614,5 +5614,21 @@
   "desc": "Shopify app for quantity discounts, mix-and-match packs and product bundles.",
   "link": "https://marketingandsalessoftware.com/mbc-bundles-review.html",
   "platform": "shopify"
+ },
+ {
+  "name": "Live Product Options",
+  "category": "E-commerce",
+  "domain": "cloudlift.app",
+  "desc": "Shopify app for engraving, surcharges and extra fields, with a live preview of the text on the product photo.",
+  "link": "https://marketingandsalessoftware.com/live-product-options-review.html",
+  "platform": "shopify"
+ },
+ {
+  "name": "Platmart Color Swatches",
+  "category": "E-commerce",
+  "domain": "platmart.io",
+  "desc": "Shopify app that shows sizes and colors as buttons and can link separate products to each other.",
+  "link": "https://marketingandsalessoftware.com/platmart-color-swatches-review.html",
+  "platform": "shopify"
  }
 ]
