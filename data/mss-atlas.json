@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 381 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 383 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 381,
-  "flags": 565,
+  "tools": 383,
+  "flags": 566,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -2370,6 +2370,21 @@
    "researched": "2026-07",
    "price_verified_at": "2026-12-26",
    "first_observed_at": "2026-11-05"
+  },
+  {
+   "name": "Datify",
+   "category": "E-commerce",
+   "domain": "datify-app.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/datify-review/",
+   "from_price_usd_mo": null,
+   "entry_price": null,
+   "entry_price_terms": null,
+   "pricing_status": "see_details",
+   "price_note": "(read 2026-12-31 on apps.shopify.com/datify, US dollars, billed through Shopify) Free to install, no monthly fee, $1 of free credit. Categories, product types and metafields cost 1 cent each, less above 10,000 products. Titles and descriptions cost 2 cents each and alt text 3 cents per image. The AI Discoverability Score and managing categories by hand are free.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-31",
+   "first_observed_at": "2026-12-31"
   },
   {
    "name": "Design.com",
@@ -8573,6 +8588,30 @@
    "researched": "2026-07",
    "price_verified_at": "2026-12-03",
    "first_observed_at": "2026-12-03"
+  },
+  {
+   "name": "Smart Bulk Image Upload",
+   "category": "E-commerce",
+   "domain": "bulkimageupload.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/smart-bulk-image-upload-review/",
+   "from_price_usd_mo": 69.0,
+   "entry_price": "$69",
+   "entry_price_terms": "Premium · per month on the Shopify App Store listing, for Shopify Basic, Grow…",
+   "pricing_status": "public",
+   "price_note": "(read 2026-12-31 on apps.shopify.com/smart-image-upload, US dollars) Free plan: bulk upload of up to 25 images. Premium: $69 a month for Shopify Basic, Grow and lower plans. Premium PRO: $99 a month for Advanced. Enterprise: $149 a month for Plus. Uploads are unlimited on the three paid plans. We did not pay for any plan.",
+   "flags": [
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2026-12-31 on apps.shopify.com/smart-image-upload, US dollars) Free plan: bulk upload of up to 25 images.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/smart-image-upload",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-31"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2026-12-31",
+   "first_observed_at": "2026-12-31"
   },
   {
    "name": "Smartli",
