@@ -1,6 +1,6 @@
 # Marketing & Sales Software — Full Review Catalog
 
-> All 361 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-31.
+> All 363 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2026-12-31.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -467,6 +467,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: DataHawk: The terms describe monthly and annual subscriptions, a free version and a 14-day free trial.
 - Price: (read 2026-11-05 on datahawk.co/pricing and re-read there in a browser on 2026-12-26, still without amounts) DataHawk's documentation lists Standard at $299 a month and Growth at $599 a month, with Enterprise on custom pricing (read 24 December 2026). Standard covers up to 100K units sold a year, 50 tracked products, 50 organic keywords and 3 users; Growth up to 500K units, 200 products, 200 keywords and 10 users.
+
+## Datify
+- Review: https://marketingandsalessoftware.com/datify-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Datify: Free to install, no monthly fee, $1 of free credit. We saw the suggestions, not the result in Shopify, because we did not save them.
+- Price: (read 2026-12-31 on apps.shopify.com/datify, US dollars, billed through Shopify) Free to install, no monthly fee, $1 of free credit. Categories, product types and metafields cost 1 cent each, less above 10,000 products.
 
 ## Diginius
 - Review: https://marketingandsalessoftware.com/diginius-review.html
@@ -1733,6 +1739,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: Sledge, Pro: $29.99 a month, 10,000 products indexed, 14 day free trial. We tested only the free development store setup.
 - Price: (price re-verified 2026-12-03 on apps.shopify.com/sledge: the free development store plan, Pro $29.99, Scale $89.99 and Accelerate $199 a month unchanged) (read 2026-11-26 on apps.shopify.com/sledge, USD) Development store: free, 50 products indexed, no AI search. Pro: $29.99 a month, 10,000 products indexed, 14 day free trial.
+
+## Smart Bulk Image Upload
+- Review: https://marketingandsalessoftware.com/smart-bulk-image-upload-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Smart Bulk Image Upload, Free plan: bulk upload of up to 25 images. We have not tested the upload.
+- Price: (read 2026-12-31 on apps.shopify.com/smart-image-upload, US dollars) Free plan: bulk upload of up to 25 images. Premium: $69 a month for Shopify Basic, Grow and lower plans.
 
 ## Smartli
 - Review: https://marketingandsalessoftware.com/smartli-review.html
