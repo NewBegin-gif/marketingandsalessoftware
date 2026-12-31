@@ -5630,5 +5630,21 @@
   "desc": "Shopify app that shows sizes and colors as buttons and can link separate products to each other.",
   "link": "https://marketingandsalessoftware.com/platmart-color-swatches-review.html",
   "platform": "shopify"
+ },
+ {
+  "name": "Datify",
+  "category": "E-commerce",
+  "domain": "datify-app.com",
+  "desc": "Shopify app that suggests a product category for each item and writes alt text, titles and descriptions.",
+  "link": "https://marketingandsalessoftware.com/datify-review.html",
+  "platform": "shopify"
+ },
+ {
+  "name": "Smart Bulk Image Upload",
+  "category": "E-commerce",
+  "domain": "bulkimageupload.com",
+  "desc": "Shopify app that uploads product photos in bulk from Google Drive or Dropbox and matches them to products by SKU, barcode or title.",
+  "link": "https://marketingandsalessoftware.com/smart-bulk-image-upload-review.html",
+  "platform": "shopify"
  }
 ]
