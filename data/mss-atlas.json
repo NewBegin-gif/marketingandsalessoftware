@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 383,
-  "flags": 566,
+  "flags": 567,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -8034,7 +8034,7 @@
    "entry_price": "$29",
    "entry_price_terms": "Starter, up to $10k… · billed monthly",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-09-07, 2026-09-30 and 2026-11-21) Starter is $29/mo billed monthly or $22/mo billed yearly, for up to $10k of sales a year; Business $79 or $59, up to $50k; Premium $159 or $119, up to $200k; above that Sellfy quotes you. Sellfy advertises a 25% saving for yearly billing, there is a 14-day trial, a 30-day money-back guarantee and no free tier. 0% transaction fees on every plan, though Stripe or PayPal charge their own rates, which vary by processor and country per transaction. The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may instead charge a 2% overage fee on revenue above the limit. Read in US dollars from a Netherlands connection. Re-read on 21 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md: Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits are unchanged. Sellfy's pricing.md says the limits are soft caps measured per billing year, but its help centre says all store sales in the most recent 12 months count towards the revenue total (read 28 December 2026); the store stays live and a 2% overage fee may apply. It also lists the per-plan file-size caps (10, 15 and 20 GB) and free email credits (2,000, 10,000 and 50,000 a month). Re-read 24 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md (still dated 5 August 2026): Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits, the 2% overage fee, the 10/15/20 GB file caps and the 2,000/10,000/50,000 email credits are all unchanged. Re-read 11 December 2026. Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119. The annual sales limits remain $10,000, $50,000 and $200,000. The vendor may charge 2% only on sales above the limit while you stay on the same plan. The page advertises 25% off yearly billing. The displayed monthly rates imply savings of 24.14% on Starter, 25.32% on Business and 25.16% on Premium.",
+   "price_note": "(re-verified 2026-09-07, 2026-09-30 and 2026-11-21) Starter is $29/mo billed monthly or $22/mo billed yearly, for up to $10k of sales a year; Business $79 or $59, up to $50k; Premium $159 or $119, up to $200k; above that Sellfy quotes you. Sellfy advertises a 25% saving for yearly billing, there is a 14-day trial, a 30-day money-back guarantee and no free tier. 0% transaction fees on every plan, though Stripe or PayPal charge their own rates, which vary by processor and country per transaction. The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may instead charge a 2% overage fee on revenue above the limit. Read in US dollars from a Netherlands connection. Re-read on 21 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md: Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits are unchanged. Sellfy's pricing.md says the limits are soft caps measured per billing year, but its help centre says all store sales in the most recent 12 months count towards the revenue total (read 28 December 2026); the store stays live and a 2% overage fee may apply. It also lists the per-plan file-size caps (10, 15 and 20 GB) and free email credits (2,000, 10,000 and 50,000 a month). Re-read 24 November 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md (still dated 5 August 2026): Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10k, $50k and $200k sales limits, the 2% overage fee, the 10/15/20 GB file caps and the 2,000/10,000/50,000 email credits are all unchanged. Re-read 11 December 2026. Starter is $29 a month or $22 a month billed yearly, Business $79 or $59, and Premium $159 or $119. The annual sales limits remain $10,000, $50,000 and $200,000. The vendor may charge 2% only on sales above the limit while you stay on the same plan. The page advertises 25% off yearly billing. The displayed monthly rates imply savings of 24.14% on Starter, 25.32% on Business and 25.16% on Premium. Re-read 31 December 2026 on sellfy.com/pricing/ and sellfy.com/pricing.md: Starter $29/$22, Business $79/$59 and Premium $159/$119 with the $10,000, $50,000 and $200,000 sales limits and the possible 2% fee above the limit are unchanged.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -8042,11 +8042,11 @@
      "evidence_excerpt": "The revenue limits are soft: Sellfy's own pricing.md says the store is never suspended and you are never forced to upgrade, while the page's FAQ says you are expected to upgrade and that Sellfy may i…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-23",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-09-07"
   },
   {
@@ -9033,7 +9033,7 @@
    "entry_price": "$49",
    "entry_price_terms": "Pro, per user · per user per month billed annually ($59 billed monthly)",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 December reading) (price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - an annual saving of 16.9% on Pro, 22.5% on Pro+ and 18.9% on Enterprise (read 24 December 2026). CORRECTION 22 Sep 2026: Enterprise is NOT annual-only and carries no published seat minimum. The FAQ 'Can I pay monthly instead of annually?' answers yes and prices all three plans monthly, Enterprise at $159; the words minimum, ten seats and 10+ do not occur on the page. Everyone on a team must be on the same plan (FAQ: 'Can team members be on different Streak plans? No'), and there is no view-only or read-only seat price, so every user on the team is billed a full seat. AI credits are a second meter: 20 per user per month on Pro, 150 on Pro+, 500 on Enterprise, pooled across the team, spent only on successful operations and expiring each period with no roll-over. Credit costs published 22 Sep 2026: deal summary 1, deal Q&A 1, autofill from the deal timeline 1, autofill with web research 2, meeting agenda 1, automated AI actions 1 credit per 10 runs. Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 a credit. The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all three paid plans; the free plan has no CRM pipelines. Pro+ has a 14-day free trial that includes 1,000 AI credits. Re-read 23 December 2026 on streak.com/pricing: Pro $49, Pro+ $69 and Enterprise $129 per user a month billed annually ($59, $89 and $159 monthly), 20% off on the annual toggle, 20 AI credits per user a month on Pro and the credit packs of 1,000 for $100, 2,500 for $200, 10,000 for $500 and 25,000 for $1,000 a month, all unchanged.",
+   "price_note": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 December reading) (price re-verified 2026-11-21 and again 2026-11-24 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89, Enterprise $129/$159 per user, 20/150/500 AI credits and the $100-$1,000 top-up ladder all unchanged) (price re-verified 2026-09-22 against the vendor's own pricing page; every plan figure identical to the 31 Aug 2026 reading) (2026) Pro $49/user/mo annual or $59 monthly; Pro+ $69 annual or $89 monthly; Enterprise $129 annual or $159 monthly - an annual saving of 16.9% on Pro, 22.5% on Pro+ and 18.9% on Enterprise (read 24 December 2026). CORRECTION 22 Sep 2026: Enterprise is NOT annual-only and carries no published seat minimum. The FAQ 'Can I pay monthly instead of annually?' answers yes and prices all three plans monthly, Enterprise at $159; the words minimum, ten seats and 10+ do not occur on the page. Everyone on a team must be on the same plan (FAQ: 'Can team members be on different Streak plans? No'), and there is no view-only or read-only seat price, so every user on the team is billed a full seat. AI credits are a second meter: 20 per user per month on Pro, 150 on Pro+, 500 on Enterprise, pooled across the team, spent only on successful operations and expiring each period with no roll-over. Credit costs published 22 Sep 2026: deal summary 1, deal Q&A 1, autofill from the deal timeline 1, autofill with web research 2, meeting agenda 1, automated AI actions 1 credit per 10 runs. Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 a credit. The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all three paid plans; the free plan has no CRM pipelines. Pro+ has a 14-day free trial that includes 1,000 AI credits. Re-read 23 December 2026 on streak.com/pricing: Pro $49, Pro+ $69 and Enterprise $129 per user a month billed annually ($59, $89 and $159 monthly), 20% off on the annual toggle, 20 AI credits per user a month on Pro and the credit packs of 1,000 for $100, 2,500 for $200, 10,000 for $500 and 25,000 for $1,000 a month, all unchanged. Re-read 31 December 2026 on streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, the 20/150/500 AI credits and the four credit packs are unchanged. The pricing FAQ offers Enterprise monthly, while streak.com/sales-crm, read the same day, says Enterprise is available with annual billing for teams of 10 or more.",
    "flags": [
     {
      "flag": "per_seat",
@@ -9041,7 +9041,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     },
     {
      "flag": "usage_metered",
@@ -9049,7 +9049,7 @@
      "evidence_excerpt": "(price re-verified 2026-12-11 against streak.com/pricing: Pro $49/$59, Pro+ $69/$89 and Enterprise $129/$159 per user a month, and 20/150/500 AI credits per user a month, all unchanged since the 1 De…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     },
     {
      "flag": "addons_extra",
@@ -9057,7 +9057,15 @@
      "evidence_excerpt": "Top-ups, purchasable by team admins only and billed as a separate recurring add-on on your billing cycle: 1,000 credits $100/mo, 2,500 $200/mo, 10,000 $500/mo, 25,000 $1,000/mo - $0.10 down to $0.04 …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
+    },
+    {
+     "flag": "annual_lock",
+     "evidence": "The pricing FAQ offers Enterprise monthly, while streak.com/sales-crm, read the same day, says Enterprise is available with annual billing for teams of 10 or more.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2026-12-31"
     },
     {
      "flag": "free_tier",
@@ -9065,11 +9073,11 @@
      "evidence_excerpt": "The free CRM tier was eliminated in 2024-25, but the free email tools remain - email and link tracking, snippets, Streak Share, a thread splitter, and mail merge at 50/day against 1,500*/day on all t…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-23",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-12-11"
   },
   {
