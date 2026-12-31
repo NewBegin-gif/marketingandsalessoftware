@@ -2894,11 +2894,11 @@
      "evidence_excerpt": "(re-verified 2026-11-26 on emaillistverify.com/pricing and its /pricing.md, which states prices in EUR as of 2026-11-22) Pay-as-you-go credits that never expire: 1,000 for €5, 5,000 for €17, 10,000 f…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-26",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-11-26"
   },
   {
@@ -3693,11 +3693,11 @@
      "evidence_excerpt": null,
      "source_url": "https://gempages.net/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-03"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-03",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-11-28"
   },
   {
@@ -10357,7 +10357,7 @@
    "entry_price": "€99",
    "entry_price_terms": "Premium (75 viewers) · billed monthly",
    "pricing_status": "public",
-   "price_note": "(price re-verified 2026-12-17 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly with 'save up to 40%', Enterprise still €349 a month billed yearly, 8-hour session limit on Premium unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-11 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, with the 8-hour and 12-hour session limits unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming, priced by viewer tier: €29.50 (€49.50) at 75 viewers and €119.50 at 1,000 on annual billing (read 26 December 2026), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026. (price re-verified 2026-12-23 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, Enterprise still €349 a month billed yearly; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read)",
+   "price_note": "(price re-verified 2026-12-17 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly with 'save up to 40%', Enterprise still €349 a month billed yearly, 8-hour session limit on Premium unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-11 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, with the 8-hour and 12-hour session limits unchanged; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-01 on webinargeek.com/pricing in a rendered headless browser: Premium at 75 viewers still €99 monthly or €59 billed yearly with the yearly saving of €480 and 'save up to 40%', Enterprise still €349 a month billed yearly from 500 viewers, 8-hour and 12-hour session limits and the €495 one-off onboarding unchanged; the other viewer tiers and the add-on prices sit behind page toggles and were not re-opened on this read) (re-verified 2026-10-03 on the vendor's own pricing page, read in EUR in a browser on both billing toggles) The plans are now Premium and Enterprise. The Basic plan we read on 14 September (€69 a month or €49 billed annually, 50 viewers) is no longer on the page, in English or in Dutch. Premium is bought per viewer tier, monthly against annual: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000. The page advertises \"save up to 40%\", and the annual discount is close to 40% on every tier. Premium carries 100 presenters on stage, an 8-hour session limit, one account user, live captions, AI analysis and restreaming. Enterprise is annual-only and quoted from €349 at 500 viewers, €449 at 1,000, €649 at 2,000 and €849 at 5,000, with a 12-hour session limit, three account users, a custom domain, RTMP, workspaces, and localisation and the Salesforce and HubSpot integrations included. The figures render client-side and a plain fetch retrieves almost none of them. Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-mail domain included), HubSpot €49 (€69), Salesforce €49 (€69) and RTMP streaming, priced by viewer tier: €29.50 (€49.50) at 75 viewers and €119.50 at 1,000 on annual billing (read 26 December 2026), plus a one-off €495 for online onboarding. Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise still starts at €349 a month billed yearly, and the add-on prices (€10, €20, €20, €59, €49, €49, €29.50 and the one-off €495) are unchanged. On 24 November 2026 we re-read every viewer tier in a headless browser: €99/€59 at 75 viewers (yearly saving €480), €129/€79 at 125 (€600), €199/€119 at 250 (€960), €299/€179 at 500 (€1,440) and €399/€239 at 1,000 (€1,920), Enterprise from €349 a month billed yearly, and the same add-on prices. Nothing changed since 3 October 2026. (price re-verified 2026-12-23 on webinargeek.com/pricing: Premium at 75 viewers still €99 monthly or €59 billed yearly, Enterprise still €349 a month billed yearly; the other viewer tiers and add-on prices sit behind toggles and were not re-opened on this read) (price re-verified 2026-12-31 on webinargeek.com/pricing in a rendered headless browser, every Premium tier selected one by one: €99/€59 at 75 viewers, €129/€79 at 125, €199/€119 at 250, €299/€179 at 500 and €399/€239 at 1,000, with Enterprise from €349 a month billed yearly, all unchanged)",
    "flags": [
     {
      "flag": "addons_extra",
@@ -10365,7 +10365,7 @@
      "evidence_excerpt": "Re-read on 21 November 2026 on webinargeek.com/pricing in a rendered browser: Premium at 75 viewers is still €99 monthly or €59 billed yearly (the page shows a yearly saving of €480), Enterprise stil…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     },
     {
      "flag": "annual_lock",
@@ -10373,11 +10373,11 @@
      "evidence_excerpt": "Add-ons are priced per month on annual billing, with monthly in brackets: extra user €10 (€15), localisation €20 (€25), AI assistant €20 (€25), branding profiles €59 (€79, an extra workspace and e-ma…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-23"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-23",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-12-17"
   },
   {
