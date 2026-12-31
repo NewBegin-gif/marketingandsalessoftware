@@ -898,7 +898,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/keepcart-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: KeepCart, Free plan: one coupon leak scan a month, no coupon blocker. The free plan gives one scan a month and no blocking.
-- Price: (read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans.
+- Price: (read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans.
 
 ## Kit
 - Review: https://marketingandsalessoftware.com/kit-review.html
