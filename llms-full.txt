@@ -1419,7 +1419,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Pumper Bundles
 - Review: https://marketingandsalessoftware.com/pumper-bundles-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The plan buttons say Start 7-days trial and the Shopify approval screen for Build said a 7-day free trial ending on 24 Nov. The review reports that the vendor site says 14 days; we did not open the vendor…
-- Verdict: Pumper Bundles: Free up to $300; Build $9.99 a month or $94.68 a year; Scale $29.99 or $269.88. The Free plan is smaller than the listing suggests.
+- Verdict: Pumper Bundles: Free has a lifetime limit of $300 in bundle revenue, according to the app. The Free plan is smaller than the listing suggests.
 - Price: (re-read 2027-01-01 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts: the listing now names the paid plans Build, Scale and Dominate, earlier Starter, Growth and Unlimited. Free up to $300; Build $9.99 a month or $94.68 a year; Scale $29.99 or $269.88; Dominate $49.99 or $449.88; amounts unchanged) (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are…
 
 ## PushOwl
@@ -1666,13 +1666,13 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/sender-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: Text we checked: "Your contact list is now ready". What we saw: A group Test List and one test contact were made by pasting an address; the message Your contact list is now ready came about 1 minute after…
 - Verdict: Sender: The Free Forever plan costs nothing, needs no card. The cheapest paid price only covers 500 subscribers, fewer than the 2,500 on the free plan.
-- Price: (re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection; until 31 December 2026 the pricing page offers 30% off annual plans and 40% off Pro for 24 months for first-time upgraders, read 26 December 2026) Sender prices by the size of your list. The…
+- Price: (re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection; a promotion on the pricing page, 30% off annual plans and 40% off Pro for first-time upgraders, was dated until 31 December) Sender prices by the size of your list. The Free Forever plan costs…
 
 ## SEO Space
 - Review: https://marketingandsalessoftware.com/seo-space-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
 - Verdict: SEO Space: $171, $891 and $4,491 a year. Squarespace has been quietly absorbing the job this tool was invented for.
-- Price: (prices re-read 2026-12-18 on seospace.co/pricing; the September ladder survives there only in a commented-out script) Three plans, each priced per Squarespace site, and no free plan on the page. The pricing page also shows a temporary Orbit AI offer of $69 a month for 3 months, then $99, that ends 31 December 2026 (read 24 December 2026).
+- Price: (prices re-read 2026-12-18 on seospace.co/pricing; the September ladder survives there only in a commented-out script) Three plans, each priced per Squarespace site, and no free plan on the page. A temporary Orbit AI offer of $69 a month for 3 months was gone from the pricing page on 1 January 2027; Orbit AI is $99 again.
 
 ## Seobility
 - Review: https://marketingandsalessoftware.com/seobility-review.html
