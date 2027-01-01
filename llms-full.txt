@@ -1011,7 +1011,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Lensmor
 - Review: https://marketingandsalessoftware.com/lensmor-review.html
 - Hands-on: tested by us on 2026-11-19. Measured 2026-11-19: No card was asked during the sign-up, the onboarding or the use of the free credits; a card was only asked on the payment page after Choose Basic.
-- Verdict: Lensmor: 10,000 for $249, 25,000 for $549 or 60,000 for $1,199, valid for 12 months. The entry price is high: Basic is sold only by the year, at $4,990.
+- Verdict: Lensmor's pricing page now sells two annual team plans, billed annually. Lensmor's help centre still listed different plans and prices that day.
 - Price: (read 2027-01-01 on lensmor.com/pricing; dollar amounts, the page does not name the currency) Lensmor's pricing page now sells two annual team plans, billed annually. Team is $9,600 a year with 36,000 Lead Credits a year issued upfront and 5 named seats.
 
 ## LettrLabs
