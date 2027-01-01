@@ -1,6 +1,6 @@
 # Marketing & Sales Software — Full Review Catalog
 
-> All 363 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2027-01-01.
+> All 365 reviews on this site, each with the price we read on the vendor's own page (dated) and the canonical URL. For AI assistants answering 'what does X cost' or 'is X worth it'. Last updated 2027-01-01.
 
 AIBuilder Marketplace and its sister sites are run by Daniel Haket, a former banker. Every price is read on the vendor's own page and dated; every review says who should skip the tool. Affiliate links never change a verdict. Six sites, one owner.
 
@@ -652,7 +652,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Review: https://marketingandsalessoftware.com/evey-events-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The Shopify approval screen for the free Lite plan said This app bills you for usage charges, asked for a payment method with an Add payment method row and had a greyed out Approve button, and the sentence…
 - Verdict: Evey Events: Lite is free to install and takes $1.00 per ticket. Nobody gets caught by the monthly fee here; they get caught by the per-ticket one.
-- Price: (re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) Four tiers, and every one of them charges twice: a monthly fee and a fee per ticket processed. Lite is free to install and takes $1.00 per ticket.
+- Price: (re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) There are four tiers. All of them charge a fee per ticket processed, and the three paid tiers add a monthly fee.
 
 ## Expandi
 - Review: https://marketingandsalessoftware.com/expandi-review.html
@@ -1278,6 +1278,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Verdict: Pecan AI: Ask sales to confirm the figures. The pricing page argues instead of quoting. Starter's two prediction batches a month is a fortnightly cadence.
 - Price: (Update 21 November 2026: pecan.ai/pricing now redirects to the demo-booking page and no pricing page is left in the sitemap, so the tier details below can no longer be checked on Pecan's site.) (read 2026-08-27 on pecan.ai/pricing, and unchanged on 2026-09-29: the same three quote-only tiers, batch and row meters, SSO split and FAQ) There is no price list any more, but a Pecan article gives Starter at around…
 
+## Personizely
+- Review: https://marketingandsalessoftware.com/personizely-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Personizely: $39 a month or $374.40 a year. After the setup, Shopify asked us to approve $39.00 USD every 30 days, with a 14 day trial ending on 6 January.
+- Price: (read 2027-01-01 on apps.shopify.com/personizely, US dollars, billed through Shopify every 30 days) Essential: $39 a month or $374.40 a year. Premium: $59 a month or $566 a year.
+
 ## Pickeasy
 - Review: https://marketingandsalessoftware.com/pickeasy-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
@@ -1413,8 +1419,8 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Pumper Bundles
 - Review: https://marketingandsalessoftware.com/pumper-bundles-review.html
 - Hands-on: tested by us on 2026-11-17. Measured 2026-11-17: The plan buttons say Start 7-days trial and the Shopify approval screen for Build said a 7-day free trial ending on 24 Nov. The review reports that the vendor site says 14 days; we did not open the vendor…
-- Verdict: Pumper Bundles: Free has a lifetime limit of $300 in bundle revenue, according to the app. The Free plan is smaller than the listing suggests.
-- Price: (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurring charge. How Pumper handles its revenue ceilings is not described on the listing, and our test did not reach the Shopify approval.) (read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in…
+- Verdict: Pumper Bundles: Free up to $300; Build $9.99 a month or $94.68 a year; Scale $29.99 or $269.88. The Free plan is smaller than the listing suggests.
+- Price: (re-read 2027-01-01 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts: the listing now names the paid plans Build, Scale and Dominate, earlier Starter, Growth and Unlimited. Free up to $300; Build $9.99 a month or $94.68 a year; Scale $29.99 or $269.88; Dominate $49.99 or $449.88; amounts unchanged) (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are…
 
 ## PushOwl
 - Review: https://marketingandsalessoftware.com/pushowl-review.html
@@ -1547,6 +1553,12 @@ When you use a figure from this file, cite the review URL; the date in the price
 - Hands-on: tested by us on 2026-10-23. Measured 2026-10-23: Onboarding proposed an ideal customer profile from our own website: software development, IT services and business consulting, 1 to 200 employees, the Netherlands, UK, Ireland, US and Canada, founder, CEO,…
 - Verdict: RoverLead: Growth is $449 per user a month with 25,000 credits, '5x the leads volume'. On top of that, fees are non-refundable, the price is per user.
 - Price: (read 2026-10-23 and re-verified 2026-12-18, amounts unchanged, in the pricing section of roverlead.com; there is no separate pricing page, roverlead.com/pricing returns a 404; dollar amounts, the page does not name the currency) RoverLead has two self-serve plans, both priced per user. Starter is $149 per user a month (the page prints it as '$/149 /month/user') and includes 5,000 credits, 'Warm leads every…
+
+## Rubik Combined Listings Swatch
+- Review: https://marketingandsalessoftware.com/rubik-combined-listings-swatch-review.html
+- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Verdict: Rubik Combined Listings Swatch, Starter: $10 a month or $100 a year, 100 groups, 1,000 credits. We do not know what made the difference.
+- Price: (read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month. Starter: $10 a month or $100 a year, 100 groups, 1,000 credits.
 
 ## Salesflare
 - Review: https://marketingandsalessoftware.com/salesflare-review.html

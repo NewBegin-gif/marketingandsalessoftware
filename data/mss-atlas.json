@@ -1,10 +1,10 @@
 {
  "meta": {
-  "title": "Cost Traps in 383 Marketing and Sales Tools, With Sources (data)",
+  "title": "Cost Traps in 385 Marketing and Sales Tools, With Sources (data)",
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
-  "tools": 383,
-  "flags": 567,
+  "tools": 385,
+  "flags": 568,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1319,7 +1319,7 @@
    "entry_price": "$19",
    "entry_price_terms": "Starter · per month for 400 activations a month…",
    "pricing_status": "public",
-   "price_note": "(plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month and how long data is kept. One activation is one full chat conversation, however many messages, one quiz submission, or one question a shopper asks in the Reviews block, and all three draw on the same allowance (read 24 December 2026). Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing). Starter is $19 a month for 400 activations with 30 days of data. Growth is $49 for 1,000 with 60 days. Pro is $89 for 2,000 with 90 days. Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000, all with unlimited data history; Enterprise is custom above 11,000. Paid plans have a 14-day free trial, and yearly billing is 20% off (the Shopify listing shows $182.40, $470.40 and $854.40 a year for Starter, Growth and Pro; on brandye.com the yearly setting shows Advanced at $119, Business at $199 and Scale at $359 a month, read 27 December 2026). On paid plans you can switch on extra activations at $0.10 each, capped at the plan's monthly price. The Shopify listing shows only Free, Starter, Growth and Pro; the vendor's pricing page adds Advanced, Business, Scale and Enterprise. Brandye is billed through Shopify, in USD every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 13 reviews, all five stars (read 9 Dec 2026).",
+   "price_note": "(plans re-read 9 Dec 2026 on brandye.com/pricing, brandye.com/faq, help.brandye.com and the Shopify listing; the plan structure changed since our earlier reads) Every plan includes the AI FAQ (product questions), the quiz and the AI shopping assistant, with unlimited orders and all integrations; the plans differ in how many activations you get a month, how long data is kept and the level of support, and only Pro and above can hide the Powered by Brandye line under the Reviews block (help article read 31 December 2026). One activation is one full chat conversation, however many messages, one quiz submission, or one question a shopper asks in the Reviews block, and all three draw on the same allowance (read 24 December 2026). Free covers 100 activations in total, not per month, with 15 days of data (per the Shopify listing). Starter is $19 a month for 400 activations with 30 days of data. Growth is $49 for 1,000 with 60 days. Pro is $89 for 2,000 with 90 days. Advanced is $149 for 3,500, Business $249 for 6,000 and Scale $449 for 11,000, all with unlimited data history; Enterprise is custom above 11,000. Paid plans have a 14-day free trial, and yearly billing is 20% off (the Shopify listing shows $182.40, $470.40 and $854.40 a year for Starter, Growth and Pro; on brandye.com the yearly setting shows Advanced at $119, Business at $199 and Scale at $359 a month, read 27 December 2026). On paid plans you can switch on extra activations at $0.10 each, capped at the plan's monthly price. The Shopify listing shows only Free, Starter, Growth and Pro; the vendor's pricing page adds Advanced, Business, Scale and Enterprise. Brandye is billed through Shopify, in USD every 30 days. Developer Brandye SAS of Bussy-Saint-Georges, France; the listing gives a launch date of 10 September 2025 and shows 13 reviews, all five stars (read 9 Dec 2026).",
    "flags": [
     {
      "flag": "free_tier",
@@ -3214,17 +3214,8 @@
    "entry_price": "$19",
    "entry_price_terms": "Growth · Growth $19 a month plus $0.75 per ticket",
    "pricing_status": "public",
-   "price_note": "(re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) Four tiers, and every one of them charges twice: a monthly fee and a fee per ticket processed. Lite is free to install and takes $1.00 per ticket. Growth is $19 a month and $0.75. Standard, the tier the store marks Popular, is $49 and $0.50. Professional is $189 and $0.25. The paid tiers carry a 7-day free trial. Read that structure the right way round: the monthly fee is not what you are buying, it is what you pay to lower the per-ticket rate, so ticket volume decides most of the choice; check the features you need on the listing as well. The crossings are exact. Lite and Growth cost the same at 76 tickets a month; below that Lite wins. Growth and Standard cross at 120. Standard and Professional cross at 560. So a store selling 300 tickets a month pays $199 on Standard against $244 on Growth and $264 on Professional -- the middle tier, and the store's own Popular label happens to be right for that range. One feature line changes that arithmetic and sits above the crossover: Collect fees on every ticket sold appears on Standard and Professional only, so passing the per-ticket cost to attendees is itself a paid feature. Check features too: recurring events need Growth or higher, and attendee messages need Standard or higher (read 26 December 2026). Professional is where reserved seating, Klaviyo and Mailchimp integrations, the multi-vendor dashboard and priority support live. The app is published by Staytuned and carries a 4.5 rating from 327 reviews (read 1 October 2026).",
-   "flags": [
-    {
-     "flag": "free_tier",
-     "evidence": "the free Lite plan charges $1.00 per ticket",
-     "evidence_excerpt": null,
-     "source_url": "https://apps.shopify.com/event-tickets",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-26"
-    }
-   ],
+   "price_note": "(re-verified 26 November 2026 on apps.shopify.com/event-tickets; every rate unchanged since 1 September 2026) There are four tiers. All of them charge a fee per ticket processed, and the three paid tiers add a monthly fee. Lite is free to install and takes $1.00 per ticket. Growth is $19 a month and $0.75. Standard, the tier the store marks Popular, is $49 and $0.50. Professional is $189 and $0.25. The paid tiers carry a 7-day free trial. Read that structure the right way round: the monthly fee is not what you are buying, it is what you pay to lower the per-ticket rate, so ticket volume decides most of the choice; check the features you need on the listing as well. The crossings are exact. Lite and Growth cost the same at 76 tickets a month; below that Lite wins. Growth and Standard cross at 120. Standard and Professional cross at 560. So a store selling 300 tickets a month pays $199 on Standard against $244 on Growth and $264 on Professional -- the middle tier, and the store's own Popular label happens to be right for that range. One feature line changes that arithmetic and sits above the crossover: Collect fees on every ticket sold appears on Standard and Professional only, so passing the per-ticket cost to attendees is itself a paid feature. Check features too: recurring events need Growth or higher, and attendee messages need Standard or higher (read 26 December 2026). Professional is where reserved seating, Klaviyo and Mailchimp integrations, the multi-vendor dashboard and priority support live. The app is published by Staytuned and carries a 4.5 rating from 327 reviews (read 1 October 2026).",
+   "flags": [],
    "researched": "2026-07",
    "price_verified_at": "2026-11-26",
    "first_observed_at": null
@@ -3421,7 +3412,7 @@
    "entry_price": "$30",
    "entry_price_terms": "Result band +20% · per site per month at the first band, read 22 December 2026",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-22 on fecto.ai/pricing, last updated 25 November 2026 by the vendor, US dollars a month per site) The scan and its reports are free. A plan is priced by the rise of an agreed count: $0 below +20%, $30 at +20%, $60 at +50% and $100 at +100%. One site never costs more than $100 a month. A lower cap from $10 to $100, a discount of up to 50% and a deadline of 30 to 120 days can be agreed. Some goals are priced per item that passes Fecto's check. Saving a card and cancelling a plan cost nothing.",
+   "price_note": "(read 2026-12-22 on fecto.ai/pricing, last updated 25 November 2026 by the vendor, US dollars a month per site) The scan and its reports are free. A plan is priced by the rise of an agreed count: $0 below +20%, $30 at +20%, $60 at +50% and $100 at +100%. One site never costs more than $100 a month. A lower cap from $10 to $100, a discount of up to 50% and a deadline of 30 to 120 days can be agreed. Some goals are priced per item that passes Fecto's check. Saving a card and cancelling a plan cost nothing. Re-read 1 January 2027 (the vendor's page says last updated 28 December 2026): bands, cap and deadlines unchanged. A new or quiet site is counted from a minimum starting point: 30 visits from search, 5 from AI assistants or 3 enquiries in 30 days.",
    "flags": [
     {
      "flag": "free_tier",
@@ -3429,11 +3420,11 @@
      "evidence_excerpt": null,
      "source_url": "https://fecto.ai/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-22"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-22",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-12-22"
   },
   {
@@ -4364,19 +4355,19 @@
    "entry_price": "$49",
    "entry_price_terms": "Blocking Basic · Blocking Basic $49 a month on the Shopify App Store listing, read…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans. Blocking Starter: $99 a month, up to 5,000 orders a month, 30 day free trial. Blocking Growth: $199 a month, up to 10,000 orders a month, 30 day free trial. Charges are billed every 30 days.",
+   "price_note": "(read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker. Blocking Basic: $49 a month, or $432 a year, 30 day free trial, best for non Plus plans. Blocking Starter: $99 a month, or $888 a year, up to 5,000 orders a month, 30 day free trial. Blocking Growth: $199 a month, or $1,800 a year, up to 10,000 orders a month, 30 day free trial. Charges are billed every 30 days.",
    "flags": [
     {
      "flag": "free_tier",
-     "evidence": "(read 2026-11-25 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.",
+     "evidence": "(read 2026-11-25 and re-read 2026-12-31 on apps.shopify.com/keepcart, USD) Free plan: one coupon leak scan a month, no coupon blocker.",
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/keepcart",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-25"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-25",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-11-25"
   },
   {
@@ -6332,6 +6323,21 @@
    "first_observed_at": null
   },
   {
+   "name": "Personizely",
+   "category": "E-commerce",
+   "domain": "personizely.net",
+   "review_url": "https://aibuildermarketplace.com/b2b/personizely-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "$39",
+   "entry_price_terms": "Essential · per month on the Shopify App Store listing, or $374.40 a year",
+   "pricing_status": "public",
+   "price_note": "(read 2027-01-01 on apps.shopify.com/personizely, US dollars, billed through Shopify every 30 days) Essential: $39 a month or $374.40 a year. Premium: $59 a month or $566 a year. Both have a 14 day free trial and are priced on monthly unique visitors. The plan screen we saw on 23 December 2026 was for up to 10,000 visitors. There is no free plan.",
+   "flags": [],
+   "researched": "2026-07",
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
+  },
+  {
    "name": "Pickeasy",
    "category": "E-commerce",
    "domain": "logbase.io",
@@ -6957,9 +6963,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/pumper-bundles-review/",
    "from_price_usd_mo": null,
    "entry_price": "$9.99",
-   "entry_price_terms": "Starter · per month, or $94.68 a year",
+   "entry_price_terms": "Build · per month, or $94.68 a year",
    "pricing_status": "public",
-   "price_note": "(Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurring charge. How Pumper handles its revenue ceilings is not described on the listing, and our test did not reach the Shopify approval.) (read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in our own test the same day; vendor site read 2026-09-19; listed amounts unchanged since 2 September) Four tiers on the listing: Free up to $300 (the app calls it a lifetime limit of $300 in bundle revenue), Starter $9.99 a month, Growth $29.99 and Unlimited $49.99, with a 7 day free trial on the paid ones. The paid ladder is priced by how much extra revenue the app is allowed to generate for you: on the listing the feature list, with unlimited bundles and quantity breaks, chat support seven days a week, bundles on page builders and cart drawer integrations, is identical on all four. Inside the app it is not. In our own test on 17 November 2026 the plans were named Build, Scale and Dominate instead of Starter, Growth and Unlimited, Free was described as a “Lifetime limit of $300 in bundle revenue”, and its complete feature list left out free shipping, swatches, subscriptions, market targeting, translation, predefined variants, Mix and Match, Buy X Get Y, upsells, checkbox upsells, the progressive free gift, deal reveal and the countdown timer, all of which the three paid plans include. Free has a lifetime limit of $300 in bundle revenue, according to the app, which may count more than the extra revenue the app adds. Starter is $9.99 a month, or $94.68 a year (saves 21%), and covers up to $1,000. Growth is $29.99 a month or $269.88 a year (save 25%) and covers up to $5,000. Unlimited is $49.99 a month or $449.88 a year (save 25%) and removes the ceiling. Charges are billed in USD every 30 days. The vendor's own site said 14 days for the trial on 19 September 2026 and now says 7, the same as the listing (read 24 December 2026; Shopify's own approval screen showed 7 days in our test on 17 November 2026). One thing still differs: the site answers 'Are there any hidden charges?' by saying Pumper charges a maximum of $39.99 a month, against the listing's $49.99 top tier. Where the two differ, the listing is the page Shopify bills from. Neither page defines how the attributed extra revenue that decides your tier is measured. The vendor trades as Profit Pumper (Henq eCommerce LLC, Delaware).",
+   "price_note": "(re-read 2027-01-01 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts: the listing now names the paid plans Build, Scale and Dominate, earlier Starter, Growth and Unlimited. Free up to $300; Build $9.99 a month or $94.68 a year; Scale $29.99 or $269.88; Dominate $49.99 or $449.88; amounts unchanged) (Shopify Help, 'App charges on Shopify bills', read 19 December 2026: recurring app plans are fixed-rate charges every 30 days, and changing an app plan prompts you to approve a new recurring charge. How Pumper handles its revenue ceilings is not described on the listing, and our test did not reach the Shopify approval.) (read 2026-11-17 on apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts and in our own test the same day; vendor site read 2026-09-19; listed amounts unchanged since 2 September) Four tiers on the listing: Free up to $300 (the app calls it a lifetime limit of $300 in bundle revenue), Starter $9.99 a month, Growth $29.99 and Unlimited $49.99, with a 7 day free trial on the paid ones. The paid ladder is priced by how much extra revenue the app is allowed to generate for you: on the listing the feature list, with unlimited bundles and quantity breaks, chat support seven days a week, bundles on page builders and cart drawer integrations, is identical on all four. Inside the app it is not. In our own test on 17 November 2026 the plans were named Build, Scale and Dominate instead of Starter, Growth and Unlimited, Free was described as a “Lifetime limit of $300 in bundle revenue”, and its complete feature list left out free shipping, swatches, subscriptions, market targeting, translation, predefined variants, Mix and Match, Buy X Get Y, upsells, checkbox upsells, the progressive free gift, deal reveal and the countdown timer, all of which the three paid plans include. Free has a lifetime limit of $300 in bundle revenue, according to the app, which may count more than the extra revenue the app adds. Starter is $9.99 a month, or $94.68 a year (saves 21%), and covers up to $1,000. Growth is $29.99 a month or $269.88 a year (save 25%) and covers up to $5,000. Unlimited is $49.99 a month or $449.88 a year (save 25%) and removes the ceiling. Charges are billed in USD every 30 days. The vendor's own site said 14 days for the trial on 19 September 2026 and now says 7, the same as the listing (read 24 December 2026; Shopify's own approval screen showed 7 days in our test on 17 November 2026). One thing still differs: the site answers 'Are there any hidden charges?' by saying Pumper charges a maximum of $39.99 a month, against the listing's $49.99 top tier. Where the two differ, the listing is the page Shopify bills from. Neither page defines how the attributed extra revenue that decides your tier is measured. The vendor trades as Profit Pumper (Henq eCommerce LLC, Delaware).",
    "flags": [
     {
      "flag": "usage_metered",
@@ -6967,7 +6973,7 @@
      "evidence_excerpt": null,
      "source_url": "https://apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -6975,12 +6981,12 @@
      "evidence_excerpt": "The Free plan is smaller than the listing suggests: in our own test on 17 November 2026 the app called it a 'Lifetime limit of $300 in bundle revenue' and left out Buy X Get Y, Mix and Match, upsells…",
      "source_url": "https://apps.shopify.com/pumper-quantity-breaks-product-bundles-discounts",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
-   "first_observed_at": null
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
   },
   {
    "name": "PushOwl",
@@ -7652,6 +7658,38 @@
    "first_observed_at": "2026-10-23"
   },
   {
+   "name": "Rubik Combined Listings Swatch",
+   "category": "E-commerce",
+   "domain": "rubikcombinedlistings.com",
+   "review_url": "https://aibuildermarketplace.com/b2b/rubik-combined-listings-swatch-review/",
+   "from_price_usd_mo": null,
+   "entry_price": "$10",
+   "entry_price_terms": "Starter · per month on the Shopify App Store listing, or $100 a year, 100 product…",
+   "pricing_status": "public",
+   "price_note": "(read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month. Starter: $10 a month or $100 a year, 100 groups, 1,000 credits. Advanced: $30 or $300 a year, 500 groups. Premium: $50 or $500 a year, 5,000 groups.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "(read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/rubik-combined-listings",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-01"
+    },
+    {
+     "flag": "free_tier",
+     "evidence": "(read 2027-01-01 on apps.shopify.com/rubik-combined-listings, US dollars, billed through Shopify every 30 days) Free: 5 product groups and 100 AI credits a month.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/rubik-combined-listings",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-01"
+    }
+   ],
+   "researched": "2026-07",
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
+  },
+  {
    "name": "Salesflare",
    "category": "Growth & Revenue",
    "domain": "salesflare.com",
@@ -8209,7 +8247,7 @@
      "evidence_excerpt": "(read 2026-11-18 on seobility.net/pricing, euros, plus VAT; earlier: read 2026-11-17) Basic: free, no time limit, 1 project, 10 keywords, 100 pages per crawl, limited website audit, 5 daily tool cred…",
      "source_url": "https://seobility.net/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "addons_extra",
@@ -8217,7 +8255,7 @@
      "evidence_excerpt": null,
      "source_url": "https://seobility.net/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -8225,11 +8263,11 @@
      "evidence_excerpt": null,
      "source_url": "https://seobility.net/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-18"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-18",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-11-18"
   },
   {
@@ -9485,7 +9523,7 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-31"
     },
     {
      "flag": "addons_extra",
@@ -9493,11 +9531,11 @@
      "evidence_excerpt": "Three per cent of ad spend above $10,000 means a seller spending $40,000 a month pays an extra $900 on top of whatever the custom base is, and that line scales with the thing the product is supposed …",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-10-28"
+     "verified_at": "2026-12-31"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-10-28",
+   "price_verified_at": "2026-12-31",
    "first_observed_at": "2026-08-30"
   },
   {
@@ -9618,7 +9656,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Growth · per month for 300 synced orders, $0.05 per extra order, with Shopify's…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-17 on apps.shopify.com/track123 and in our own test the same day; read 2026-09-27 and 2026-10-21 there and in the vendor's pricing article on intercom.help/track123, dated 14 July 2026) Three published plans plus Enterprise, priced on synced orders a month; customer lookups are unlimited on every plan. Starter is free for 50 orders a month, and orders past that do not sync until the next billing cycle. Growth starts at $9 a month or $84 a year for 300 orders, with 700 orders at $19 ($180 a year) and 1,000 at $29 ($276 a year). Advanced starts at $49 a month or $468 a year for 2,000 orders and climbs through 3,000 ($69 or $660 a year), 5,000 ($99 or $948), 7,000 ($129 or $1,236), 10,000 ($179 or $1,716), 15,000 ($249 or $2,388), 20,000 ($299 or $2,868), 25,000 ($349 or $3,348), 30,000 ($399 or $3,828), 35,000 ($449 or $4,308), 40,000 ($499 or $4,788) and 45,000 ($549 or $5,268), up to $599 a month, or $5,748 a year, for 50,000 orders. Advanced continues at 60,000 orders ($699 a month or $6,708 a year), 70,000 ($799 or $7,668), 80,000 ($899 or $8,628), 90,000 ($999 or $9,588) and 100,000 ($1,099 or $10,548). For a larger plan, Track123 asks buyers to contact support. The pricing article says every order past the allowance costs $0.05 on monthly billing, while on annual billing there is no overage and new orders stop syncing until you upgrade. The listing and the app's billing page (17 November 2026) print “$0.05 per extra order” on Growth and Advanced without separating monthly from annual billing, so confirm which applies before you pay yearly. The Shopify listing shows only the first rung of Growth and of Advanced; the full ladder is in the pricing article. Growth and Advanced carry a 7 day free trial, once per store. In our own test on 17 November 2026 Shopify's approval screen for Growth showed $9 every 30 days and, beside it, an app spending limit of up to $30 per 30 days for charges based on use, room for 600 extra orders, and asked for a payment method; the app's billing page listed Enterprise as custom for 100,000+ orders a month. All charges are in USD through Shopify's billing, every 30 days. Rechecked on 10 December 2026. The Shopify listing and Track123 Help agree on the Growth and Advanced starting prices. The help article lists fixed prices up to 100,000 monthly orders.",
+   "price_note": "(read 2026-11-17 on apps.shopify.com/track123 and in our own test the same day; read 2026-09-27 and 2026-10-21 there and in the vendor's pricing article on intercom.help/track123, dated 14 July 2026) Three published plans plus Enterprise, priced on synced orders a month; customer lookups are unlimited on every plan. Starter is free for 50 orders a month, and orders past that do not sync until the next billing cycle. Growth starts at $9 a month or $84 a year for 300 orders, with 700 orders at $19 ($180 a year) and 1,000 at $29 ($276 a year). Advanced starts at $49 a month or $468 a year for 2,000 orders and climbs through 3,000 ($69 or $660 a year), 5,000 ($99 or $948), 7,000 ($129 or $1,236), 10,000 ($179 or $1,716), 15,000 ($249 or $2,388), 20,000 ($299 or $2,868), 25,000 ($349 or $3,348), 30,000 ($399 or $3,828), 35,000 ($449 or $4,308), 40,000 ($499 or $4,788), 45,000 ($549 or $5,268) and 50,000 ($599 or $5,748). The steps go on to $1,099 a month for 100,000 orders. Advanced continues at 60,000 orders ($699 a month or $6,708 a year), 70,000 ($799 or $7,668), 80,000 ($899 or $8,628), 90,000 ($999 or $9,588) and 100,000 ($1,099 or $10,548). For a larger plan, Track123 asks buyers to contact support. The pricing article says every order past the allowance costs $0.05 on monthly billing, while on annual billing there is no overage and new orders stop syncing until you upgrade. The listing and the app's billing page (17 November 2026) print “$0.05 per extra order” on Growth and Advanced without separating monthly from annual billing, so confirm which applies before you pay yearly. The Shopify listing shows only the first rung of Growth and of Advanced; the full ladder is in the pricing article. Growth and Advanced carry a 7 day free trial, once per store. In our own test on 17 November 2026 Shopify's approval screen for Growth showed $9 every 30 days and, beside it, an app spending limit of up to $30 per 30 days for charges based on use, room for 600 extra orders, and asked for a payment method; the app's billing page listed Enterprise as custom for 100,000+ orders a month. All charges are in USD through Shopify's billing, every 30 days. Rechecked on 10 December 2026. The Shopify listing and Track123 Help agree on the Growth and Advanced starting prices. The help article lists fixed prices up to 100,000 monthly orders.",
    "flags": [
     {
      "flag": "usage_metered",
