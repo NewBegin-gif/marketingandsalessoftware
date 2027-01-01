@@ -2934,7 +2934,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.engagebay.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -2942,11 +2942,11 @@
      "evidence_excerpt": "(price re-verified 2026-09-18, 2026-10-05 and again on 2026-11-16 on engagebay.com/pricing, which now redirects to /pricing/all-in-one) Genuinely free tier: $0 for 250 contacts with email marketing, …",
      "source_url": "https://www.engagebay.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-16"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-16",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-09-18"
   },
   {
@@ -4951,31 +4951,31 @@
    "domain": "lensmor.com",
    "review_url": "https://aibuildermarketplace.com/b2b/lensmor-review/",
    "from_price_usd_mo": null,
-   "entry_price": "$4,990",
-   "entry_price_terms": "Basic · yearly billing only",
+   "entry_price": "$9,600",
+   "entry_price_terms": "Team · per year, billed annually",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscriptions only: the billing policy says 'Monthly billing is unavailable.' Basic is $4,990 a year (the page shows about $416 a month) for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month even though the plan is billed yearly. Growth is $14,900 a year for 1,500,000 credits per annual term and up to 10 seats, with priority email and WhatsApp support. Enterprise is a custom annual agreement with API access and integrations. The free trial needs a verified work email and no card, and it is a set of single feature previews: one partial event unlock (up to 20 exhibitors and 20 attendees from one event), one company reverse search, one attendee reverse search and one Agent conversation of up to five messages. Active paid subscribers can buy add-on credits: 10,000 for $249, 25,000 for $549 or 60,000 for $1,199, valid for 12 months. What credits buy: event access (exhibitors and public-signal attendees) costs 2,000 credits, full access including visitors 5,000 (or 3,000 to add visitors later), a returned email 15, a returned phone number 150, and a search by exhibitor 50 when it finds matches. Unused subscription credits do not roll over (one line on the Basic card says 'credits roll over monthly', but the plan FAQ and the billing policy both say they do not), and subscription fees are non-refundable. Change since our earlier read: on 26 October 2026 the pricing page also offered Basic on monthly billing and gave every new account 2,000 free credits; neither appears on Lensmor's pages on 20 December 2026.",
+   "price_note": "(read 2027-01-01 on lensmor.com/pricing; dollar amounts, the page does not name the currency) Lensmor's pricing page now sells two annual team plans, billed annually. Team is $9,600 a year with 36,000 Lead Credits a year issued upfront and 5 named seats. Scale is $19,800 a year with 90,000 Lead Credits and 10 named seats, plus API and MCP access. One Lead Credit unlocks one contact for one show edition together with the exhibiting company; unlocking a company on its own also costs 1 credit, and email and phone lookups on unlocked contacts cost no extra credits. Add-on packs run from $1,800 for 6,000 credits to $6,900 for 30,000 and stay valid for 12 months under an active annual plan. The free trial needs a work email and gives 20 contact previews for one trade show, without email or phone, plus 1 company lookup, 1 person lookup and 5 AI Agent chats. Lensmor's own help centre disagrees with its pricing page: on 1 January 2027 the Billing Policy still listed Basic at $4,990 a year and Growth at $14,900 a year with a different credit system, so confirm the plan and the price at checkout before you pay. Change since our earlier read: on 20 December 2026 the pricing page itself sold Basic and Growth at those prices.",
    "flags": [
     {
      "flag": "usage_metered",
-     "evidence": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscriptions only: the billing policy says 'Monthly billing is unavailable.' Basic is $4,990 a year (the page shows about $416 a month) for 35,000 credits a month and a shared workspace of up to 5 seats; the credits reset every month even though the plan is billed yearly.",
-     "evidence_excerpt": "(read 2026-12-20 on lensmor.com/pricing and on the Billing Policy and Credits Usage Policy in Lensmor's help centre; dollar amounts, the pages do not name the currency) Lensmor sells annual subscript…",
-     "source_url": "https://www.lensmor.com/pricing",
-     "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-20"
-    },
-    {
-     "flag": "addons_extra",
-     "evidence": "Active paid subscribers can buy add-on credits: 10,000 for $249, 25,000 for $549 or 60,000 for $1,199, valid for 12 months.",
+     "evidence": "Team is $9,600 a year with 36,000 Lead Credits a year issued upfront and 5 named seats.",
      "evidence_excerpt": null,
      "source_url": "https://www.lensmor.com/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-20"
+     "verified_at": "2027-01-01"
+    },
+    {
+     "flag": "addons_extra",
+     "evidence": "Add-on packs run from $1,800 for 6,000 credits to $6,900 for 30,000 and stay valid for 12 months under an active annual plan.",
+     "evidence_excerpt": null,
+     "source_url": "https://www.lensmor.com/pricing",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-20",
-   "first_observed_at": "2026-12-20"
+   "price_verified_at": "2027-01-01",
+   "first_observed_at": "2027-01-01"
   },
   {
    "name": "LettrLabs",
@@ -9435,7 +9435,7 @@
      "evidence_excerpt": "Business $9.99 a month or $101.88 a year, advertised as a 15% saving (it checks out: $101.88 against $119.88), adds full features, support to fix all SEO and Google Search Console issues, SEO audit a…",
      "source_url": "https://apps.shopify.com/google-seo-schema-meta-data",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2027-01-01"
     },
     {
      "flag": "free_tier",
@@ -9443,11 +9443,11 @@
      "evidence_excerpt": "Free: SEO audit and LLMs.txt on basic pages, unlimited on-page SEO audit, essential JSON-LD schemas, image compression 900 a month capped at 30 a day, bulk and AI metadata optimisation, bulk image al…",
      "source_url": "https://apps.shopify.com/google-seo-schema-meta-data",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-11-17"
+     "verified_at": "2027-01-01"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-11-17",
+   "price_verified_at": "2027-01-01",
    "first_observed_at": "2026-11-17"
   },
   {
