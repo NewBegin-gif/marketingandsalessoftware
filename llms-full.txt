@@ -399,7 +399,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Cloro
 - Review: https://marketingandsalessoftware.com/cloro-review.html
 - Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
-- Verdict: cloro: Free is $0 for 500 credits a month, one concurrent job and one seat. Rewards can add up to 2,500 credits a month while your qualifying post, review or link stays live (read 23 December 2026). Rewards can add up to 2,500 credits a month while your qualifying post, review or link stays live (read 23 December 2026). The 500-credit base allocation covers up to 100 basic async ChatGPT requests.
+- Verdict: cloro: Free is $0 for 500 credits a month, one concurrent job and one seat. Rewards can add up to 2,500 credits a month while your qualifying post, review or
 - Price: (prices re-read 2026-11-19 on cloro.dev/pricing, identical to 2026-11-09; plan prices unchanged since 2026-09-17, while the 9 November credit table dropped Copilot and Perplexity and added Bing AI Mode) Credit-metered, and the credit table matters more than the plan price. Free is $0 for 500 credits a month, one concurrent job and one seat.
 
 ## Close
