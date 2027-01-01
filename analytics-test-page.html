@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Analytics test page</title>
+<!-- CRAZYEGG-SCRIPT: only during the test, remove afterwards -->
+<script type="text/javascript" src="//script.crazyegg.com/pages/scripts/0134/1248.js" async="async" ></script>
+<style>
+body{font:18px/1.6 system-ui,sans-serif;margin:0 auto;max-width:720px;padding:32px 20px;color:#1c1c1c}
+button{font:inherit;padding:14px 22px;margin:0 12px 12px 0;border:1px solid #1c1c1c;background:#fff;cursor:pointer}
+.ruimte{height:1400px;border-left:1px solid #ccc;margin:32px 0}
+pre{background:#f3f3f3;padding:16px;overflow:auto}
+</style>
+</head>
+<body>
+<h1>Analytics test page</h1>
+<p>We use this page to compare an analytics tool with our own count. It holds no product and no offer.</p>
+<div><button data-k="A">Button A</button><button data-k="B">Button B</button><button data-k="C">Button C</button></div>
+<div class="ruimte"></div>
+<p>Bottom of the page.</p>
+<button data-k="D">Button D</button>
+<h2>Our own count in this browser</h2>
+<pre id="t"></pre>
+<script>
+(function(){
+  var s=JSON.parse(localStorage.getItem('cetest')||'{"loads":0,"clicks":{}}');
+  function bewaar(){localStorage.setItem('cetest',JSON.stringify(s));document.getElementById('t').textContent=JSON.stringify(s,null,1);}
+  s.loads++;bewaar();
+  document.querySelectorAll('button[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;s.clicks[k]=(s.clicks[k]||0)+1;bewaar();});});
+})();
+</script>
+</body>
+</html>
