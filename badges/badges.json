@@ -482,6 +482,22 @@
   "snippet": "<a href=\"https://marketingandsalessoftware.com/bread-butter-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/bread-butter.svg\" width=\"340\" height=\"115\" alt=\"Bread &amp; Butter hands-on test by Marketing &amp; Sales Software, 14 Dec 2026: Vendor claims checked 1; 1 confirmed; Data export: route checked, file not opened\"></a>"
  },
  {
+  "slug": "brevo",
+  "name": "Brevo",
+  "review_url": "https://marketingandsalessoftware.com/brevo-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/brevo.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#brevo",
+  "tested_on": "2026-10-24",
+  "signup_blocked": false,
+  "lines": [
+   "Vendor claims checked: 1",
+   "1 not testable",
+   "Data export: file opened, re-import not tested"
+  ],
+  "alt": "Brevo hands-on test by Marketing & Sales Software, 24 Oct 2026: Vendor claims checked 1; 1 not testable; Data export: file opened, re-import not tested",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/brevo-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/brevo.svg\" width=\"340\" height=\"115\" alt=\"Brevo hands-on test by Marketing &amp; Sales Software, 24 Oct 2026: Vendor claims checked 1; 1 not testable; Data export: file opened, re-import not tested\"></a>"
+ },
+ {
   "slug": "bss-b2b-lock",
   "name": "BSS B2B Lock",
   "review_url": "https://marketingandsalessoftware.com/bss-b2b-lock-review.html",
@@ -790,6 +806,20 @@
   ],
   "alt": "Convert hands-on test by Marketing & Sales Software, 18 Nov 2026: Vendor claims checked 14; 7 confirmed · 2 contradicted · 5 not testable; Data export: route checked, file not opened",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/convert-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/convert.svg\" width=\"340\" height=\"115\" alt=\"Convert hands-on test by Marketing &amp; Sales Software, 18 Nov 2026: Vendor claims checked 14; 7 confirmed · 2 contradicted · 5 not testable; Data export: route checked, file not opened\"></a>"
+ },
+ {
+  "slug": "crazy-egg",
+  "name": "Crazy Egg",
+  "review_url": "https://marketingandsalessoftware.com/crazy-egg-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/crazy-egg.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#crazy-egg",
+  "tested_on": "2027-01-01",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Crazy Egg hands-on test by Marketing & Sales Software, 1 Jan 2027: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/crazy-egg-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/crazy-egg.svg\" width=\"340\" height=\"81\" alt=\"Crazy Egg hands-on test by Marketing &amp; Sales Software, 1 Jan 2027: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "cs-export-product-images",
@@ -2798,6 +2828,20 @@
   ],
   "alt": "RoverLead hands-on test by Marketing & Sales Software, 23 Oct 2026: No claim or export checks recorded",
   "snippet": "<a href=\"https://marketingandsalessoftware.com/roverlead-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/roverlead.svg\" width=\"340\" height=\"81\" alt=\"RoverLead hands-on test by Marketing &amp; Sales Software, 23 Oct 2026: No claim or export checks recorded\"></a>"
+ },
+ {
+  "slug": "rubik-combined-listings-swatch",
+  "name": "Rubik Combined Listings Swatch",
+  "review_url": "https://marketingandsalessoftware.com/rubik-combined-listings-swatch-review.html",
+  "badge_svg": "https://marketingandsalessoftware.com/badges/rubik-combined-listings-swatch.svg",
+  "badge_page": "https://marketingandsalessoftware.com/badges/#rubik-combined-listings-swatch",
+  "tested_on": "2026-12-26",
+  "signup_blocked": false,
+  "lines": [
+   "No claim or export checks recorded"
+  ],
+  "alt": "Rubik Combined Listings Swatch hands-on test by Marketing & Sales Software, 26 Dec 2026: No claim or export checks recorded",
+  "snippet": "<a href=\"https://marketingandsalessoftware.com/rubik-combined-listings-swatch-review.html\"><img src=\"https://marketingandsalessoftware.com/badges/rubik-combined-listings-swatch.svg\" width=\"340\" height=\"81\" alt=\"Rubik Combined Listings Swatch hands-on test by Marketing &amp; Sales Software, 26 Dec 2026: No claim or export checks recorded\"></a>"
  },
  {
   "slug": "salesflare",
