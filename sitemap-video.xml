@@ -569,6 +569,16 @@ Third, and the one that costs real money: this app edits your live store. Its pe
     </video:video>
   </url>
   <url>
+    <loc>https://marketingandsalessoftware.com/easy-popups-on-exit-intent-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/cyYnDQSHOw0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Easy Popups on Exit Intent Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>There is no free plan, only a 7 day trial, and the app launched in February 2026 and its listing shows one review. In our test the code SAVE10 in the template was not created in Shopify, a mouse move to the top edge did not show the popup in our tooling on 15 December (a result that allows no conclusion, see the retest below), and setup hung once on Processing. On 24 December 2026 the developer wrote that the mouse trigger works with a real mouse on a Mac in its own test and is now on by default, that the setup reload bug is fixed, that a missing SAVE10 now leaves the popup as a draft with a warning, and that setup shows all nine templates. We retested on 28 December 2026, before the developer&#x27;s fix the same day, with free Premium access from the developer. Setup now starts with nine templates, and every button worked on the first click. The mouse trigger was on by default: a simulated mouse leave at the top edge showed the popup in both visits, while leaving at the side or bottom did not. We did not use a physical mouse on 28 December. On 1 January 2027 we repeated the mouse test by hand, with a physical mouse in Chrome on a Mac. Moving the pointer out through the top of the page showed the popup about 0.2 seconds later, in one attempt. We did this in the Shopify store preview of our test store and did not try the sides or the bottom by hand. We have not tested creating SAVE10 before setup. SAVE10 still has to be created by the merchant. Without it the popup is saved as a draft, but the warning showed placeholder text such as missing_discount.title. When we created the code after setup, the warning went away and the popup stayed a draft until we set it to Active ourselves. The code then took 10% off a $19.00 cart. The developer advises creating the code before finishing setup; we did not test that order. The 15 December mouse result is inconclusive: the app listens for the mouse leaving the document, we did not record which element our script targeted, and Desktop </video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/cyYnDQSHOw0</video:player_loc>
+    <video:publication_date>2027-01-02T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://marketingandsalessoftware.com/ecomxray-review.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/jUFE-SwicQo/hqdefault.jpg</video:thumbnail_loc>
@@ -2443,6 +2453,16 @@ The listing does not limit the free plan to development stores, unlike what we f
       <video:description>Machine translation, bulk translation and the glossary are all locked until a paid plan, and Basic is $17.50 every 30 days with no trial days on Shopify&#x27;s approval screen. The app showed a cookie banner and a newsletter popup in its own interface, and the product list took about 25 seconds to load in our test. The listing and the vendor site disagree about the language limit on Basic. We tested one product on the free plan only.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/Uik_PVMuuqU</video:player_loc>
     <video:publication_date>2026-12-19T00:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://marketingandsalessoftware.com/lemlist-review.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xqsMbTo3Z1w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>lemlist Review (2026) — honest pricing &amp; who should skip it</video:title>
+      <video:description>The Multichannel plan is priced per user and contact data is a paid credit add-on, so total cost is hard to predict as you scale, and reviews flag support response times and the LinkedIn Chrome-extension&#x27;s reliability.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/xqsMbTo3Z1w</video:player_loc>
+    <video:publication_date>2027-01-02T00:00:00+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>

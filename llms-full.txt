@@ -458,7 +458,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 
 ## Crazy Egg
 - Review: https://marketingandsalessoftware.com/crazy-egg-review.html
-- Hands-on: not tested by us; researched from the vendor's pages and buyer reviews
+- Hands-on: tested by us on 2027-01-01. Measured 2027-01-01: The free plan asked for no card. Web Analytics, Live Activity, Conversions and Surveys were open; Heatmaps, Recordings and A/B Testing were marked as paid.
 - Verdict: Crazy Egg: A Free plan, no card required, covers web analytics, instant heatmaps, conversion analytics and surveys.
 - Price: (read 2026-10-10 on crazyegg.com/pricing, in a browser and by plain fetch, both showing the same ladder) Four plans, all billed annually, each with a 30-day free trial and, in the vendor's words, no overages, ever. When we signed up on 18 November 2026, the account went straight to a subscription step headed 'Enter your billing information' under 'Start your free 30-day trial': the trial asks for card details…
 
