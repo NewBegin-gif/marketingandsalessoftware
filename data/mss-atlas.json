@@ -4,7 +4,7 @@
   "source": "https://aibuildermarketplace.com/data/",
   "license": "CC BY 4.0",
   "tools": 385,
-  "flags": 567,
+  "flags": 569,
   "note": "A slice of the AIBuilder Marketplace open dataset: the tools covered on marketingandsalessoftware.com. Every flag carries the dossier sentence it rests on."
  },
  "tools": [
@@ -1519,10 +1519,19 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-12-26 on the Shopify App Store listing apps.shopify.com/calcurates, USD, billed every 30 days) Pay As You Go: free to install, from $0.02 per rate calculation, no calculations included. Small: $69/mo, up to 7,000 monthly calculations, from $0.01 per extra calculation, 15-day free trial. Medium: $139/mo, up to 17,000 monthly calculations, 15-day free trial. Large: $229/mo, up to 35,000 monthly calculations, personal manager, 15-day free trial. Inside the app on 22 Dec 2026 we also saw Extra Large at $419/mo with 70,000 calculations.",
-   "flags": [],
+   "price_note": "(read 2026-12-26 on the Shopify App Store listing apps.shopify.com/calcurates, USD, billed every 30 days) Pay As You Go: free to install, from $0.02 per rate calculation, no calculations included. Small: $69/mo, up to 7,000 monthly calculations, from $0.01 per extra calculation, 15-day free trial. Medium: $139/mo, up to 17,000 monthly calculations, 15-day free trial. Large: $229/mo, up to 35,000 monthly calculations, personal manager, 15-day free trial. Inside the app on 22 Dec 2026 we also saw Extra Large at $419/mo with 70,000 calculations. Re-read 2 January 2027 on the listing and on calcurates.com/app-pricing: all prices unchanged. The vendor page counts credits: a custom rate costs 1 credit per shipping option, a live carrier rate 2, a duties and taxes estimate 36. Extra Large is public there at $419 a month for 70,000 credits, with extra credits at $0.007. Unused credits do not carry over. Free setup means 3 hours, then $75 an hour.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "The vendor page counts credits: a custom rate costs 1 credit per shipping option, a live carrier rate 2, a duties and taxes estimate 36.",
+     "evidence_excerpt": null,
+     "source_url": "https://apps.shopify.com/calcurates",
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-02"
+    }
+   ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-26",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-26"
   },
   {
@@ -3842,10 +3851,10 @@
    "entry_price": null,
    "entry_price_terms": null,
    "pricing_status": "see_details",
-   "price_note": "(read 2026-12-27 on apps.shopify.com/hagl, US dollars) One plan, Pay As You Grow: $0 a month plus 1% of each sale made through Hagl. The listing says you only pay when Hagl helps you make a sale. On our development store the plan showed as Free to test, a test charge that is not billed, and we did not pay anything.",
+   "price_note": "(read 2026-12-27 on apps.shopify.com/hagl, US dollars) One plan, Pay As You Grow: $0 a month plus 1% of each sale made through Hagl. The listing says you only pay when Hagl helps you make a sale. On our development store the plan showed as Free to test, a test charge that is not billed, and we did not pay anything. Re-read 2 January 2027: still one plan at $0 a month plus 1% of each sale made through Hagl.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-27",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-27"
   },
   {
@@ -3855,12 +3864,12 @@
    "review_url": "https://aibuildermarketplace.com/b2b/happy-birthday-discounts-review/",
    "from_price_usd_mo": 10.0,
    "entry_price": "$10",
-   "entry_price_terms": "Base · per month on the Shopify App Store listing, read 26 December 2026",
+   "entry_price_terms": "Base · per month on the Shopify App Store listing, read 2 January 2027",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-26 on apps.shopify.com/happy-birthday-email, US dollars, billed through Shopify every 30 days) Three plans with the same features, priced by number of Birthday Club members. Base: $10 a month, up to 1,000 members. Growth: $20 a month, up to 5,000 members. Unlimited: $40 a month, unlimited members, connects to Klaviyo and other email platforms. Every plan has a 28 day free trial. We did not pay for any plan.",
+   "price_note": "(read 2026-12-26 on apps.shopify.com/happy-birthday-email, US dollars, billed through Shopify every 30 days) Three plans with the same features, priced by number of Birthday Club members. Base: $10 a month, up to 1,000 members. Growth: $20 a month, up to 5,000 members. Unlimited: $40 a month, unlimited members, connects to Klaviyo and other email platforms. Every plan has a 28 day free trial. We did not pay for any plan. Re-read 2 January 2027 on the listing and the vendor's pricing article: all three prices and member limits unchanged. Past the limit new sign-ups pause, while existing members keep getting their emails.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-26",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-26"
   },
   {
@@ -4040,10 +4049,19 @@
    "entry_price": "$9",
    "entry_price_terms": "per month at 500 contacts",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-12-28, every contact band read on their own pricing page and unchanged since 2026-09-29) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. Paid yearly, the 500-contact plans cost $92, $163 and $245 a year; all other amounts here are for paying monthly. At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24; Standard then climbs through $14, $28, $45, $73, $110, $180, $250 and $350 at the 1,000, 2,500, 5,000, 10,000, 15,000, 25,000, 35,000 and 50,000-contact bands. Premium steps through $27, $41, $73, $109, $159, $229, $309 and $399 at the same bands. Ultimate steps through $38, $53, $84, $128, $183, $258, $338 and $427. Standard covers templates, landing pages and automations; Premium adds unlimited users, social posting and the AI content assistant; Ultimate adds email verification, dynamic content and AI templates and images. Larger lists are quoted.",
-   "flags": [],
+   "price_note": "(re-verified 2026-12-28, every contact band read on their own pricing page and unchanged since 2026-09-29) No permanent free plan: a 30-day free trial, then from $9 a month for Standard at 500 contacts, with 15% off for paying yearly. Paid yearly, the 500-contact plans cost $92, $163 and $245 a year; all other amounts here are for paying monthly. At 500 contacts Standard is $9 a month, Premium $16 and Ultimate $24; Standard then climbs through $14, $28, $45, $73, $110, $180, $250 and $350 at the 1,000, 2,500, 5,000, 10,000, 15,000, 25,000, 35,000 and 50,000-contact bands. Premium steps through $27, $41, $73, $109, $159, $229, $309 and $399 at the same bands. Ultimate steps through $38, $53, $84, $128, $183, $258, $338 and $427. Standard covers templates, landing pages and automations; Premium adds unlimited users, social posting and the AI content assistant; Ultimate adds email verification, dynamic content and AI templates and images. Larger lists are quoted. Re-read 2 January 2027 on the same page: every monthly amount unchanged. Paid yearly, Standard costs $92, $143, $286, $459, $745, $1,122, $1,836, $2,550 and $3,570 a year from 500 to 50,000 contacts; Premium costs $163, $275, $418, $745, $1,112, $1,622, $2,336, $3,152 and $4,070 a year; Ultimate costs $245, $388, $541, $857, $1,306, $1,867, $2,632, $3,448 and $4,355 a year. Each plan has a monthly sending limit: 10 times your contacts on Standard, 12 times on Premium and 15 times on Ultimate, with overage charges above it.",
+   "flags": [
+    {
+     "flag": "usage_metered",
+     "evidence": "Each plan has a monthly sending limit: 10 times your contacts on Standard, 12 times on Premium and 15 times on Ultimate, with overage charges above it.",
+     "evidence_excerpt": null,
+     "source_url": null,
+     "evidence_field": "dossier pricing notes and honest knock",
+     "verified_at": "2027-01-02"
+    }
+   ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-28",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-28"
   },
   {
@@ -4122,9 +4140,9 @@
    "review_url": "https://aibuildermarketplace.com/b2b/insider-club-review/",
    "from_price_usd_mo": 19.99,
    "entry_price": "$19.99",
-   "entry_price_terms": "Growth · per month billed monthly on insider-club.app/pricing, read 17 December…",
+   "entry_price_terms": "Growth · per month billed monthly on insider-club.app/pricing, read 2 January…",
    "pricing_status": "public",
-   "price_note": "(read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0. Growth $19.99 a month or $199 a year. Pro $29.99 a month or $299 a year. 14 day free trial on Growth and Pro. Plans cannot be selected on a Shopify development store.",
+   "price_note": "(read 2026-12-17 on insider-club.app/pricing, USD, billed through Shopify) Free $0. Growth $19.99 a month or $199 a year. Pro $29.99 a month or $299 a year. 14 day free trial on Growth and Pro. Plans cannot be selected on a Shopify development store. Re-read 2 January 2027 on the same page and on the Shopify App Store listing: Free $0, Growth $19.99 a month or $199 a year and Pro $29.99 a month or $299 a year, unchanged. A plan change is prorated on the next Shopify invoice. One trial per store.",
    "flags": [
     {
      "flag": "free_tier",
@@ -4132,11 +4150,11 @@
      "evidence_excerpt": null,
      "source_url": "https://insider-club.app/pricing",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-17"
+     "verified_at": "2027-01-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-17",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-17"
   },
   {
@@ -8347,11 +8365,11 @@
    "category": "Design & Content",
    "domain": "seonix.ai",
    "review_url": "https://aibuildermarketplace.com/b2b/seonix-review/",
-   "from_price_usd_mo": null,
+   "from_price_usd_mo": 49.0,
    "entry_price": "$49",
-   "entry_price_terms": "Starter · per monthly, Starter is $49 a month or $470 a year for 1 website, with 30 AI…",
+   "entry_price_terms": "Starter · per monthly, Starter is $49 a month, listed against a $100 regular price…",
    "pricing_status": "public",
-   "price_note": "(read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan, a Pro plan and a custom Enterprise plan. Free costs $0 and covers an SEO audit of up to 100 pages (up to 5,000 on paid plans, read 26 December 2026), site health and page speed monitoring, an AI business profile, checks for broken links, duplicates and missing meta tags, an AI-search readiness check, Search Console and GA4 analytics, and one AI article once your site is connected (read 24 December 2026). Starter costs $49 a month, shown against a $100 regular price, or $470 a year shown against $1,200. It includes 1 website project, 30 AI articles a month, 100 AI images a month on top of the cover every article gets (read 24 December 2026), auto-publish on a schedule, keyword research, the site audit and support. Pro is $129 a month, or $1,238 a year (read 24 December 2026). For many sites Seonix offers custom volume and an account manager through sales (read 27 December 2026). The page mentions no free trial. First-time subscribers can ask for a refund within 14 days of the first payment, but only if nothing has been generated on the account. Monthly article limits do not roll over, and cancelling keeps access to the end of the paid period with no prorated refund. We did not pay for Starter: the vendor set it to free for our test, and we generated one article, so we cannot judge the other 29. Re-read on 15 November 2026 with a plain fetch of seonix.ai/pricing: Free $0, Starter $49 a month or $470 a year, Enterprise through sales, unchanged. The Yearly toggle says \"Save 20%\": $470 against 12 x $49 = $588 is a 20% saving. Re-read 1 January 2027: Free $0, Starter $49 a month or $470 a year and Pro $129 a month or $1,238 a year, unchanged. Paying yearly saves 20% on both plans. Pro has the same 30 articles a month as Starter; it adds Claude and Google AI to the weekly AI visibility check, 50 prompts per model instead of 10, and deeper keyword research per topic.",
+   "price_note": "(read 2026-11-13 on seonix.ai/pricing) Seonix has a free plan, a Starter plan, a Pro plan and a custom Enterprise plan. Free costs $0 and covers an SEO audit of up to 100 pages (up to 5,000 on paid plans, read 26 December 2026), a site analysis, Search Console and GA4 analytics, MCP access from ChatGPT or Claude, and one AI article once your site is connected (read 1 January 2027). Starter costs $49 a month, shown against a $100 regular price, or $470 a year shown against $1,200. It includes 1 website project, 30 AI articles a month, 100 AI images a month on top of the cover every article gets (read 24 December 2026), auto-publish on a schedule, keyword research, the site audit and support. Pro is $129 a month, or $1,238 a year (read 24 December 2026). For many sites Seonix offers custom volume and an account manager through sales (read 27 December 2026). The page mentions no free trial. First-time subscribers can ask for a refund within 14 days of the first payment, but only if nothing has been generated on the account. Monthly article limits do not roll over, and cancelling keeps access to the end of the paid period with no prorated refund. We did not pay for Starter: the vendor set it to free for our test, and we generated one article, so we cannot judge the other 29. Re-read on 15 November 2026 with a plain fetch of seonix.ai/pricing: Free $0, Starter $49 a month or $470 a year, Enterprise through sales, unchanged. The Yearly toggle says \"Save 20%\": $470 against 12 x $49 = $588 is a 20% saving. Re-read 1 January 2027: Free $0, Starter $49 a month or $470 a year and Pro $129 a month or $1,238 a year, unchanged. Paying yearly saves 20% on both plans. Pro has the same 30 articles a month as Starter; it adds Claude and Google AI to the weekly AI visibility check, 50 prompts per model instead of 10, and deeper keyword research per topic.",
    "flags": [
     {
      "flag": "free_tier",
