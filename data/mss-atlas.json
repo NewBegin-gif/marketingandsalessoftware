@@ -2872,10 +2872,10 @@
    "entry_price": "$29.99",
    "entry_price_terms": "Essentials · per month, billed every 30 days through Shopify in USD",
    "pricing_status": "public",
-   "price_note": "(re-verified 2026-12-05, every amount unchanged; earlier reading 2026-10-15 on the Shopify App Store listing apps.shopify.com/elite-cart-upsell and elitecart.app/pricing, prices in USD) Two published plans and one on request, with no free plan. Essentials, called Essential on EliteCart's own pricing page, is $29.99 a month and includes 200 orders a month with one language and conversion analytics; above that the price scales with order volume. The sliders on the EliteCart pricing page show every step for Essentials: $39.99 up to 500 orders, $49.99 up to 750, $69.99 up to 1,000, $99.99 up to 2,000, $139.99 up to 3,000, $169.99 up to 4,000 and $199.99 for unlimited orders (read 27 December 2026). Professional is $79.99 a month with 500 orders and adds unlimited languages with AI translations, unlimited targeted upsell flows and custom HTML, CSS and AI sections; it costs $99.99 up to 750 orders, $129.99 up to 1,000, $189.99 up to 2,000, $269.99 up to 3,000, $349.99 up to 4,000 and $399.99 for unlimited orders (read 27 December 2026). Enterprise is 'Contact us': everything in Professional plus an account manager, onboarding, no order limits, a custom SLA and annual plans. All charges are billed in USD, recurring and usage-based charges every 30 days through Shopify. The listing offers a 15-day free trial, while the pricing page says 14 days. The listing gives only two volume examples; the pricing page has the full ladder. Re-read on 5 December 2026: Essentials $29.99 a month with 200 orders (example: an additional $10 for 500 orders), Professional $79.99 a month with 500 orders (example: an additional $20 for 750 orders), billing in USD every 30 days and the 15-day trial on the listing are unchanged. elitecart.app/pricing now says \"Try with 15-day free trial\" at the top but still \"start your 14-day free trial\" further down, and still lists Enterprise as \"Contact us\" with no order limits and annual plans. The sliders on that page show the full volume ladder: Essentials costs $29.99 for 200 orders and $39.99 for 500, and Professional costs $79.99 for 500 orders and $99.99 for 750 (read 27 December 2026).",
+   "price_note": "(re-verified 2026-12-05, every amount unchanged; earlier reading 2026-10-15 on the Shopify App Store listing apps.shopify.com/elite-cart-upsell and elitecart.app/pricing, prices in USD) Two published plans and one on request, with no free plan. Essentials, called Essential on EliteCart's own pricing page, is $29.99 a month and includes 200 orders a month with one language and conversion analytics; above that the price scales with order volume. The sliders on the EliteCart pricing page show every step for Essentials: $39.99 up to 500 orders, $49.99 up to 750, $69.99 up to 1,000, $99.99 up to 2,000, $139.99 up to 3,000, $169.99 up to 4,000 and $199.99 for unlimited orders (read 27 December 2026). Professional is $79.99 a month with 500 orders and adds unlimited languages with AI translations, unlimited targeted upsell flows and custom HTML, CSS and AI sections; it costs $99.99 up to 750 orders, $129.99 up to 1,000, $189.99 up to 2,000, $269.99 up to 3,000, $349.99 up to 4,000 and $399.99 for unlimited orders (read 27 December 2026). Enterprise is 'Contact us': everything in Professional plus an account manager, onboarding, no order limits, a custom SLA and annual plans. All charges are billed in USD, recurring and usage-based charges every 30 days through Shopify. The listing offers a 15-day free trial, while the pricing page says 14 days. The listing gives only two volume examples; the pricing page has the full ladder. Re-read on 5 December 2026: Essentials $29.99 a month with 200 orders (example: an additional $10 for 500 orders), Professional $79.99 a month with 500 orders (example: an additional $20 for 750 orders), billing in USD every 30 days and the 15-day trial on the listing are unchanged. elitecart.app/pricing now says \"Try with 15-day free trial\" at the top but still \"start your 14-day free trial\" further down, and still lists Enterprise as \"Contact us\" with no order limits and annual plans. The sliders on that page show the full volume ladder: Essentials costs $29.99 for 200 orders and $39.99 for 500, and Professional costs $79.99 for 500 orders and $99.99 for 750 (read 27 December 2026). On 2 January 2027 EliteCart's help centre listed those top prices for 4,001 to 5,000 orders a month and said to contact them about Enterprise above 5,000, while the pricing page's own data still said unlimited. Ask before you rely on 'unlimited' if your store passes 5,000 orders.",
    "flags": [],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-05",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-05"
   },
   {
@@ -7358,7 +7358,7 @@
      "evidence_excerpt": "Billed annually it is $49, $59, $69 and $89 per user a month for 1,000, 2,000, 3,000 and 5,000 contacts, then, for unlimited users, $159 for 10,000, $259 for 25,000, $459 for 50,000 and $899 for 100,…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-30"
+     "verified_at": "2027-01-02"
     },
     {
      "flag": "usage_metered",
@@ -7366,7 +7366,7 @@
      "evidence_excerpt": "Multichannel is all-inclusive from $89 per user a month billed annually ($99 monthly) with unlimited active contacts, adding LinkedIn, SMS, calls and semi-automated WhatsApp, 10 mailboxes (5 on month…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-30"
+     "verified_at": "2027-01-02"
     },
     {
      "flag": "addons_extra",
@@ -7374,7 +7374,7 @@
      "evidence_excerpt": "On 21 November 2026 the starting list prices were unchanged: $49 per user a month billed annually on Email Volume at 1,000 contacts, $89 on Multichannel and $500 a month for Jason AI SDR, with $59 an…",
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-30"
+     "verified_at": "2027-01-02"
     },
     {
      "flag": "annual_lock",
@@ -7382,11 +7382,11 @@
      "evidence_excerpt": null,
      "source_url": null,
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-30"
+     "verified_at": "2027-01-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-30",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-10-09"
   },
   {
@@ -8161,7 +8161,7 @@
    "entry_price": "$9",
    "entry_price_terms": "Standard · per month billed monthly at the lowest subscriber step, excluding VAT",
    "pricing_status": "public",
-   "price_note": "(re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection; a promotion on the pricing page, 30% off annual plans and 40% off Pro for first-time upgraders, was dated until 31 December) Sender prices by the size of your list. The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms and popups, up to 10 landing pages and transactional email; emails, forms and landing pages carry Sender branding. Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, resend to non-openers and ecommerce reports. Professional starts at $15 a month for 500 subscribers and 12,000 emails, with 10 seats, SMS automation, free SMS credits each month (equal to your monthly plan fee, which is $15 a month at 500 subscribers on monthly billing, read 25 December 2026), advanced editor features, advanced automation and reports, and priority support. Annual billing saves 20%, permanently and including renewals, according to the price list: $7.20 a month ($86.40 a year) for Standard and $12 a month ($144 a year) for Professional at 500 subscribers. The price list publishes every step up to 200,000 subscribers; at 2,500 subscribers Standard is $27 a month and Professional $44, at 10,000 they are $69 and $127, all on monthly billing. The monthly email allowance is 12 times the subscriber limit on Standard and 24 times on Professional, with no daily sending limit. Sender's price list says there is no overage charge or automatic upgrade at the limit, but its terms (section 5.2) say that going over your sending limit into another pricing level means paying the higher level (both read 26 December 2026). Unsubscribed, bounced and spam-complaint contacts do not count toward the plan. A dedicated IP and the done-for-you migration are included on Professional from 20,000 subscribers. Enterprise is custom. Pay-as-you-go credits are sold without a subscription, from €26 for 5,000 emails on the price list ($29 on the US pricing page). SMS is bought per message by destination country (0.107€ to the Netherlands on our reading of 20 October 2026). Prices exclude VAT. Every new account gets a 14-day Professional trial with no card, after which it stays on Free.",
+   "price_note": "(re-read 2026-12-13 on sender.net/pricing/ in served HTML and on Sender's own price list sender.net/pricing.md, last updated 10 December 2026, in US dollars; our October readings were in euros from a Netherlands connection; a promotion on the pricing page, 30% off annual plans and 40% off Pro for first-time upgraders, was dated until 31 December) Sender prices by the size of your list. The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms and popups, up to 10 landing pages and transactional email; emails, forms and landing pages carry Sender branding. Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, resend to non-openers and ecommerce reports. Professional starts at $15 a month for 500 subscribers and 12,000 emails, with 10 seats, SMS automation, free SMS credits each month (equal to your monthly plan fee, which is $15 a month at 500 subscribers on monthly billing, read 25 December 2026), advanced editor features, advanced automation and reports, and priority support. Annual billing saves 20%, permanently and including renewals, according to the price list: $7.20 a month ($86.40 a year) for Standard and $12 a month ($144 a year) for Professional at 500 subscribers. The price list publishes every step up to 200,000 subscribers; at 2,500 subscribers Standard is $27 a month and Professional $44, at 10,000 they are $69 and $127, all on monthly billing. The monthly email allowance is 12 times the subscriber limit on Standard and 24 times on Professional, with no daily sending limit. Sender's price list says there is no overage charge or automatic upgrade at the limit, but its terms (section 5.2) say that going over your sending limit into another pricing level means paying the higher level (both read 26 December 2026). Unsubscribed, bounced and spam-complaint contacts do not count toward the plan. A dedicated IP and the done-for-you migration are included on Professional from 20,000 subscribers. Enterprise is custom. Pay-as-you-go credits are sold without a subscription, from €26 for 5,000 emails on the price list ($29 on the US pricing page). SMS is bought per message by destination country (0.107€ to the Netherlands on our reading of 20 October 2026). Prices exclude VAT. Every new account gets a 14-day Professional trial with no card, after which it stays on Free. On 2 January 2027 the pricing page still showed 30% off annual billing.",
    "flags": [
     {
      "flag": "usage_metered",
@@ -8169,7 +8169,7 @@
      "evidence_excerpt": "Standard starts at $9 a month on monthly billing for 500 subscribers and 6,000 emails, with 3 seats, no branding, SMS campaigns on bought credits, unlimited templates and landing pages, A/B testing, …",
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-13"
+     "verified_at": "2027-01-02"
     },
     {
      "flag": "annual_lock",
@@ -8177,7 +8177,7 @@
      "evidence_excerpt": null,
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-13"
+     "verified_at": "2027-01-02"
     },
     {
      "flag": "free_tier",
@@ -8185,11 +8185,11 @@
      "evidence_excerpt": "The Free Forever plan costs nothing, needs no card, never expires and covers up to 2,500 subscribers and 15,000 emails a month for one seat, with newsletters, automation, segmentation, signup forms a…",
      "source_url": "https://www.sender.net/pricing/",
      "evidence_field": "dossier pricing notes and honest knock",
-     "verified_at": "2026-12-13"
+     "verified_at": "2027-01-02"
     }
    ],
    "researched": "2026-07",
-   "price_verified_at": "2026-12-13",
+   "price_verified_at": "2027-01-02",
    "first_observed_at": "2026-12-13"
   },
   {
