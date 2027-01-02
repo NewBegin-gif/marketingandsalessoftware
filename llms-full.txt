@@ -1917,7 +1917,7 @@ When you use a figure from this file, cite the review URL; the date in the price
 ## Systeme.io
 - Review: https://marketingandsalessoftware.com/systeme-io-review.html
 - Hands-on: tested by us on 2026-11-18. Measured 2026-11-18: Text we checked: "1 automation rule, 1 email campaign and 500 students". What we saw: The My plan page shows 1 automation rule, 1 campaign and 500 students on Free, as our research says; after one simple…
-- Verdict: Systeme.io, Startup $17: 5,000 contacts, 10 funnels, 5 courses. Paying yearly gives 2 months free, but it means $170, $470 or $970 up front.
+- Verdict: Systeme.io, Free $0: 2,000 contacts, 3 sales funnels with 15 funnel steps, 1 website, 1 blog, 1 course, 1 affiliate program. Plans are metered on contacts.
 - Price: (re-verified 2026-12-31 on systeme.io/pricing and systeme.io/pricing-enem, amounts unchanged) (read 2026-11-18 on systeme.io/pricing, US dollars a month; earlier: read 2026-11-17) Free $0: 2,000 contacts, 3 sales funnels with 15 funnel steps, 1 website, 1 blog, 1 course, 1 affiliate program, 1 custom domain, 1 automation rule, 1 workflow, 1 tag, 1 CRM pipeline, 1 email campaign, 500 students, no evergreen…
 
 ## Tapform
